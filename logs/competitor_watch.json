@@ -1,7 +1,14 @@
 {
- "pulled_at": "2026-11-28T08:16:05+00:00",
+ "pulled_at": "2026-11-29T00:31:04+00:00",
  "days": 14,
  "items": [
+  {
+   "competitor": "Legalnaija templates",
+   "kind": "tool",
+   "title": "Winning the Award Is Only Half the Battle: Lessons from the Lagos International Arbitration Masterclass",
+   "link": "https://legalnaija.com/winning-the-award-is-only-half-the-battle-lessons-from-the-lagos-international-arbitration-masterclass/",
+   "published": "2026-11-28T10:45:46+00:00"
+  },
   {
    "competitor": "Lexpraxis Solicitors blog",
    "kind": "content",
@@ -78,10 +85,10 @@
   "https://www.wonder.legal/ng/sitemap.xml: 0 changed page(s)",
   "https://diylaw.ng/sitemap.xml: 0 changed page(s)",
   "https://sabilaw.org/feed/: 3 fresh post(s)",
-  "https://legalnaija.com/feed/: 0 fresh post(s)",
+  "https://legalnaija.com/feed/: 1 fresh post(s)",
   "https://rently.ng/sitemap.xml: 0 changed page(s)",
   "https://homz.ng/sitemap.xml: 0 changed page(s)",
-  "https://mushrooms.ng/sitemap.xml: 8 changed page(s)",
+  "https://mushrooms.ng/sitemap.xml: 10 changed page(s)",
   "https://lexpraxisng.com/feed/: 2 fresh post(s)",
   "https://olamideoyetayolegal.com/feed/: 2 fresh post(s)",
   "https://www.youtube.com/feeds/videos.xml?channel_id=UCa158r8OZoEia4z2DhPg2LA: 2 fresh post(s)"

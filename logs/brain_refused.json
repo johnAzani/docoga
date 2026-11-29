@@ -1,5 +1,26 @@
 [
  {
+  "date": "2026-12-01",
+  "at": "2026-11-29T01:34:12+01:00",
+  "short_day": true,
+  "state": "rivers",
+  "problems": [
+   "quiz.explanation must carry the section of its fact (Landlord and Tenant Law, Cap. 75, s.75(1))",
+   "a cited post names the section number (e.g. s.5) in its copy"
+  ]
+ },
+ {
+  "date": "2026-11-30",
+  "at": "2026-11-29T01:33:49+01:00",
+  "short_day": true,
+  "state": "enugu",
+  "problems": [
+   "statistic 'one in two' is not in a cited fact — DocOga publishes no number it cannot source",
+   "a cited post names the section number (e.g. s.5) in its copy",
+   "short.tips[4].say: no link — the end card carries it"
+  ]
+ },
+ {
   "date": "2026-11-30",
   "at": "2026-11-28T09:19:48+01:00",
   "short_day": true,
@@ -389,26 +410,6 @@
   "state": "rivers",
   "problems": [
    "threads text is 482 characters with link and disclaimer; max 480"
-  ]
- },
- {
-  "date": "2026-11-12",
-  "at": "2026-11-11T01:35:30+01:00",
-  "short_day": true,
-  "state": "enugu",
-  "problems": [
-   "short.title: 1-64 characters"
-  ]
- },
- {
-  "date": "2026-11-12",
-  "at": "2026-11-10T08:38:43+01:00",
-  "short_day": true,
-  "state": "enugu",
-  "problems": [
-   "a body line is 149 characters; max 110: 'In Enugu, a landlord may not resort to s'",
-   "a body line is 183 characters; max 110: 'Even after a valid quit notice, your lan'",
-   "short.tips[4].say: no link — the end card carries it"
   ]
  }
 ]

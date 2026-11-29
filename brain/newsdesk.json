@@ -1,5 +1,5 @@
 {
- "fetched": "2026-11-28T08:16:05+00:00",
+ "fetched": "2026-11-29T00:31:04+00:00",
  "sources": [
   "Punch: 30 stories",
   "Vanguard: 20 stories",
@@ -11,16 +11,26 @@
  ],
  "items": [
   {
-   "title": "2027: Nnaji unveils manifesto, promises free healthcare for elderly",
-   "link": "https://www.vanguardngr.com/2026/11/2027-nnaji-unveils-manifesto-promises-free-healthcare-for-elderly/",
-   "published": "2026-11-28T08:00:00+00:00",
+   "title": "Man Utd thrashed 4-0 by Brentford in Pochettino’s home debut",
+   "link": "https://www.vanguardngr.com/2026/11/man-utd-thrashed-4-0-by-brentford-in-pochettinos-home-debut/",
+   "published": "2026-11-28T17:16:43+00:00",
    "source": "Vanguard",
-   "score": 4,
+   "score": 6,
    "matched": [
-    "rent",
-    "rents"
+    "rent"
    ],
-   "summary": "..PDP candidate pledges industrialisation, four-year tenure, tax relief, lower rents, school fees The Peoples Democratic Party (PDP) governorship candidate in Enugu State, Chief Uche Nnaji, has promis"
+   "summary": "Manchester United were thrashed 4-0 at home by Brentford on Mauricio Pochettino's first home match in charge to leave the 20-time English champions still rooted in the Premier League relegation zone. "
+  },
+  {
+   "title": "EPL: Man United battered again as Brentford secure historic victory",
+   "link": "https://www.premiumtimesng.com/sports/football/928697-epl-man-united-battered-again-as-brentford-secure-historic-victory.html",
+   "published": "2026-11-28T22:50:05+00:00",
+   "source": "Premium Times",
+   "score": 6,
+   "matched": [
+    "rent"
+   ],
+   "summary": "Brentford recorded their first league victory at Old Trafford in 89 years with a 4-0 win over Manchester United, while Leeds United defeated Coventry City 3-0, with Frank Onyeka featuring for the visi"
   }
  ]
 }
