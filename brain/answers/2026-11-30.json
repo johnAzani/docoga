@@ -1,0 +1,52 @@
+{
+ "version": 1,
+ "status": "approved",
+ "source": "listening",
+ "kind": "answer_page",
+ "date": "2026-11-30",
+ "theme": "advance-rent-in-kwara-what-the-law-actually-says",
+ "state": "kwara",
+ "tool": "tenancy-agreement",
+ "topic": "advance_rent",
+ "post": {
+  "headline": "Advance Rent in Kwara: What the Law Actually Says",
+  "lines": [
+   "Many tenants in Kwara struggle when landlords ask for multiple years of rent upfront. It helps to know what the state law permits before you bring out your money.",
+   "1. Kwara sets a limit on advance rent, but the law states it twice with different numbers [s.4(6) and s.35(6)].",
+   "2. Under the prohibition rule, it is unlawful to demand or receive more than one year from individual tenants and two years from commercial or institutional tenants [s.4(6)].",
+   "3. Under the offence section, a landlord who demands or receives more than three months from an individual tenant, or twelve months from a commercial or institutional tenant, is guilty of an offence [s.35(6)].",
+   "4. A landlord who breaches the offence rule faces a penalty of a fine equal to the excess rent received [s.35(6)].",
+   "5. Rent paid in advance before the law commenced that exceeds the cap cannot be recovered by the tenant [s.4(7)].",
+   "Check the exact dates and amounts on your agreement before you pay, and keep every payment receipt safely."
+  ]
+ },
+ "quiz": {
+  "question": "How many months of advance rent can a landlord collect in Kwara?",
+  "explanation": "Kwara law sets a cap on advance rent, but two sections disagree on the exact limit [s.4(6) and s.35(6)]."
+ },
+ "claims": [
+  {
+   "text": "Kwara sets a limit on advance rent, but the law states it twice with different numbers [s.4(6) and s.35(6)].",
+   "fact_id": "kwara:advance_rent:1"
+  },
+  {
+   "text": "Under the prohibition rule, it is unlawful to demand or receive more than one year from individual tenants and two years from commercial or institutional tenants [s.4(6)].",
+   "fact_id": "kwara:advance_rent:2"
+  },
+  {
+   "text": "Under the offence section, a landlord who demands or receives more than three months from an individual tenant, or twelve months from a commercial or institutional tenant, is guilty of an offence [s.35(6)].",
+   "fact_id": "kwara:advance_rent:3"
+  },
+  {
+   "text": "A landlord who breaches the offence rule faces a penalty of a fine equal to the excess rent received [s.35(6)].",
+   "fact_id": "kwara:advance_rent:4"
+  },
+  {
+   "text": "Rent paid in advance before the law commenced that exceeds the cap cannot be recovered by the tenant [s.4(7)].",
+   "fact_id": "kwara:advance_rent:5"
+  }
+ ],
+ "why": "Tenants and landlords in Kwara face confusing demands for upfront rent because the tenancy statute contains conflicting caps.",
+ "asked": "",
+ "url": "https://docoga.com.ng/guides/advance-rent-in-kwara-what-the-law-actually-says"
+}

@@ -1,4 +1,4 @@
-# What the numbers said — written 2026-11-23 by tools/brain.py feedback
+# What the numbers said — written 2026-11-30 by tools/brain.py feedback
 
 ## Scorecard 2026-W48 (taken 2026-11-23 16:27)
 
@@ -85,38 +85,48 @@ Threads engagement by posting hour (WAT): 20:00 → 3.0, 13:00 → 0.86, 7:00 �
 - last brain improvement: 2026-11-12 (11 day(s) ago) — **The brief names the right page, or none.** Read back: the first page brief (the
 
 ### Competitor watch — the field this week (🔒 docs/DOMINANCE.md)
-- last deep research: 2026-11-16 (7 day(s) ago) — **Dive: the sentinel's false alarm, the FCT bill's true stage, and the week's
-- field map verified: 2026-11-07 (16 day(s) ago)
-- field pulled 2026-11-23: 5 item(s) from 4 competitor(s); not watchable at ₦0: @legalfriendng — Real Estate Lawyer (TikTok), @talk360law — KING, ESQ. (TikTok), @theonlybusayoadesanya (TikTok)
-- Olamide Oyetayo Legal — Rent increment in Nigeria: What Tenants and Landlords must know; Leading Law firm in Abuja: Olamide Oyetayo & Co | Dispute Resolution |
-- Lexpraxis Solicitors blog — HOW TO RENEW A NITDA LICENSE IN NIGERIA
-- SabiLaw Solutions — City Engineering Nigeria Ltd v. Federal Housing Authority (1997)
-- Legalnaija templates — Why your firm’s year-end party should leave something on the wall
-- ⚔️ collision: Olamide Oyetayo Legal — "Rent increment in Nigeria: What Tenants and Landlords must know" (2026-11-13) ↔ /rent-increase-notice-nigeria (ours, published 2026-11-05) → the brain is told to point there
-- ◻ uncovered: Lexpraxis Solicitors blog — "HOW TO RENEW A NITDA LICENSE IN NIGERIA" (2026-11-19) — no DocOga page answers this title; a Growth candidate, not an order
-- ◻ uncovered: Olamide Oyetayo Legal — "Leading Law firm in Abuja: Olamide Oyetayo & Co | Dispute Resolution |" (2026-11-13) — no DocOga page answers this title; a Growth candidate, not an order
-- ◻ uncovered: SabiLaw Solutions — "City Engineering Nigeria Ltd v. Federal Housing Authority (1997)" (2026-11-11) — no DocOga page answers this title; a Growth candidate, not an order
-- ◻ uncovered: Legalnaija templates — "Why your firm’s year-end party should leave something on the wall" (2026-11-11) — no DocOga page answers this title; a Growth candidate, not an order
+- last deep research: 2026-11-16 (14 day(s) ago) — **Dive: the sentinel's false alarm, the FCT bill's true stage, and the week's
+- field map verified: 2026-11-07 (23 day(s) ago)
+- field pulled 2026-11-30: 11 item(s) from 4 competitor(s); not watchable at ₦0: @legalfriendng — Real Estate Lawyer (TikTok), @talk360law — KING, ESQ. (TikTok), @theonlybusayoadesanya (TikTok)
+- NigeriaBuildingCost — tenancy agreement generator — Shop office lease agreement nigeria key clauses; How to recover unpaid rent nigeria landlord notices; Joint venture agreement landowner developer nigeria
+- Mushrooms.ng blog — Avoid rental scams jiji nigeria; Complete guide renting gbagada 2026; Complete guide renting magodo 2026
+- Lexpraxis Solicitors blog — HOW TO OBTAIN A MONEY LENDERS LICENSE IN ABUJA; HOW TO RENEW A NITDA LICENSE IN NIGERIA
+- Legalnaija templates — Winning the Award Is Only Half the Battle: Lessons from the Lagos Inte
+- ⚔️ collision: NigeriaBuildingCost — tenancy agreement generator — "Shop office lease agreement nigeria key clauses" (2026-11-26) ↔ /tenancy-agreement-sample-nigeria (ours, published 2026-11-03) → the brain is told to point there
+- ⚔️ collision: NigeriaBuildingCost — tenancy agreement generator — "How to recover unpaid rent nigeria landlord notices" (2026-11-25) ↔ /demand-letter-rent-arrears-nigeria (ours, published 2026-11-04) → the brain is told to point there
+- ◻ uncovered: Legalnaija templates — "Winning the Award Is Only Half the Battle: Lessons from the Lagos Inte" (2026-11-28) — no DocOga page answers this title; a Growth candidate, not an order
+- ◻ uncovered: Lexpraxis Solicitors blog — "HOW TO OBTAIN A MONEY LENDERS LICENSE IN ABUJA" (2026-11-26) — no DocOga page answers this title; a Growth candidate, not an order
+- ◻ uncovered: Mushrooms.ng blog — "Avoid rental scams jiji nigeria" (2026-11-26) — no DocOga page answers this title; a Growth candidate, not an order
+- ◻ uncovered: Mushrooms.ng blog — "Complete guide renting gbagada 2026" (2026-11-26) — no DocOga page answers this title; a Growth candidate, not an order
+- ◻ uncovered: Mushrooms.ng blog — "Complete guide renting magodo 2026" (2026-11-26) — no DocOga page answers this title; a Growth candidate, not an order
+- ◻ uncovered: Mushrooms.ng blog — "How to find flat lagos" (2026-11-26) — no DocOga page answers this title; a Growth candidate, not an order
 - rival prices: NigeriaBuildingCost — tenancy agreement generator — ₦4,000, ₦500, as mapped
 - rival prices: DIYLaw — ₦5,000, ₦2,000, ₦3,500, as mapped
 - rival prices: SabiLaw Solutions — ₦3,200, as mapped
 
 ### Page briefs — what the field asked twice that we have no page for (🔒 docs/BRAIN_GROWTH.md)
+- 📝 page brief: Renting in Gbagada and Magodo: Your Legal Guide to Lagos Tenancy Law — build; seen 2× on the field; brain/briefs/complete-rent-gbagada.md
 - watching: "Why your firm’s year-end party should leave something on the wall" — seen 1× (brief at 2)
 - watching: "City Engineering Nigeria Ltd v. Federal Housing Authority (1997)" — seen 1× (brief at 2)
 - watching: "Leading Law firm in Abuja: Olamide Oyetayo & Co | Dispute Resolution |" — seen 1× (brief at 2)
 - watching: "HOW TO RENEW A NITDA LICENSE IN NIGERIA" — seen 1× (brief at 2)
-- declined: "House for rent captions nigeria"; "House for rent captions nigeria"
+- watching: "Joint venture agreement landowner developer nigeria" — seen 1× (brief at 2)
+- watching: "Mushrooms rent index november 2026" — seen 1× (brief at 2)
+- watching: "Avoid rental scams jiji nigeria" — seen 1× (brief at 2)
+- watching: "How to find flat lagos" — seen 1× (brief at 2)
+- watching: "HOW TO OBTAIN A MONEY LENDERS LICENSE IN ABUJA" — seen 1× (brief at 2)
+- watching: "Winning the Award Is Only Half the Battle: Lessons from the Lagos Inte" — seen 1× (brief at 2)
+- declined: "House for rent captions nigeria"; "House for rent captions nigeria"; "Land purchase documents nigeria agreement receipt "
 
 ### Law watch — are the bills on our pages still bills
-- pulled 2026-11-19: 4 bill(s) watched, 8 passage alert(s)
+- pulled 2026-11-26: 4 bill(s) watched, 11 passage alert(s)
 - Anambra — quiet; stage verified 2026-11-03 (announced by the Assembly 26 March 2026 and the Governor 21 June 2026;)
-- Enugu — 🔴 PASSAGE REPORTED — re-verify and rewrite the page; stage verified 2026-11-03 (executive bill announced 26 October 2026; four-week pledge); newest: Enugu assembly passes landlord, tenants amendment bill into law
-- Lagos — 🟡 moving; stage verified 2026-11-03 (second reading 10 July 2025; with the House Committee on Housing as at); newest: Lagos Governorship Candidates Disagree Over Rent Control, Housing, Flooding
+- Enugu — 🔴 PASSAGE REPORTED — re-verify and rewrite the page; stage verified 2026-11-03 (executive bill announced 26 October 2026; four-week pledge); newest: Enugu Assembly Passes Bill Capping Rent Increase At 2%
+- Lagos — 🔴 PASSAGE REPORTED — re-verify and rewrite the page; stage verified 2026-11-03 (second reading 10 July 2025; with the House Committee on Housing as at); newest: Lagos Assembly passes Wealth Fund bill, considers tenancy law
 - Abuja (FCT) — 🟡 moving; stage verified 2026-11-05 (second reading, House of Representatives, 4 November 2026; next: commi); newest: Nigeria’s Rent Bill Seeks to Cap Compulsory Advance Payments at 12 Months as Rep
 
 ### Growth — where the next naira is (🔒 docs/GROWTH.md)
-- last growth dive: 2026-11-16 (7 day(s) ago; limit 7)
+- ⚠️ the last growth dive is 14 days old (limit 7) — research first, then build
 - money-page share of Google impressions (2026-10-23 → 2026-11-20): 40% (46 of 114) — target 40% ✅
 - zero-click top spots: none in the pull
 - this week's order: no leak in the pull — grow the footprint: a new intent page from the shelf.
@@ -150,8 +160,8 @@ Threads engagement by posting hour (WAT): 20:00 → 3.0, 13:00 → 0.86, 7:00 �
 - Top longform: 'Tenancy Agreement in Nigeria: The 8 Clauses That Decide Everything' 7 views; 'Caution Fee: The Refund War' 6 views; 'The Rent Receipt: The ₦50 Paper That Wins Cases' 5 views
 
 ## Last 28 days of the brain's own output
-- post types: pidgin ×5, promo ×4, story ×4, checklist ×4, engagement ×4, state_spotlight ×3, educational ×2
-- hooks: STAT ×5, STAKES ×5, STORY ×4, QUESTION ×4, CURIOSITY ×3, HOWTO ×3, CLAIM ×2
-- states: anambra ×4, rivers ×3, abuja ×3, cross-river ×3, edo ×3, kwara ×3, lagos ×3, kano ×2, enugu ×2
+- post types: pidgin ×4, promo ×4, checklist ×4, engagement ×4, state_spotlight ×3, story ×3, educational ×2
+- hooks: STORY ×5, HOWTO ×4, QUESTION ×4, STAKES ×3, STAT ×3, CLAIM ×3, CURIOSITY ×2
+- states: kwara ×4, lagos ×4, anambra ×4, edo ×3, abuja ×2, cross-river ×2, enugu ×2, rivers ×2, kano ×1
 
 Rotate away from the most-used type and hook above; the least-used state is overdue.

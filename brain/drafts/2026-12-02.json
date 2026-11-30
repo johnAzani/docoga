@@ -1,0 +1,147 @@
+{
+ "version": 1,
+ "status": "approved",
+ "date": "2026-12-02",
+ "generated_at": "2026-11-30T01:38:39+01:00",
+ "theme": "kano-caution-fee-no-statute-story",
+ "post_type": "pidgin",
+ "hook_type": "STORY",
+ "state": "kano",
+ "claims": [
+  {
+   "text": "No Kano provision on premiums, caution fees or deposits has been found — so there is no statutory ban of the kind Edo, Cross River and Kwara have, and no statutory protection either.",
+   "fact_id": "kano:caution_fee:1"
+  },
+  {
+   "text": "The deposit is purely a matter of contract, which is exactly why the amount, the purpose and the refund terms must be written down and receipted separately from rent.",
+   "fact_id": "kano:caution_fee:1"
+  },
+  {
+   "text": "No law for Kano State dey talk about caution fees, so everything na contract.",
+   "fact_id": "kano:caution_fee:1",
+   "recalled": true
+  },
+  {
+   "text": "If you no write down how much, why dem collect am, and how you go get am back, you fit lose that money for good.",
+   "fact_id": "kano:caution_fee:1",
+   "recalled": true
+  },
+  {
+   "text": "For Kano, agreement na everything because no specific law dey protect caution fees.",
+   "fact_id": "kano:caution_fee:1",
+   "recalled": true
+  },
+  {
+   "text": "No law for Kano dey protect am.",
+   "fact_id": "kano:caution_fee:1",
+   "recalled": true
+  },
+  {
+   "text": "For Kano, there is no specific law about caution fees.",
+   "fact_id": "kano:caution_fee:1",
+   "recalled": true
+  },
+  {
+   "text": "The law for Kano State no get any special rule for caution fees.",
+   "fact_id": "kano:caution_fee:1",
+   "recalled": true
+  },
+  {
+   "text": "Your tenancy agreement is the only thing that will protect you, my brother.",
+   "fact_id": "kano:caution_fee:1",
+   "recalled": true
+  },
+  {
+   "text": "Make sure you write down the exact amount, why your landlord collect am, and when and how you go get your money back.",
+   "fact_id": "kano:caution_fee:1",
+   "recalled": true
+  },
+  {
+   "text": "Always collect a separate receipt for your caution fee. E no suppose to be part of your normal rent receipt.",
+   "fact_id": "kano:caution_fee:1",
+   "recalled": true
+  }
+ ],
+ "recalled": [],
+ "post": {
+  "headline": "Your landlord for Kano collect caution fee?",
+  "lines": [
+   "No law for Kano State dey talk about caution fees, so everything na contract.",
+   "If you no write down how much, why dem collect am, and how you go get am back,",
+   "you fit lose that money for good.",
+   "Get your Caution Fee Receipt and Tenancy Agreement sorted quick, free to start."
+  ],
+  "cta": "Send this to your friend collecting keys for Kano next week.",
+  "hashtags": [
+   "#DocOga",
+   "#KanoTenancy",
+   "#CautionFee",
+   "#RentInNigeria"
+  ]
+ },
+ "threads": {
+  "text": "Your landlord for Kano collect caution fee for your new place? If you no write everything down, you fit no see that money back. For Kano, agreement na everything because no specific law dey protect caution fees. Make sure your tenancy agreement and caution fee receipt clear. Did you get a receipt for your caution fee?",
+  "hashtags": [
+   "#DocOga",
+   "#KanoRent"
+  ],
+  "topic": "Tenant Rights Kano",
+  "poll": null,
+  "evening": "Many tenants for Kano don lose their caution fee because dem no get am in writing. Don't let that be you. Always insist on a separate receipt for your caution fee and make sure the agreement covers the refund terms. Paper beats memory."
+ },
+ "visual": {
+  "kicker": "pidgin explainer",
+  "layout": "poster",
+  "big": "",
+  "plate": "pile of naira notes"
+ },
+ "short": {
+  "title": "Kano caution fee? Get it in writing.",
+  "hook_sub": "No law for Kano dey protect am.",
+  "hook_say": "My guy, you just paid your caution fee for Kano and you no get paper? That money fit disappear. For Kano, there is no specific law about caution fees.",
+  "tips": [
+   {
+    "text": "No Kano law",
+    "sub": "Agreement is your only shield.",
+    "say": "The law for Kano State no get any special rule for caution fees. Your tenancy agreement is the only thing that will protect you, my brother."
+   },
+   {
+    "text": "Write it down",
+    "sub": "Amount, purpose, refund terms.",
+    "say": "Make sure you write down the exact amount, why your landlord collect am, and when and how you go get your money back. Don't just agree with mouth."
+   },
+   {
+    "text": "Separate receipt",
+    "sub": "Not part of rent receipt.",
+    "say": "Always collect a separate receipt for your caution fee. E no suppose to be part of your normal rent receipt. Keep that paper safe."
+   },
+   {
+    "text": "Protect yourself",
+    "sub": "Use DocOga’s free tools.",
+    "say": "Protect your money and your rights. Use DocOga’s free Caution Fee Receipt and Tenancy Agreement tools. They are free to start, two minutes."
+   }
+  ],
+  "hook_text": "KANO CAUTION FEE?\nGET IT IN WRITING.",
+  "series": {
+   "slug": "repairs-and-moving-in",
+   "name": "Repairs and moving in",
+   "part": 3,
+   "total": 5,
+   "label": "Report it in writing"
+  }
+ },
+ "why": "This pidgin post addresses Tunde's pain point regarding caution fees, which is relevant for a new renter in Kano where no specific law on caution fees exists, making documentation crucial, and aligns with the payday window and year-end pressure to secure housing.",
+ "tool": "caution-fee",
+ "tool_routed": false,
+ "reader": "tunde",
+ "news_hook": null,
+ "quiz": null,
+ "gates": [
+  "citation",
+  "verification",
+  "lint",
+  "repetition",
+  "shape"
+ ],
+ "note": ""
+}

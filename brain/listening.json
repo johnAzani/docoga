@@ -1,6 +1,15 @@
 {
- "pulled_at": "2026-11-29T07:50:32+00:00",
- "items": [],
+ "pulled_at": "2026-11-30T00:31:21+00:00",
+ "items": [
+  {
+   "title": "My Landlord Refused To Refund My Remaining",
+   "url": "https://www.nairaland.com/8788031/landlord-refused-refund-remaining",
+   "board": "family",
+   "source": "Nairaland",
+   "order": 8788031,
+   "score": 7
+  }
+ ],
  "answered": [
   {
    "date": "2026-10-30",
@@ -45,7 +54,26 @@
    "kind": "answer_page",
    "state_slug": "lagos",
    "topic": "notice_ladder"
+  },
+  {
+   "date": "2026-11-30",
+   "url": "https://docoga.com.ng/guides/advance-rent-in-kwara-what-the-law-actually-says",
+   "title": "Advance Rent in Kwara: What the Law Actually Says",
+   "kind": "answer_page",
+   "state_slug": "kwara",
+   "topic": "advance_rent"
   }
  ],
- "sources": []
+ "sources": [
+  "Nairaland Properties: 66",
+  "Nairaland Family: 60",
+  "Nairaland Politics: 65"
+ ],
+ "answer_log": [
+  {
+   "at": "2026-11-30T00:38:46+00:00",
+   "outcome": "drafted",
+   "reason": "https://docoga.com.ng/guides/advance-rent-in-kwara-what-the-law-actually-says"
+  }
+ ]
 }

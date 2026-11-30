@@ -1,5 +1,5 @@
 {
- "fetched": "2026-11-29T07:50:13+00:00",
+ "fetched": "2026-11-30T00:31:00+00:00",
  "sources": [
   "Punch: 30 stories",
   "Vanguard: 20 stories",
@@ -11,37 +11,28 @@
  ],
  "items": [
   {
-   "title": "EPL: Man United battered again as Brentford secure historic victory",
-   "link": "https://www.premiumtimesng.com/sports/football/928697-epl-man-united-battered-again-as-brentford-secure-historic-victory.html",
-   "published": "2026-11-28T22:50:05+00:00",
+   "title": "Magodo: Landlords accuse Lagos estate residents of assaulting truck drivers",
+   "link": "https://punchng.com/magodo-landlords-accuse-lagos-estate-residents-of-assaulting-truck-drivers/?utm_source=rss.punchng.com&utm_medium=web",
+   "published": "2026-11-30T00:14:10+00:00",
+   "source": "Punch",
+   "score": 18,
+   "matched": [
+    "landlord",
+    "landlords"
+   ],
+   "summary": "Shangisha landlords accuse Magodo residents of assaulting truck drivers and blocking access to land allocated after a Supreme Court judgment, as Lagos inte Read More: https://punchng.com/magodo-landlo"
+  },
+  {
+   "title": "NELFUND: Millions of families will remember Tinubu for years, LMI chief says",
+   "link": "https://www.premiumtimesng.com/news/more-news/928866-nelfund-millions-of-families-will-remember-tinubu-for-years-lmi-chief-says.html",
+   "published": "2026-11-29T18:03:19+00:00",
    "source": "Premium Times",
-   "score": 6,
+   "score": 4,
    "matched": [
-    "rent"
+    "rent",
+    "rents"
    ],
-   "summary": "Brentford recorded their first league victory at Old Trafford in 89 years with a 4-0 win over Manchester United, while Leeds United defeated Coventry City 3-0, with Frank Onyeka featuring for the visi"
-  },
-  {
-   "title": "Best Phones of 2026: How Samsung, Apple, Xiaomi raised the bar for different users",
-   "link": "https://www.vanguardngr.com/2026/11/best-phones-of-2026-how-samsung-apple-xiaomi-raised-the-bar-for-different-users/",
-   "published": "2026-11-29T06:27:02+00:00",
-   "source": "Vanguard",
-   "score": 6,
-   "matched": [
-    "rent"
-   ],
-   "summary": "From battery anxiety and poor photography to sluggish performance and limited productivity, smartphone makers rolled out devices in 2026 designed to address everyday consumer frustrations. The post Be"
-  },
-  {
-   "title": "Females more affected as 39,315 people currently receive HIV treatment in Abia — Agency",
-   "link": "https://www.vanguardngr.com/2026/11/females-more-affected-as-39315-people-currently-receive-hiv-treatment-in-abia-agency/",
-   "published": "2026-11-29T06:46:11+00:00",
-   "source": "Vanguard",
-   "score": 6,
-   "matched": [
-    "rent"
-   ],
-   "summary": "Ukaegbu said the reduction was achieved alongside an increase in testing, which she attributed to improved efforts to identify infections and strengthen the state's HIV response. The post Females more"
+   "summary": "Mr Esiekpe said the interest-free student loan scheme had eased the financial burden on parents and offered hope to young Nigerians who might otherwise have dropped out of school The post NELFUND: Mil"
   }
  ]
 }

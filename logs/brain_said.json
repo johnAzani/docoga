@@ -618,5 +618,33 @@
   "tool": "notice-to-quit",
   "tool_routed": false,
   "news_hook": null
+ },
+ {
+  "date": "2026-12-02",
+  "theme": "kano-caution-fee-no-statute-story",
+  "headline": "Your landlord for Kano collect caution fee?",
+  "post_type": "pidgin",
+  "hook_type": "STORY",
+  "state": "kano",
+  "fact_ids": [
+   "kano:caution_fee:1",
+   "kano:caution_fee:1",
+   "kano:caution_fee:1",
+   "kano:caution_fee:1",
+   "kano:caution_fee:1",
+   "kano:caution_fee:1",
+   "kano:caution_fee:1",
+   "kano:caution_fee:1",
+   "kano:caution_fee:1",
+   "kano:caution_fee:1",
+   "kano:caution_fee:1"
+  ],
+  "recalled": 0,
+  "plate": "pile of naira notes",
+  "short": true,
+  "reader": "tunde",
+  "tool": "caution-fee",
+  "tool_routed": false,
+  "news_hook": null
  }
 ]
