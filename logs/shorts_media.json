@@ -1,19 +1,6 @@
 {
   "history": [
     {
-      "date": "2026-11-06",
-      "video_id": "VjhYDjCwmtY",
-      "title": "Renewing your tenancy? Do it right (part 5 of 5) #Shorts",
-      "url": "https://docoga-pass.johnazani.workers.dev/m/sNVxJULAl-egdC0figEdd0pnIVKJC_sB.mp4",
-      "name": "sNVxJULAl-egdC0figEdd0pnIVKJC_sB",
-      "bytes": 44618231,
-      "hosted_at": "2026-11-06T17:18:10+00:00",
-      "expires_at": "2026-11-07T23:18:10+00:00",
-      "run_id": "42257626279",
-      "series": "Part 5 of 5 · Tenancy agreement",
-      "series_topic": "Tenancy agreement"
-    },
-    {
       "date": "2026-11-09",
       "video_id": "MhWB4IN3a-A",
       "title": "Kwara notice to quit: How long is it? (part 1 of 5) #Shorts",
@@ -181,18 +168,31 @@
       "run_id": "45863922444",
       "series": "",
       "series_topic": ""
+    },
+    {
+      "date": "2026-11-30",
+      "video_id": "O3UJ5G9lLVQ",
+      "title": "Rent receipt in Nigeria: pay without a receipt, pay twice #Shorts",
+      "url": "https://docoga-pass.johnazani.workers.dev/m/jLRK1CzjJUAU6qZc3pKKBhOttuZCgksf.mp4",
+      "name": "jLRK1CzjJUAU6qZc3pKKBhOttuZCgksf",
+      "bytes": 52637955,
+      "hosted_at": "2026-11-30T17:16:18+00:00",
+      "expires_at": "2026-12-01T23:16:18+00:00",
+      "run_id": "46468385700",
+      "series": "",
+      "series_topic": ""
     }
   ],
   "latest": {
-    "date": "2026-11-26",
-    "video_id": "jwkt5eEheH0",
-    "title": "Moving into a rented flat in Nigeria: skip the photos, pay for old damage #Shorts",
-    "url": "https://docoga-pass.johnazani.workers.dev/m/DXz4HAIOpLoPfeWjYImHUOzZLU2s4fPO.mp4",
-    "name": "DXz4HAIOpLoPfeWjYImHUOzZLU2s4fPO",
-    "bytes": 49880705,
-    "hosted_at": "2026-11-26T17:16:15+00:00",
-    "expires_at": "2026-11-27T23:16:15+00:00",
-    "run_id": "45863922444",
+    "date": "2026-11-30",
+    "video_id": "O3UJ5G9lLVQ",
+    "title": "Rent receipt in Nigeria: pay without a receipt, pay twice #Shorts",
+    "url": "https://docoga-pass.johnazani.workers.dev/m/jLRK1CzjJUAU6qZc3pKKBhOttuZCgksf.mp4",
+    "name": "jLRK1CzjJUAU6qZc3pKKBhOttuZCgksf",
+    "bytes": 52637955,
+    "hosted_at": "2026-11-30T17:16:18+00:00",
+    "expires_at": "2026-12-01T23:16:18+00:00",
+    "run_id": "46468385700",
     "series": "",
     "series_topic": ""
   }
