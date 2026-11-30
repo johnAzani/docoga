@@ -86,18 +86,18 @@ Threads engagement by posting hour (WAT): 20:00 → 3.0, 13:00 → 0.86, 7:00 �
 - last deep research: 2026-11-16 (14 day(s) ago) — **Dive: the sentinel's false alarm, the FCT bill's true stage, and the week's
 - field map verified: 2026-11-07 (23 day(s) ago)
 - field pulled 2026-11-30: 11 item(s) from 4 competitor(s); not watchable at ₦0: @legalfriendng — Real Estate Lawyer (TikTok), @talk360law — KING, ESQ. (TikTok), @theonlybusayoadesanya (TikTok)
+- Mushrooms.ng blog — Single woman safe flatmate lagos; Student housing unilag yaba guide; Avoid rental scams jiji nigeria
 - NigeriaBuildingCost — tenancy agreement generator — Shop office lease agreement nigeria key clauses; How to recover unpaid rent nigeria landlord notices; Joint venture agreement landowner developer nigeria
-- Mushrooms.ng blog — Avoid rental scams jiji nigeria; Complete guide renting gbagada 2026; Complete guide renting magodo 2026
 - Lexpraxis Solicitors blog — HOW TO OBTAIN A MONEY LENDERS LICENSE IN ABUJA; HOW TO RENEW A NITDA LICENSE IN NIGERIA
 - Legalnaija templates — Winning the Award Is Only Half the Battle: Lessons from the Lagos Inte
 - ⚔️ collision: NigeriaBuildingCost — tenancy agreement generator — "Shop office lease agreement nigeria key clauses" (2026-11-26) ↔ /tenancy-agreement-sample-nigeria (ours, published 2026-11-03) → the brain is told to point there
 - ⚔️ collision: NigeriaBuildingCost — tenancy agreement generator — "How to recover unpaid rent nigeria landlord notices" (2026-11-25) ↔ /demand-letter-rent-arrears-nigeria (ours, published 2026-11-04) → the brain is told to point there
+- ◻ uncovered: Mushrooms.ng blog — "Single woman safe flatmate lagos" (2026-11-30) — no DocOga page answers this title; a Growth candidate, not an order
+- ◻ uncovered: Mushrooms.ng blog — "Student housing unilag yaba guide" (2026-11-30) — no DocOga page answers this title; a Growth candidate, not an order
 - ◻ uncovered: Legalnaija templates — "Winning the Award Is Only Half the Battle: Lessons from the Lagos Inte" (2026-11-28) — no DocOga page answers this title; a Growth candidate, not an order
 - ◻ uncovered: Lexpraxis Solicitors blog — "HOW TO OBTAIN A MONEY LENDERS LICENSE IN ABUJA" (2026-11-26) — no DocOga page answers this title; a Growth candidate, not an order
 - ◻ uncovered: Mushrooms.ng blog — "Avoid rental scams jiji nigeria" (2026-11-26) — no DocOga page answers this title; a Growth candidate, not an order
 - ◻ uncovered: Mushrooms.ng blog — "Complete guide renting gbagada 2026" (2026-11-26) — no DocOga page answers this title; a Growth candidate, not an order
-- ◻ uncovered: Mushrooms.ng blog — "Complete guide renting magodo 2026" (2026-11-26) — no DocOga page answers this title; a Growth candidate, not an order
-- ◻ uncovered: Mushrooms.ng blog — "How to find flat lagos" (2026-11-26) — no DocOga page answers this title; a Growth candidate, not an order
 - rival prices: NigeriaBuildingCost — tenancy agreement generator — ₦4,000, ₦500, as mapped
 - rival prices: DIYLaw — ₦5,000, ₦2,000, ₦3,500, as mapped
 - rival prices: SabiLaw Solutions — ₦3,200, as mapped
@@ -114,6 +114,8 @@ Threads engagement by posting hour (WAT): 20:00 → 3.0, 13:00 → 0.86, 7:00 �
 - watching: "How to find flat lagos" — seen 1× (brief at 2)
 - watching: "HOW TO OBTAIN A MONEY LENDERS LICENSE IN ABUJA" — seen 1× (brief at 2)
 - watching: "Winning the Award Is Only Half the Battle: Lessons from the Lagos Inte" — seen 1× (brief at 2)
+- watching: "Single woman safe flatmate lagos" — seen 1× (brief at 2)
+- watching: "Student housing unilag yaba guide" — seen 1× (brief at 2)
 - declined: "House for rent captions nigeria"; "House for rent captions nigeria"; "Land purchase documents nigeria agreement receipt "
 
 ### Law watch — are the bills on our pages still bills

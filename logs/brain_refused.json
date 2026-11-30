@@ -1,6 +1,29 @@
 [
  {
   "date": "2026-12-01",
+  "at": "2026-11-30T09:54:47+01:00",
+  "short_day": true,
+  "state": "rivers",
+  "problems": [
+   "quiz.explanation must carry the section of its fact (Landlord and Tenant Law, Cap. 75, s.75(1))",
+   "a cited post names the section number (e.g. s.5) in its copy",
+   "short.tips[1].text: 1-5 words, <= 30 characters",
+   "short.tips[2].text: 1-5 words, <= 30 characters",
+   "short.tips[3].text: 1-5 words, <= 30 characters",
+   "short.tips[4].text: 1-5 words, <= 30 characters"
+  ]
+ },
+ {
+  "date": "2026-11-30",
+  "at": "2026-11-30T09:52:23+01:00",
+  "short_day": true,
+  "state": "enugu",
+  "problems": [
+   "short.title: 1-64 characters"
+  ]
+ },
+ {
+  "date": "2026-12-01",
   "at": "2026-11-30T01:34:22+01:00",
   "short_day": true,
   "state": "rivers",
@@ -395,25 +418,6 @@
   "state": "edo",
   "problems": [
    "verifier: claim [edo:first_six_months:1] not supported — The fact states the landlord 'may not give notice to quit or recover possession during the first six months of the tenancy — except on the orde"
-  ]
- },
- {
-  "date": "2026-11-16",
-  "at": "2026-11-15T01:33:34+01:00",
-  "short_day": true,
-  "state": "cross-river",
-  "problems": [
-   "a cited post names the section number (e.g. s.5) in its copy",
-   "fact id typed into the copy: cross-river:advance_rent:1, cross-river:premium:1 — ids live only in `claims`, never in words a reader sees"
-  ]
- },
- {
-  "date": "2026-11-16",
-  "at": "2026-11-14T07:55:51+01:00",
-  "short_day": true,
-  "state": "cross-river",
-  "problems": [
-   "headline is 73 characters; max 70"
   ]
  }
 ]
