@@ -646,5 +646,21 @@
   "tool": "caution-fee",
   "tool_routed": false,
   "news_hook": null
+ },
+ {
+  "date": "2026-12-01",
+  "theme": "rivers-whose-repair-is-it",
+  "headline": "In Rivers, who fixes the leaky roof?",
+  "post_type": "state_spotlight",
+  "hook_type": "CURIOSITY",
+  "state": "rivers",
+  "fact_ids": [],
+  "recalled": 0,
+  "plate": "leaky roof bucket",
+  "short": true,
+  "reader": "okafor",
+  "tool": "tenant-rights",
+  "tool_routed": false,
+  "news_hook": null
  }
 ]

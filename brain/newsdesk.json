@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-01T00:30:58+00:00",
+ "fetched": "2026-12-01T16:27:26+00:00",
  "sources": [
   "Punch: 30 stories",
   "Vanguard: 20 stories",
@@ -9,5 +9,18 @@
   "The Guardian Nigeria: unreachable (HTTP Error 403: Forbidden)",
   "Nairametrics: 20 stories"
  ],
- "items": []
+ "items": [
+  {
+   "title": "NASSI seeks N5trn MSME funding, says N200bn intervention fund too small to make impact",
+   "link": "https://businessday.ng/news/article/nassi-seeks-n5trn-msme-funding-says-n200bn-intervention-fund-too-small-to-make-impact/",
+   "published": "2026-12-01T15:48:31+00:00",
+   "source": "BusinessDay",
+   "score": 4,
+   "matched": [
+    "sme",
+    "small business"
+   ],
+   "summary": "…urges banks to allocate 50% of lending to small businesses The Nigerian Association of Small Scale Industrialists (NASSI) has called read more NASSI seeks N5trn MSME funding, says N200bn intervention"
+  }
+ ]
 }
