@@ -1,0 +1,556 @@
+{
+ "id": "dd12",
+ "number": 12,
+ "title": "Caution Fee and Premiums: What Landlords Cannot Demand",
+ "kicker": "DOCOGA — DEEP-DIVE · EPISODE 12",
+ "disclaimer": "GENERAL INFORMATION · NOT LEGAL ADVICE · RULES VARY BY STATE AND AGREEMENT",
+ "voice": {
+  "_locked": "LOCKED by the owner 14 Oct 2026 — must equal tools/deepdive.py LOCKED_VOICE_*; the engine refuses anything else",
+  "name": "Orus",
+  "instruction": "Narrate this in a natural Nigerian English accent, like a confident Lagos radio presenter:"
+ },
+ "audio": {
+  "_comment": "Sound plan — synthesized by tools/soundkit.py, cued from the beats (python3 tools/deepdive.py dd2 cues). Bed levels are dB(A) relative to the narrator's speech; SFX are dB below the voice peak. Run #1 (-27 raw) was inaudible on phones — these are broadcast-documentary levels.",
+  "bed": true,
+  "bpm": 72,
+  "seed": 7,
+  "bed_gap_db": -8,
+  "bed_speech_db": -16,
+  "sfx_db": -12,
+  "hit_db": -9,
+  "tick_db": -16,
+  "riser_db": -14,
+  "stinger_db": -9,
+  "tail_fade_s": 4
+ },
+ "youtube": {
+  "title": "Caution Fee, Commitment Fee: What Landlords Cannot Demand In Edo & Lagos (Deep-Dive 12)",
+  "description": "Are you paying extra 'caution fees' or 'premiums' on top of your rent? Many landlords and agents demand these, but are they legal? This Deep-Dive episode explores the tenancy laws in Edo and Lagos States.\n\nLearn about Edo State's strict 'no premium' rule and the powerful self-help remedy tenants have to recover unlawful payments. Discover how Lagos State regulates 'security deposits' and the crucial role of separate receipts and six-monthly accounts.\n\nDon't fall for illegal demands. Understand the difference between lawful security deposits and unlawful premiums. We also clarify the 'bill vs. law' trap in Lagos State, ensuring you rely only on current, verified statutes.\n\nProtect your hard-earned money and know your rights as a Nigerian tenant. DocOga helps you generate essential documents like Rent Receipts and Caution Fee Receipts in minutes, free to start. Get an Oga Pass for ₦2,000 for 30 days for unlimited documents.\n\nhttps://docoga.com.ng\nGeneral information, not legal advice.",
+  "tags": [
+   "caution fee",
+   "rent in nigeria",
+   "tenancy law nigeria",
+   "edo state tenancy law",
+   "lagos tenancy law",
+   "landlord tenant rights",
+   "rent receipt",
+   "security deposit",
+   "unlawful demands",
+   "nigerian tenants",
+   "docoga",
+   "rent payment",
+   "property law nigeria",
+   "nigerian landlord"
+  ]
+ },
+ "cover": {
+  "img": "naira",
+  "kicker": "KNOW YOUR RIGHTS",
+  "line1": "CAUTION FEE",
+  "highlight": "TRAP",
+  "label": "Deep-Dive",
+  "line2": "What Landlords Cannot",
+  "line3": "Demand In Edo & Lagos",
+  "sub": "Is that 'security deposit' legal? Find out."
+ },
+ "sections": [
+  {
+   "n": 1,
+   "title": "The Hook"
+  },
+  {
+   "n": 2,
+   "title": "The Nigerian Reality"
+  },
+  {
+   "n": 3,
+   "title": "Edo State’s Strict Stance: No Premiums!"
+  },
+  {
+   "n": 4,
+   "title": "The Self-Help Remedy in Edo"
+  },
+  {
+   "n": 5,
+   "title": "Lagos: Regulating, Not Banning"
+  },
+  {
+   "n": 6,
+   "title": "The Importance of Receipts in Lagos"
+  },
+  {
+   "n": 7,
+   "title": "What is a Lawful Security Deposit?"
+  },
+  {
+   "n": 8,
+   "title": "The “Bill vs. Law” Trap"
+  },
+  {
+   "n": 9,
+   "title": "The Law, and DocOga"
+  }
+ ],
+ "beats": [
+  {
+   "sec": 1,
+   "trig": null,
+   "head": "Extra Fees Wahala",
+   "sub": "Landlords and agents demand more than rent",
+   "img": "naira",
+   "shot": "naira banknotes stacked"
+  },
+  {
+   "sec": 1,
+   "trig": [
+    "those",
+    "extra",
+    "monies"
+   ],
+   "head": "The 'Extra Monies'",
+   "sub": "Caution, commitment, agency, goodwill fees",
+   "img": "pen",
+   "shot": "hand holding pen"
+  },
+  {
+   "sec": 1,
+   "trig": [
+    "are",
+    "actually",
+    "unlawful"
+   ],
+   "head": "Unlawful Demands?",
+   "sub": "Many additional fees go against the law",
+   "img": "court",
+   "shot": "court gavel and books"
+  },
+  {
+   "sec": 1,
+   "trig": [
+    "laws",
+    "of",
+    "edo"
+   ],
+   "head": "Edo vs. Lagos Law",
+   "sub": "Different states, different rules on charges",
+   "img": "rooftops",
+   "shot": "city rooftops panorama"
+  },
+  {
+   "sec": 1,
+   "trig": [
+    "open",
+    "your",
+    "eyes"
+   ],
+   "head": "Know Your Rights",
+   "sub": "Empower yourself against illegal demands",
+   "img": "phone",
+   "shot": "smartphone showing document"
+  },
+  {
+   "sec": 2,
+   "trig": null,
+   "head": "Caution Fee: The Norm?",
+   "sub": "Often seen as standard, but is it legal?",
+   "img": "kiosk",
+   "shot": "street vendor kiosk"
+  },
+  {
+   "sec": 2,
+   "trig": [
+    "just",
+    "clever",
+    "ways"
+   ],
+   "head": "Clever Money Traps",
+   "sub": "Fees for 'commitment,' 'goodwill,' 'processing'",
+   "img": "naira",
+   "shot": "naira coins scattered"
+  },
+  {
+   "sec": 2,
+   "trig": [
+    "always",
+    "normal"
+   ],
+   "head": "Not Always Normal",
+   "sub": "Some demands are unlawful exploitation",
+   "img": "court",
+   "shot": "courtroom empty"
+  },
+  {
+   "sec": 3,
+   "trig": null,
+   "head": "Edo's Strong Protection",
+   "sub": "State law is crystal clear on charges",
+   "img": "artisan",
+   "shot": "wood carver's workshop"
+  },
+  {
+   "sec": 3,
+   "trig": [
+    "it",
+    "is",
+    "unlawful"
+   ],
+   "head": "No Premiums Allowed",
+   "sub": "Cannot demand loan or premium for tenancy",
+   "img": "naira",
+   "shot": "naira notes on table"
+  },
+  {
+   "sec": 3,
+   "trig": [
+    "or",
+    "goodwill",
+    "if"
+   ],
+   "head": "All Extra Fees Banned",
+   "sub": "Caution, commitment, goodwill are prohibited",
+   "img": "door",
+   "shot": "apartment door closed"
+  },
+  {
+   "sec": 3,
+   "trig": [
+    "truly",
+    "stands",
+    "out"
+   ],
+   "head": "Edo: Tenant Friendly",
+   "sub": "Specific provision protects against exploitation",
+   "img": "rooftops",
+   "shot": "city skyline morning"
+  },
+  {
+   "sec": 4,
+   "trig": null,
+   "head": "Edo's Tenant Power",
+   "sub": "Law gives you a direct way to recover",
+   "img": "keke",
+   "shot": "tricycle on street"
+  },
+  {
+   "sec": 4,
+   "trig": [
+    "unlawful",
+    "payment",
+    "is"
+   ],
+   "head": "Recover Unlawful Fees",
+   "sub": "Any illegal payment is recoverable by tenant",
+   "img": "naira",
+   "shot": "naira coins in hand"
+  },
+  {
+   "sec": 4,
+   "trig": [
+    "deduct",
+    "that",
+    "payment"
+   ],
+   "head": "Deduct from Next Rent",
+   "sub": "You can subtract from future rent payments",
+   "img": "calendar",
+   "shot": "calendar with payment dates"
+  },
+  {
+   "sec": 5,
+   "trig": null,
+   "head": "Lagos: Regulating Fees",
+   "sub": "Different approach to extra charges",
+   "img": "danfo",
+   "shot": "danfo bus in traffic"
+  },
+  {
+   "sec": 5,
+   "trig": [
+    "doesn't",
+    "use",
+    "the"
+   ],
+   "head": "No 'Caution Fee'",
+   "sub": "Lagos Law regulates 'security deposits'",
+   "img": "letter",
+   "shot": "tenancy agreement document"
+  },
+  {
+   "sec": 5,
+   "trig": [
+    "ask",
+    "for",
+    "a"
+   ],
+   "head": "Rules for Deposits",
+   "sub": "Landlord can ask, but with strict rules",
+   "img": "court",
+   "shot": "judge's gavel"
+  },
+  {
+   "sec": 6,
+   "trig": null,
+   "head": "Receipts are Key",
+   "sub": "Documentation is your shield in Lagos",
+   "img": "pen",
+   "shot": "hand signing receipt"
+  },
+  {
+   "sec": 6,
+   "trig": [
+    "issue",
+    "a",
+    "separate",
+    "receipt"
+   ],
+   "head": "Demand Separate Receipts",
+   "sub": "For deposits, services, and service charges",
+   "img": "letter",
+   "shot": "rent receipt form"
+  },
+  {
+   "sec": 6,
+   "trig": [
+    "written",
+    "account",
+    "at"
+   ],
+   "head": "Six-Monthly Account",
+   "sub": "Entitled to how deposit money was disbursed",
+   "img": "calendar",
+   "shot": "calendar page"
+  },
+  {
+   "sec": 6,
+   "trig": [
+    "transparency",
+    "is",
+    "key"
+   ],
+   "head": "Transparency is Key",
+   "sub": "Prevents fraud, ensures proper use of funds",
+   "img": "phone",
+   "shot": "phone displaying a spreadsheet"
+  },
+  {
+   "sec": 7,
+   "trig": null,
+   "head": "Lawful Deposit Defined",
+   "sub": "What a true security deposit covers",
+   "img": "door",
+   "shot": "door lock"
+  },
+  {
+   "sec": 7,
+   "trig": [
+    "to",
+    "cover",
+    "specific"
+   ],
+   "head": "Covers Liabilities",
+   "sub": "For arrears, damages, or cleaning costs",
+   "img": "naira",
+   "shot": "money being counted"
+  },
+  {
+   "sec": 7,
+   "trig": [
+    "not",
+    "an",
+    "arbitrary"
+   ],
+   "head": "Not Just Any Fee",
+   "sub": "It's not an arbitrary fee for tenancy grant",
+   "img": "court",
+   "shot": "legal books"
+  },
+  {
+   "sec": 7,
+   "trig": [
+    "clearly",
+    "articulate",
+    "what"
+   ],
+   "head": "Purpose Must Be Clear",
+   "sub": "Be cautious if purpose is vague or high",
+   "img": "phone",
+   "shot": null
+  },
+  {
+   "sec": 8,
+   "trig": null,
+   "head": "The 'Bill vs. Law' Trap",
+   "sub": "Distinguish proposals from actual statutes",
+   "img": "letter",
+   "shot": "document with 'bill' header"
+  },
+  {
+   "sec": 8,
+   "trig": [
+    "not",
+    "yet",
+    "law"
+   ],
+   "head": "Still a Proposal",
+   "sub": "Lagos bill is NOT yet an operative law",
+   "img": "calendar",
+   "shot": "calendar with future date"
+  },
+  {
+   "sec": 8,
+   "trig": [
+    "rely",
+    "on",
+    "the"
+   ],
+   "head": "Use Existing Statutes",
+   "sub": "Trust verified laws, not unconfirmed reports",
+   "img": "court",
+   "shot": "statute book"
+  },
+  {
+   "sec": 9,
+   "trig": null,
+   "head": "DocOga: Your Defender",
+   "sub": "Knowledge and documents are your power",
+   "img": "phone",
+   "shot": "smartphone on desk"
+  },
+  {
+   "sec": 9,
+   "trig": [
+    "unlawful",
+    "premiums",
+    "and"
+   ],
+   "head": "Protect Your Money",
+   "sub": "Know state rules on fees and deposits",
+   "img": "naira",
+   "shot": "naira notes neatly stacked"
+  },
+  {
+   "sec": 9,
+   "trig": [
+    "this",
+    "is",
+    "where"
+   ],
+   "head": "DocOga Helps You",
+   "sub": "Generate receipts in two minutes, free to start",
+   "img": "letter",
+   "shot": "printed receipt"
+  },
+  {
+   "sec": 9,
+   "trig": [
+    "two",
+    "thousand",
+    "naira"
+   ],
+   "head": "Oga Pass: ₦2,000",
+   "sub": "Unlimited documents for 30 days",
+   "img": "phone",
+   "shot": "phone displaying docoga app"
+  },
+  {
+   "sec": 9,
+   "trig": [
+    "general",
+    "information",
+    "not"
+   ],
+   "head": "Legal Disclaimer",
+   "sub": "General information, not legal advice",
+   "img": "court",
+   "shot": "courtroom empty"
+  },
+  {
+   "sec": 9,
+   "trig": [
+    "not",
+    "legal",
+    "advice"
+   ],
+   "head": "DOCOGA",
+   "sub": "docoga.com.ng — link in the description",
+   "img": "celebration",
+   "shot": null,
+   "endcard": true
+  }
+ ],
+ "brain": {
+  "written": "2026-12-01T01:35:46+01:00",
+  "theme": "caution-fee-premiums-unlawful-demands",
+  "claims": [
+   {
+    "text": "It is unlawful for anyone, in consideration of the grant, continuance, surrender or giving up of a tenancy, to require or receive any loan or premium in Edo State.",
+    "fact_id": "edo:premium:1"
+   },
+   {
+    "text": "Any such payment is recoverable by the tenant and may, without prejudice to any other method of recovery, be deducted from rent payable to the landlord at any time in Edo State.",
+    "fact_id": "edo:premium:1"
+   },
+   {
+    "text": "That is the statutory basis for resisting a caution deposit or “commitment fee” demanded purely as the price of being granted or continuing the tenancy in Edo State.",
+    "fact_id": "edo:premium:2"
+   },
+   {
+    "text": "It gives the tenant a self-help remedy: deduct it from the next rent in Edo State.",
+    "fact_id": "edo:premium:2"
+   },
+   {
+    "text": "The 2011 Law in Lagos State does not use the words “caution fee” but regulates the money taken alongside rent: a security deposit, charges for services and facilities, and service charges.",
+    "fact_id": "lagos:caution_fee:1"
+   },
+   {
+    "text": "For each, the landlord owes the tenant a separate receipt in Lagos State.",
+    "fact_id": "lagos:caution_fee:1"
+   },
+   {
+    "text": "The landlord also owes the tenant a six-monthly written account of how the money was disbursed in Lagos State.",
+    "fact_id": "lagos:caution_fee:1"
+   },
+   {
+    "text": "Every landlord shall issue a receipt on payment of rent in Lagos State.",
+    "fact_id": "lagos:receipts:1"
+   },
+   {
+    "text": "The receipt must state the date on which the rent was received in Lagos State.",
+    "fact_id": "lagos:receipts:2"
+   },
+   {
+    "text": "The receipt must state the names and addresses of the landlord and the tenant in Lagos State.",
+    "fact_id": "lagos:receipts:3"
+   },
+   {
+    "text": "The receipt must state the description and location of the premises in Lagos State.",
+    "fact_id": "lagos:receipts:4"
+   },
+   {
+    "text": "The receipt must state the amount of rent paid in Lagos State.",
+    "fact_id": "lagos:receipts:5"
+   },
+   {
+    "text": "The receipt must state the period to which the payment relates in Lagos State.",
+    "fact_id": "lagos:receipts:6"
+   },
+   {
+    "text": "Where the landlord requires a security deposit, payment for services and facilities, or service charges in a block with common parts, the landlord or agent must issue a separate receipt, and the tenant is entitled to a written account at least every six months of how the money was disbursed in Lagos State.",
+    "fact_id": "lagos:receipts:8"
+   },
+   {
+    "text": "The Tenancy Law of 2011 remains the law of Lagos until the Assembly passes the bill and the Governor assents.",
+    "fact_id": "lagos:pending_bill:1"
+   },
+   {
+    "text": "A bill, not law, as at 3 November 2026, proposes new rules regarding agency fees and advance rent, but it is currently at the committee stage after second reading.",
+    "fact_id": "lagos:pending_bill:1"
+   },
+   {
+    "text": "The Lagos State Tenancy and Recovery of Premises Bill, 2025 passed second reading on 10 July 2025 and went to the House Committee on Housing, where it still sat in August 2026.",
+    "fact_id": "lagos:pending_bill:1",
+    "recalled": true
+   }
+  ]
+ }
+}

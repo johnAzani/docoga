@@ -1245,6 +1245,52 @@
     "beat 24 dropped: trigger 'that sixtyday clock' not spoken in section 6 after word 84"
    ],
    "run_id": "45917116861"
+  },
+  {
+   "at": "2026-12-01T01:32:55+01:00",
+   "episode": "dd12",
+   "attempt": 1,
+   "outcome": "refused",
+   "title": "Edo & Lagos: When Landlords Demand Extra Payments",
+   "problems": [
+    "total narration 976 words; need 1,100-1,800",
+    "36-48 beats (got 18)",
+    "section 1 needs at least two beats",
+    "section 2 needs at least two beats"
+   ],
+   "healed": [
+    "beat 2 dropped: trig ['diving', 'deep', 'into', 'the', 'law'] is not 2-4 words",
+    "beat 4 dropped: trig ['often', 'come', 'without', 'a', 'clear', 'explanation'] is not 2-4 words",
+    "beat 6 dropped: trig ['grant', 'continuance', 'surrender', 'or', 'giving'] is not 2-4 words",
+    "beat 9 plate 'receipt' → letter",
+    "beat 12 shot 'official document text' dropped",
+    "beat 12 dropped: trig ['does', 'not', 'use', 'the', 'words'] is not 2-4 words",
+    "beat 13 dropped: trig ['security', 'deposit', 'charges', 'for', 'services'] is not 2-4 words",
+    "beat 15 plate 'receipt' → letter",
+    "beat 16 dropped: trig ['written', 'account', 'detailing', 'how', 'the', 'money'] is not 2-4 words",
+    "beat 19 dropped: trig ['regulates', 'things', 'like', 'agents’', 'commissions'] is not 2-4 words",
+    "beat 20 dropped: trig ['law', 'of', 'lagos', 'until', 'the', 'assembly', 'passes'] is not 2-4 words",
+    "beat 21 shot 'person reading phone' dropped"
+   ],
+   "run_id": "46545780232"
+  },
+  {
+   "at": "2026-12-01T01:35:46+01:00",
+   "episode": "dd12",
+   "attempt": 2,
+   "outcome": "written",
+   "title": "Caution Fee and Premiums: What Landlords Cannot Demand",
+   "problems": [],
+   "healed": [
+    "section 4: style word rewritten",
+    "beat 9 dropped: trigger 'states specific tenancy' not spoken in section 2 after word 125",
+    "beat 17 shot 'finger pointing at phone screen' dropped",
+    "beat 17 dropped: trigger 'powerful selfhelp remedy' not spoken in section 4 after word 71",
+    "beat 20 dropped: trigger 'security deposit charges' not spoken in section 5 after word 37",
+    "beat 29 shot 'person typing on phone' dropped",
+    "beat 31 dropped: trigger 'about a new' not spoken in section 8 after word 0"
+   ],
+   "run_id": "46545780232"
   }
  ]
 }

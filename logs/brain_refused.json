@@ -1,5 +1,27 @@
 [
  {
+  "date": "2026-12-03",
+  "at": "2026-12-01T01:32:18+01:00",
+  "short_day": true,
+  "state": "abuja",
+  "problems": [
+   "verifier: legal statement not on the shelf — \"Your landlord refuses to fix that leaking roof? Don't just suffer in silence. You have rights, but you must follow steps\"",
+   "verifier: legal statement not on the shelf — \"Always notify your landlord in writing about the repair needed. This creates a record and shows you've given them a chan\"",
+   "verifier: legal statement not on the shelf — 'Obtain at least two professional quotes for the repair. This proves the work is necessary and the cost is reasonable, pr'",
+   "verifier: legal statement not on the shelf — \"After notification, give your landlord a reasonable time to carry out the repairs themselves. What's 'reasonable' depend\"",
+   "verifier: legal statement not on the shelf — 'If all steps are followed, you may repair and deduct the cost from your next rent payment. Keep all receipts and documen'"
+  ]
+ },
+ {
+  "date": "2026-12-01",
+  "at": "2026-12-01T01:31:45+01:00",
+  "short_day": true,
+  "state": "rivers",
+  "problems": [
+   "quiz.explanation must carry the section of its fact (Landlord and Tenant Law, Cap. 75, s.75(1))"
+  ]
+ },
+ {
   "date": "2026-12-01",
   "at": "2026-11-30T09:54:47+01:00",
   "short_day": true,
@@ -400,24 +422,6 @@
   "problems": [
    "a cited post names the section number (e.g. s.5) in its copy",
    "fact id typed into the copy: edo:premium:1 — ids live only in `claims`, never in words a reader sees"
-  ]
- },
- {
-  "date": "2026-11-16",
-  "at": "2026-11-15T08:00:36+01:00",
-  "short_day": true,
-  "state": "cross-river",
-  "problems": [
-   "short.title: 1-64 characters"
-  ]
- },
- {
-  "date": "2026-11-17",
-  "at": "2026-11-15T01:39:59+01:00",
-  "short_day": true,
-  "state": "edo",
-  "problems": [
-   "verifier: claim [edo:first_six_months:1] not supported — The fact states the landlord 'may not give notice to quit or recover possession during the first six months of the tenancy — except on the orde"
   ]
  }
 ]
