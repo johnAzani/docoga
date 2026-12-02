@@ -1,0 +1,96 @@
+{
+ "version": 1,
+ "status": "approved",
+ "date": "2026-12-04",
+ "generated_at": "2026-12-02T22:53:03+01:00",
+ "theme": "cross-river-rent-receipt-receipt-book",
+ "post_type": "promo",
+ "hook_type": "CURIOSITY",
+ "state": "cross-river",
+ "claims": [
+  {
+   "text": "s.34 provides for rent books and receipts",
+   "fact_id": "cross-river:rent_book:1"
+  }
+ ],
+ "recalled": [],
+ "post": {
+  "headline": "A receipt book that never runs out",
+  "lines": [
+   "Issue clean receipts in two minutes.",
+   "Every Cross River detail right on your phone.",
+   "Free to start today."
+  ],
+  "cta": "Send this to the agent or landlord who still writes receipts on loose paper.",
+  "hashtags": [
+   "#DocOga",
+   "#CrossRiver",
+   "#RentReceipt"
+  ]
+ },
+ "threads": {
+  "text": "Your receipt book is finished and you are hunting for paper at month end. Open your phone and issue a clean paper right now. No extra fees, no waiting. Which state are you renting in?",
+  "hashtags": [
+   "#DocOga",
+   "#RentReceipt"
+  ],
+  "topic": "Rent Receipt Cross River",
+  "poll": null,
+  "evening": "A receipt without proper details is just a scrap of paper in court. Keep your records clean."
+ },
+ "visual": {
+  "kicker": "Cross River rent receipt",
+  "layout": "poster",
+  "big": "",
+  "plate": "naira notes table"
+ },
+ "short": {
+  "title": "Moving out clean",
+  "hook_sub": "Protect your deposit today",
+  "hook_say": "When you are leaving the flat, do not just hand over the keys and walk away. Take these steps to protect your caution fee.",
+  "tips": [
+   {
+    "text": "Book joint inspection",
+    "sub": "Walk through every room together",
+    "say": "Book a joint inspection with your landlord before you leave so both of you agree on the condition of the walls."
+   },
+   {
+    "text": "Take clear photos",
+    "sub": "Snap every corner and fitting",
+    "say": "Take clear photos of every wall, floor, and fitting on your phone to keep as proof of how you left the place."
+   },
+   {
+    "text": "List any minor damage",
+    "sub": "Agree on repairs in writing",
+    "say": "List any minor damage clearly and agree on what needs fixing so nobody brings up surprise claims later."
+   },
+   {
+    "text": "Sign keys handover",
+    "sub": "Get written proof of return",
+    "say": "Sign a keys handover note that states the exact date and time you dropped the keys to protect your deposit."
+   }
+  ],
+  "hook_text": "MOVING OUT CLEAN",
+  "series": {
+   "slug": "repairs-and-moving-in",
+   "name": "Repairs and moving in",
+   "part": 5,
+   "total": 5,
+   "label": "Moving out clean"
+  }
+ },
+ "why": "Friday promo day for Cross River pointing at the rent receipt tool, paired with the moving out Short series, obeying all scorecard orders.",
+ "tool": "rent-receipt",
+ "tool_routed": false,
+ "reader": "okafor",
+ "news_hook": null,
+ "quiz": null,
+ "gates": [
+  "citation",
+  "verification",
+  "lint",
+  "repetition",
+  "shape"
+ ],
+ "note": ""
+}

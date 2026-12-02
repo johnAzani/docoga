@@ -662,5 +662,42 @@
   "tool": "tenant-rights",
   "tool_routed": false,
   "news_hook": null
+ },
+ {
+  "date": "2026-12-03",
+  "theme": "abuja-advance-rent-limit-recovery",
+  "headline": "12 months or two years upfront",
+  "post_type": "story",
+  "hook_type": "STAT",
+  "state": "abuja",
+  "fact_ids": [
+   "abuja:advance_rent:1",
+   "abuja:protections:1"
+  ],
+  "recalled": 0,
+  "plate": "naira notes table",
+  "short": true,
+  "reader": "tunde",
+  "tool": "tenancy-agreement",
+  "tool_routed": false,
+  "news_hook": null
+ },
+ {
+  "date": "2026-12-04",
+  "theme": "cross-river-rent-receipt-receipt-book",
+  "headline": "A receipt book that never runs out",
+  "post_type": "promo",
+  "hook_type": "CURIOSITY",
+  "state": "cross-river",
+  "fact_ids": [
+   "cross-river:rent_book:1"
+  ],
+  "recalled": 0,
+  "plate": "naira notes table",
+  "short": true,
+  "reader": "okafor",
+  "tool": "rent-receipt",
+  "tool_routed": false,
+  "news_hook": null
  }
 ]

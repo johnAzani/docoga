@@ -1,0 +1,101 @@
+{
+ "version": 1,
+ "status": "approved",
+ "date": "2026-12-03",
+ "generated_at": "2026-12-02T22:52:51+01:00",
+ "theme": "abuja-advance-rent-limit-recovery",
+ "post_type": "story",
+ "hook_type": "STAT",
+ "state": "abuja",
+ "claims": [
+  {
+   "text": "The Recovery of Premises Act sets no limit on how much rent a landlord may demand in advance in the FCT.",
+   "fact_id": "abuja:advance_rent:1"
+  },
+  {
+   "text": "A landlord may not resort to self-help. Once the seven days expire the occupier becomes a statutory tenant, removable only by a lawful court order.",
+   "fact_id": "abuja:protections:1"
+  }
+ ],
+ "recalled": [],
+ "post": {
+  "headline": "12 months or two years upfront",
+  "lines": [
+   "Tunde paid two years rent in Abuja without a signed agreement.",
+   "The Recovery of Premises Act sets no advance rent cap in the FCT.",
+   "Write every payment term down before money leaves your hand."
+  ],
+  "cta": "Send this to the friend moving into a new Abuja flat.",
+  "hashtags": [
+   "#DocOga",
+   "#AbujaLandlord",
+   "#TenancyAgreement",
+   "#AbujaTenants"
+  ]
+ },
+ "threads": {
+  "text": "An Abuja landlord asked Tunde for two years rent upfront. The law sets no limit here. A clean agreement is your only safety before you pay. Which state are you renting in?",
+  "hashtags": [
+   "#DocOga",
+   "#Abuja"
+  ],
+  "topic": "Abuja Rent Rules",
+  "poll": null,
+  "evening": "Advance rent in Abuja has no statutory ceiling yet. Protect your cash with a signed agreement."
+ },
+ "visual": {
+  "kicker": "Abuja Tenant Story",
+  "layout": "poster",
+  "big": "",
+  "plate": "naira notes table"
+ },
+ "short": {
+  "title": "When the landlord demands two years rent",
+  "hook_sub": "Know your Abuja rights",
+  "hook_say": "Tunde paid two years rent in Abuja and got no signed agreement. What the law says about advance rent and how to protect yourself.",
+  "tips": [
+   {
+    "text": "Check the advance limit",
+    "sub": "No statutory cap exists in Abuja",
+    "say": "Unlike other states, the Abuja Recovery Act sets no legal limit on advance rent payments."
+   },
+   {
+    "text": "Put it in writing",
+    "sub": "Sign before paying money",
+    "say": "Every agreed term must be recorded in your tenancy agreement before cash moves."
+   },
+   {
+    "text": "Reject self help",
+    "sub": "Court order remains required",
+    "say": "A landlord cannot lock you out without following the statutory court process."
+   },
+   {
+    "text": "Make your document",
+    "sub": "Get a standard agreement",
+    "say": "Generate a clean standard agreement on your phone in two minutes at DocOga."
+   }
+  ],
+  "hook_text": "WHEN THE LANDLORD DEMANDS TWO YEARS RENT",
+  "series": {
+   "slug": "repairs-and-moving-in",
+   "name": "Repairs and moving in",
+   "part": 4,
+   "total": 5,
+   "label": "Repair and deduct"
+  }
+ },
+ "why": "The post addresses Tunde in Abuja with a story-style scenario about advance rent, using a STAT hook from the shelf and pointing to the tenancy agreement tool.",
+ "tool": "tenancy-agreement",
+ "tool_routed": false,
+ "reader": "tunde",
+ "news_hook": null,
+ "quiz": null,
+ "gates": [
+  "citation",
+  "verification",
+  "lint",
+  "repetition",
+  "shape"
+ ],
+ "note": ""
+}
