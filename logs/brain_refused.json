@@ -1,5 +1,23 @@
 [
  {
+  "date": "2026-12-04",
+  "at": "2026-12-02T01:32:20+01:00",
+  "short_day": true,
+  "state": "cross-river",
+  "problems": [
+   "headline is 73 characters; max 70"
+  ]
+ },
+ {
+  "date": "2026-12-03",
+  "at": "2026-12-02T01:31:57+01:00",
+  "short_day": true,
+  "state": "abuja",
+  "problems": [
+   "short.title: 1-64 characters"
+  ]
+ },
+ {
   "date": "2026-12-03",
   "at": "2026-12-01T17:28:19+01:00",
   "short_day": true,
@@ -404,26 +422,6 @@
   "problems": [
    "verifier: legal statement not on the shelf — 'Normal wear and tear from living in a house is the landlord expense. You do not pay for faded wall paint.'",
    "verifier: legal statement not on the shelf — 'A landlord may only deduct money for actual damage you caused, like cracked sinks, broken doors, or damaged electrical f'"
-  ]
- },
- {
-  "date": "2026-11-17",
-  "at": "2026-11-16T01:34:21+01:00",
-  "short_day": true,
-  "state": "edo",
-  "problems": [
-   "short.tips[1].text: 1-5 words, <= 30 characters"
-  ]
- },
- {
-  "date": "2026-11-16",
-  "at": "2026-11-16T01:33:23+01:00",
-  "short_day": true,
-  "state": "cross-river",
-  "problems": [
-   "verifier: legal statement not on the shelf — 'A caution fee only secures physical damage you cause.'",
-   "verifier: legal statement not on the shelf — 'It is never an advance rent deposit.'",
-   "verifier: legal statement not on the shelf — 'An agent cannot take their inspection or commission out of your caution fee deposit at signing.'"
   ]
  }
 ]
