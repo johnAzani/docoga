@@ -1,19 +1,6 @@
 {
   "history": [
     {
-      "date": "2026-11-09",
-      "video_id": "MhWB4IN3a-A",
-      "title": "Kwara notice to quit: How long is it? (part 1 of 5) #Shorts",
-      "url": "https://docoga-pass.johnazani.workers.dev/m/qj6PGIuLN3iC6z6JNxOsGavy8dCw4KaP.mp4",
-      "name": "qj6PGIuLN3iC6z6JNxOsGavy8dCw4KaP",
-      "bytes": 35244316,
-      "hosted_at": "2026-11-09T17:17:14+00:00",
-      "expires_at": "2026-11-10T23:17:14+00:00",
-      "run_id": "42660401148",
-      "series": "Part 1 of 5 · Notice to quit",
-      "series_topic": "Notice to quit"
-    },
-    {
       "date": "2026-11-10",
       "video_id": "J8KSVKlMSyA",
       "title": "Your Lagos rent receipt is a tax relief goldmine. Get it right (part 2 of 5) #Shorts",
@@ -181,19 +168,32 @@
       "run_id": "46468385700",
       "series": "",
       "series_topic": ""
+    },
+    {
+      "date": "2026-12-02",
+      "video_id": "I6E2Obotum0",
+      "title": "Kano caution fee? Get it in writing (part 3 of 5) #Shorts",
+      "url": "https://docoga-pass.johnazani.workers.dev/m/6WEYvcVJRw5pIsOqSbaBySyNiHcNCfK6.mp4",
+      "name": "6WEYvcVJRw5pIsOqSbaBySyNiHcNCfK6",
+      "bytes": 35659133,
+      "hosted_at": "2026-12-02T17:15:20+00:00",
+      "expires_at": "2026-12-03T23:15:20+00:00",
+      "run_id": "46930598981",
+      "series": "Part 3 of 5 · Repairs and moving in",
+      "series_topic": "Repairs and moving in"
     }
   ],
   "latest": {
-    "date": "2026-11-30",
-    "video_id": "O3UJ5G9lLVQ",
-    "title": "Rent receipt in Nigeria: pay without a receipt, pay twice #Shorts",
-    "url": "https://docoga-pass.johnazani.workers.dev/m/jLRK1CzjJUAU6qZc3pKKBhOttuZCgksf.mp4",
-    "name": "jLRK1CzjJUAU6qZc3pKKBhOttuZCgksf",
-    "bytes": 52637955,
-    "hosted_at": "2026-11-30T17:16:18+00:00",
-    "expires_at": "2026-12-01T23:16:18+00:00",
-    "run_id": "46468385700",
-    "series": "",
-    "series_topic": ""
+    "date": "2026-12-02",
+    "video_id": "I6E2Obotum0",
+    "title": "Kano caution fee? Get it in writing (part 3 of 5) #Shorts",
+    "url": "https://docoga-pass.johnazani.workers.dev/m/6WEYvcVJRw5pIsOqSbaBySyNiHcNCfK6.mp4",
+    "name": "6WEYvcVJRw5pIsOqSbaBySyNiHcNCfK6",
+    "bytes": 35659133,
+    "hosted_at": "2026-12-02T17:15:20+00:00",
+    "expires_at": "2026-12-03T23:15:20+00:00",
+    "run_id": "46930598981",
+    "series": "Part 3 of 5 · Repairs and moving in",
+    "series_topic": "Repairs and moving in"
   }
 }

@@ -35,6 +35,97 @@
    "door": "pixabay",
    "lane": ""
   },
+  "pixabay:201012": {
+   "n": 10,
+   "last": "2026-12-02",
+   "query": "naira banknotes nigeria",
+   "door": "pixabay",
+   "lane": ""
+  },
+  "pixabay:313345": {
+   "n": 10,
+   "last": "2026-12-02",
+   "query": "naira banknotes nigeria",
+   "door": "pixabay",
+   "lane": ""
+  },
+  "pixabay:201010": {
+   "n": 4,
+   "last": "2026-12-02",
+   "query": "naira banknotes nigeria",
+   "door": "pixabay",
+   "lane": ""
+  },
+  "pixabay:178328": {
+   "n": 4,
+   "last": "2026-12-02",
+   "query": "naira banknotes nigeria",
+   "door": "pixabay",
+   "lane": ""
+  },
+  "pixabay:107243": {
+   "n": 2,
+   "last": "2026-12-02",
+   "query": "contract signature pen nigeria",
+   "door": "pixabay",
+   "lane": ""
+  },
+  "pixabay:313951": {
+   "n": 15,
+   "last": "2026-12-02",
+   "query": "naira banknotes nigeria",
+   "door": "pixabay",
+   "lane": ""
+  },
+  "pixabay:5278": {
+   "n": 2,
+   "last": "2026-12-02",
+   "query": "lagos street nigeria",
+   "door": "pixabay",
+   "lane": ""
+  },
+  "pixabay:98445": {
+   "n": 3,
+   "last": "2026-12-02",
+   "query": "naira banknotes nigeria",
+   "door": "pixabay",
+   "lane": ""
+  },
+  "pixabay:207982": {
+   "n": 2,
+   "last": "2026-12-02",
+   "query": "paper receipt nigeria",
+   "door": "pixabay",
+   "lane": ""
+  },
+  "pixabay:28838": {
+   "n": 1,
+   "last": "2026-12-02",
+   "query": "paper documents stack nigeria",
+   "door": "pixabay",
+   "lane": ""
+  },
+  "pixabay:201013": {
+   "n": 7,
+   "last": "2026-12-02",
+   "query": "naira banknotes nigeria",
+   "door": "pixabay",
+   "lane": ""
+  },
+  "pixabay:198890": {
+   "n": 2,
+   "last": "2026-12-02",
+   "query": "contract signature pen nigeria",
+   "door": "pixabay",
+   "lane": ""
+  },
+  "pixabay:313952": {
+   "n": 15,
+   "last": "2026-12-02",
+   "query": "lagos street nigeria",
+   "door": "pixabay",
+   "lane": ""
+  },
   "pixabay:2409714": {
    "n": 9,
    "last": "2026-12-01",
@@ -147,20 +238,6 @@
    "door": "pixabay",
    "lane": ""
   },
-  "pixabay:313952": {
-   "n": 14,
-   "last": "2026-11-30",
-   "query": "lagos street nigeria",
-   "door": "pixabay",
-   "lane": ""
-  },
-  "pixabay:313951": {
-   "n": 14,
-   "last": "2026-11-30",
-   "query": "lagos street nigeria",
-   "door": "pixabay",
-   "lane": ""
-  },
   "openverse:eabdb9ef-8676-4c5f-aaff-51509ba649da": {
    "n": 1,
    "last": "2026-11-30",
@@ -203,24 +280,10 @@
    "door": "pixabay",
    "lane": ""
   },
-  "pixabay:201010": {
-   "n": 3,
-   "last": "2026-11-29",
-   "query": "naira banknotes nigeria",
-   "door": "pixabay",
-   "lane": ""
-  },
   "pixabay:118778": {
    "n": 2,
    "last": "2026-11-29",
    "query": "lagos street nigeria",
-   "door": "pixabay",
-   "lane": ""
-  },
-  "pixabay:201012": {
-   "n": 9,
-   "last": "2026-11-29",
-   "query": "naira banknotes nigeria",
    "door": "pixabay",
    "lane": ""
   },
@@ -238,24 +301,10 @@
    "door": "pixabay",
    "lane": ""
   },
-  "pixabay:313345": {
-   "n": 9,
-   "last": "2026-11-29",
-   "query": "lagos street nigeria",
-   "door": "pixabay",
-   "lane": ""
-  },
   "pixabay:144680": {
    "n": 2,
    "last": "2026-11-29",
    "query": "contract signature pen nigeria",
-   "door": "pixabay",
-   "lane": ""
-  },
-  "pixabay:178328": {
-   "n": 3,
-   "last": "2026-11-29",
-   "query": "naira banknotes nigeria",
    "door": "pixabay",
    "lane": ""
   },
@@ -1106,13 +1155,6 @@
    "door": "pixabay",
    "lane": ""
   },
-  "pixabay:201013": {
-   "n": 6,
-   "last": "2026-11-20",
-   "query": "naira banknotes nigeria",
-   "door": "pixabay",
-   "lane": ""
-  },
   "pixabay:3967": {
    "n": 1,
    "last": "2026-11-20",
@@ -1152,13 +1194,6 @@
    "n": 9,
    "last": "2026-11-19",
    "query": "keys wooden door nigeria",
-   "door": "pixabay",
-   "lane": ""
-  },
-  "pixabay:98445": {
-   "n": 2,
-   "last": "2026-11-19",
-   "query": "naira banknotes nigeria",
    "door": "pixabay",
    "lane": ""
   },
@@ -1715,13 +1750,6 @@
    "door": "pixabay",
    "lane": ""
   },
-  "pixabay:5278": {
-   "n": 1,
-   "last": "2026-11-10",
-   "query": "lagos street nigeria",
-   "door": "pixabay",
-   "lane": ""
-  },
   "pixabay:49395": {
    "n": 1,
    "last": "2026-11-10",
@@ -1733,13 +1761,6 @@
    "n": 1,
    "last": "2026-11-10",
    "query": "law books shelf nigeria",
-   "door": "pixabay",
-   "lane": ""
-  },
-  "pixabay:207982": {
-   "n": 1,
-   "last": "2026-11-10",
-   "query": "paper receipt nigeria",
    "door": "pixabay",
    "lane": ""
   },
@@ -1904,13 +1925,6 @@
    "door": "pixabay",
    "lane": ""
   },
-  "pixabay:107243": {
-   "n": 1,
-   "last": "2026-11-06",
-   "query": "contract signature pen nigeria",
-   "door": "pixabay",
-   "lane": ""
-  },
   "pixabay:185092": {
    "n": 1,
    "last": "2026-11-06",
@@ -2027,13 +2041,6 @@
    "n": 3,
    "last": "2026-11-04",
    "query": "pen on document nigeria",
-   "door": "pixabay",
-   "lane": ""
-  },
-  "pixabay:198890": {
-   "n": 1,
-   "last": "2026-11-04",
-   "query": "contract signature pen nigeria",
    "door": "pixabay",
    "lane": ""
   },
