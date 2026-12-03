@@ -699,5 +699,23 @@
   "tool": "rent-receipt",
   "tool_routed": false,
   "news_hook": null
+ },
+ {
+  "date": "2026-12-05",
+  "theme": "edo-premium-caution-fee-checklist",
+  "headline": "Edo State: What your landlord cannot charge",
+  "post_type": "checklist",
+  "hook_type": "CLAIM",
+  "state": "edo",
+  "fact_ids": [
+   "edo:premium:1"
+  ],
+  "recalled": 0,
+  "plate": "keys wooden door",
+  "short": false,
+  "reader": "okafor",
+  "tool": "caution-fee",
+  "tool_routed": false,
+  "news_hook": null
  }
 ]

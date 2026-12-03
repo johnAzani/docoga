@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-02T21:52:28+00:00",
+ "fetched": "2026-12-03T00:30:58+00:00",
  "sources": [
   "Punch: 30 stories",
   "Vanguard: 20 stories",
@@ -9,5 +9,17 @@
   "The Guardian Nigeria: unreachable (HTTP Error 403: Forbidden)",
   "Nairametrics: 20 stories"
  ],
- "items": []
+ "items": [
+  {
+   "title": "Arsenal suffer late blow as Brentford rescue draw",
+   "link": "https://www.vanguardngr.com/2026/12/arsenal-suffer-late-blow-as-brentford-rescue-draw/",
+   "published": "2026-12-02T22:41:42+00:00",
+   "source": "Vanguard",
+   "score": 6,
+   "matched": [
+    "rent"
+   ],
+   "summary": "Arsenal were rocked by Dango Ouattara's late equaliser for Brentford as the Premier League leaders were held to a 1-1 draw on Wednesday. The post Arsenal suffer late blow as Brentford rescue draw appe"
+  }
+ ]
 }

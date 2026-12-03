@@ -1,0 +1,62 @@
+{
+ "version": 1,
+ "status": "approved",
+ "date": "2026-12-05",
+ "generated_at": "2026-12-03T01:31:29+01:00",
+ "theme": "edo-premium-caution-fee-checklist",
+ "post_type": "checklist",
+ "hook_type": "CLAIM",
+ "state": "edo",
+ "claims": [
+  {
+   "text": "It is unlawful for anyone, in consideration of the grant, continuance, surrender or giving up of a tenancy, to require or receive any loan or premium.",
+   "fact_id": "edo:premium:1"
+  }
+ ],
+ "recalled": [],
+ "post": {
+  "headline": "Edo State: What your landlord cannot charge",
+  "lines": [
+   "No premium or caution fee for tenancy",
+   "Law says you can deduct it from rent",
+   "Keep your written agreement clean today"
+  ],
+  "cta": "Send this to the friend whose rent is due in Benin.",
+  "hashtags": [
+   "#DocOga",
+   "#EdoLandlord",
+   "#TenantRights"
+  ]
+ },
+ "threads": {
+  "text": "In Edo State, demanding a caution fee or loan for granting a tenancy is unlawful under the law. You can recover such payment straight from your rent. Which state are you renting in?",
+  "hashtags": [
+   "#DocOga",
+   "#EdoTenants"
+  ],
+  "topic": "Tenant Rights Edo",
+  "poll": null,
+  "evening": "A caution fee taken as a condition to grant a tenancy in Benin is unlawful. Check your agreement before you pay."
+ },
+ "visual": {
+  "kicker": "Know your rights",
+  "layout": "checklist",
+  "big": "",
+  "plate": "keys wooden door"
+ },
+ "short": null,
+ "why": "Today's checklist asset addresses Edo State tenants on the prohibition of premiums and caution fees, directing them to the caution fee tool.",
+ "tool": "caution-fee",
+ "tool_routed": false,
+ "reader": "okafor",
+ "news_hook": null,
+ "quiz": null,
+ "gates": [
+  "citation",
+  "verification",
+  "lint",
+  "repetition",
+  "shape"
+ ],
+ "note": ""
+}
