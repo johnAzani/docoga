@@ -1,19 +1,6 @@
 {
   "history": [
     {
-      "date": "2026-11-10",
-      "video_id": "J8KSVKlMSyA",
-      "title": "Your Lagos rent receipt is a tax relief goldmine. Get it right (part 2 of 5) #Shorts",
-      "url": "https://docoga-pass.johnazani.workers.dev/m/IUsJZUqEOFWh3TbDdWia4s-xlz3srClb.mp4",
-      "name": "IUsJZUqEOFWh3TbDdWia4s-xlz3srClb",
-      "bytes": 54697183,
-      "hosted_at": "2026-11-10T17:20:06+00:00",
-      "expires_at": "2026-11-11T23:20:06+00:00",
-      "run_id": "42860435347",
-      "series": "Part 2 of 5 · Notice to quit",
-      "series_topic": "Notice to quit"
-    },
-    {
       "date": "2026-11-11",
       "video_id": "OJgeU5MTx60",
       "title": "After the notice expires (part 3 of 5) #Shorts",
@@ -181,19 +168,32 @@
       "run_id": "46930598981",
       "series": "Part 3 of 5 · Repairs and moving in",
       "series_topic": "Repairs and moving in"
+    },
+    {
+      "date": "2026-12-03",
+      "video_id": "ThMs6NKhJU8",
+      "title": "When the landlord demands two years rent (part 4 of 5) #Shorts",
+      "url": "https://docoga-pass.johnazani.workers.dev/m/uo1R7QJZ2qK1kmZEf4auF-YDDQhK3jF2.mp4",
+      "name": "uo1R7QJZ2qK1kmZEf4auF-YDDQhK3jF2",
+      "bytes": 27624572,
+      "hosted_at": "2026-12-03T17:10:56+00:00",
+      "expires_at": "2026-12-04T23:10:56+00:00",
+      "run_id": "47157365533",
+      "series": "Part 4 of 5 · Repairs and moving in",
+      "series_topic": "Repairs and moving in"
     }
   ],
   "latest": {
-    "date": "2026-12-02",
-    "video_id": "I6E2Obotum0",
-    "title": "Kano caution fee? Get it in writing (part 3 of 5) #Shorts",
-    "url": "https://docoga-pass.johnazani.workers.dev/m/6WEYvcVJRw5pIsOqSbaBySyNiHcNCfK6.mp4",
-    "name": "6WEYvcVJRw5pIsOqSbaBySyNiHcNCfK6",
-    "bytes": 35659133,
-    "hosted_at": "2026-12-02T17:15:20+00:00",
-    "expires_at": "2026-12-03T23:15:20+00:00",
-    "run_id": "46930598981",
-    "series": "Part 3 of 5 · Repairs and moving in",
+    "date": "2026-12-03",
+    "video_id": "ThMs6NKhJU8",
+    "title": "When the landlord demands two years rent (part 4 of 5) #Shorts",
+    "url": "https://docoga-pass.johnazani.workers.dev/m/uo1R7QJZ2qK1kmZEf4auF-YDDQhK3jF2.mp4",
+    "name": "uo1R7QJZ2qK1kmZEf4auF-YDDQhK3jF2",
+    "bytes": 27624572,
+    "hosted_at": "2026-12-03T17:10:56+00:00",
+    "expires_at": "2026-12-04T23:10:56+00:00",
+    "run_id": "47157365533",
+    "series": "Part 4 of 5 · Repairs and moving in",
     "series_topic": "Repairs and moving in"
   }
 }
