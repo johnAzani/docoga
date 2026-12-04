@@ -749,5 +749,26 @@
     },
     "series_playlist_id": "",
     "series_item_id": ""
+  },
+  {
+    "video_id": "8oPbRZt5PLg",
+    "kind": "short",
+    "title": "Moving out clean",
+    "date": "2026-12-04",
+    "comment_text": "Full episode (free, 9 minutes): Quit Notice in Rivers vs Lagos: The Anniversary Trap (Deep-Dive 8) — https://www.youtube.com/watch?v=_5rGrKWFi0A\nPart 5 of 5 · Repairs and moving in.\nPart 3: https://youtube.com/shorts/I6E2Obotum0\nPart 4: https://youtube.com/shorts/ThMs6NKhJU8\n\nWhich of these do you already do — and which one have you been skipping? Tell me below 👇\n\nFree receipt, tenancy agreement and notice templates (no sign-up): https://docoga.com.ng/?s=yt",
+    "comment_id": "",
+    "playlist_id": "",
+    "playlist_item_id": "",
+    "planned_at": "2026-12-04T17:10:26+00:00",
+    "notes": [],
+    "series": {
+      "slug": "repairs-and-moving-in",
+      "name": "Repairs and moving in",
+      "part": 5,
+      "total": 5,
+      "week_start": "2026-11-30"
+    },
+    "series_playlist_id": "",
+    "series_item_id": ""
   }
 ]

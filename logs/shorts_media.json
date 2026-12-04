@@ -1,19 +1,6 @@
 {
   "history": [
     {
-      "date": "2026-11-11",
-      "video_id": "OJgeU5MTx60",
-      "title": "After the notice expires (part 3 of 5) #Shorts",
-      "url": "https://docoga-pass.johnazani.workers.dev/m/OXzsWQvjWmEYrW3kJChou2WllYBF7OXz.mp4",
-      "name": "OXzsWQvjWmEYrW3kJChou2WllYBF7OXz",
-      "bytes": 43541614,
-      "hosted_at": "2026-11-11T17:17:16+00:00",
-      "expires_at": "2026-11-12T23:17:16+00:00",
-      "run_id": "43063891873",
-      "series": "Part 3 of 5 · Notice to quit",
-      "series_topic": "Notice to quit"
-    },
-    {
       "date": "2026-11-12",
       "video_id": "sXi6eLkS-00",
       "title": "What happens when an Enugu landlord changes your lock? (part 4 of 5) #Shorts",
@@ -181,19 +168,32 @@
       "run_id": "47157365533",
       "series": "Part 4 of 5 · Repairs and moving in",
       "series_topic": "Repairs and moving in"
+    },
+    {
+      "date": "2026-12-04",
+      "video_id": "8oPbRZt5PLg",
+      "title": "Moving out clean (part 5 of 5) #Shorts",
+      "url": "https://docoga-pass.johnazani.workers.dev/m/6AAiORSylTL-0GoKXKQ7hgZWtTdCQvt6.mp4",
+      "name": "6AAiORSylTL-0GoKXKQ7hgZWtTdCQvt6",
+      "bytes": 30355941,
+      "hosted_at": "2026-12-04T17:11:25+00:00",
+      "expires_at": "2026-12-05T23:11:25+00:00",
+      "run_id": "47382262880",
+      "series": "Part 5 of 5 · Repairs and moving in",
+      "series_topic": "Repairs and moving in"
     }
   ],
   "latest": {
-    "date": "2026-12-03",
-    "video_id": "ThMs6NKhJU8",
-    "title": "When the landlord demands two years rent (part 4 of 5) #Shorts",
-    "url": "https://docoga-pass.johnazani.workers.dev/m/uo1R7QJZ2qK1kmZEf4auF-YDDQhK3jF2.mp4",
-    "name": "uo1R7QJZ2qK1kmZEf4auF-YDDQhK3jF2",
-    "bytes": 27624572,
-    "hosted_at": "2026-12-03T17:10:56+00:00",
-    "expires_at": "2026-12-04T23:10:56+00:00",
-    "run_id": "47157365533",
-    "series": "Part 4 of 5 · Repairs and moving in",
+    "date": "2026-12-04",
+    "video_id": "8oPbRZt5PLg",
+    "title": "Moving out clean (part 5 of 5) #Shorts",
+    "url": "https://docoga-pass.johnazani.workers.dev/m/6AAiORSylTL-0GoKXKQ7hgZWtTdCQvt6.mp4",
+    "name": "6AAiORSylTL-0GoKXKQ7hgZWtTdCQvt6",
+    "bytes": 30355941,
+    "hosted_at": "2026-12-04T17:11:25+00:00",
+    "expires_at": "2026-12-05T23:11:25+00:00",
+    "run_id": "47382262880",
+    "series": "Part 5 of 5 · Repairs and moving in",
     "series_topic": "Repairs and moving in"
   }
 }
