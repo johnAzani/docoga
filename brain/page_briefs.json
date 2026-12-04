@@ -519,6 +519,22 @@
     }
    ],
    "brief": null
+  },
+  {
+   "id": "tenancy-bill-explain",
+   "question": "Lagos tenancy bill 2026 explained",
+   "status": "watching",
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "sightings": [
+    {
+     "competitor": "Mushrooms.ng blog",
+     "title": "Lagos tenancy bill 2026 explained",
+     "published": "2026-12-03",
+     "seen": "2026-12-04"
+    }
+   ],
+   "brief": null
   }
  ]
 }

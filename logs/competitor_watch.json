@@ -1,7 +1,21 @@
 {
- "pulled_at": "2026-12-03T00:30:59+00:00",
+ "pulled_at": "2026-12-04T00:31:15+00:00",
  "days": 14,
  "items": [
+  {
+   "competitor": "NigeriaBuildingCost — tenancy agreement generator",
+   "kind": "tool",
+   "title": "Rent receipt template nigeria",
+   "link": "https://nigeriabuildingcost.ng/sample-downloads/rent-receipt-template-nigeria",
+   "published": "2026-12-03T05:56:36+00:00"
+  },
+  {
+   "competitor": "Mushrooms.ng blog",
+   "kind": "content",
+   "title": "Lagos tenancy bill 2026 explained",
+   "link": "https://mushrooms.ng/blog/lagos-tenancy-bill-2026-explained",
+   "published": "2026-12-03T00:00:00+00:00"
+  },
   {
    "competitor": "NigeriaBuildingCost — tenancy agreement generator",
    "kind": "tool",
@@ -22,13 +36,6 @@
    "title": "Commercial lease agreement template nigeria",
    "link": "https://nigeriabuildingcost.ng/sample-downloads/commercial-lease-agreement-template-nigeria",
    "published": "2026-12-02T10:14:02+00:00"
-  },
-  {
-   "competitor": "NigeriaBuildingCost — tenancy agreement generator",
-   "kind": "tool",
-   "title": "Rent arrears demand 7 day notice template",
-   "link": "https://nigeriabuildingcost.ng/sample-downloads/rent-arrears-demand-7-day-notice-template",
-   "published": "2026-12-02T10:14:01+00:00"
   },
   {
    "competitor": "Mushrooms.ng blog",
@@ -52,13 +59,6 @@
    "published": "2026-12-02T00:00:00+00:00"
   },
   {
-   "competitor": "Mushrooms.ng blog",
-   "kind": "content",
-   "title": "What is total package rent nigeria",
-   "link": "https://mushrooms.ng/blog/what-is-total-package-rent-nigeria",
-   "published": "2026-12-02T00:00:00+00:00"
-  },
-  {
    "competitor": "Legalnaija templates",
    "kind": "tool",
    "title": "Winning the Award Is Only Half the Battle: Lessons from the Lagos International Arbitration Masterclass",
@@ -71,24 +71,17 @@
    "title": "HOW TO OBTAIN A MONEY LENDERS LICENSE IN ABUJA",
    "link": "https://lexpraxisng.com/how-to-obtain-a-money-lenders-license-in-abuja/",
    "published": "2026-11-26T09:00:00+00:00"
-  },
-  {
-   "competitor": "Lexpraxis Solicitors blog",
-   "kind": "content",
-   "title": "HOW TO RENEW A NITDA LICENSE IN NIGERIA",
-   "link": "https://lexpraxisng.com/how-to-renew-a-nitda-license-in-nigeria/",
-   "published": "2026-11-19T08:38:00+00:00"
   }
  ],
  "sources": [
-  "https://nigeriabuildingcost.ng/sitemap.xml: 137 changed page(s)",
+  "https://nigeriabuildingcost.ng/sitemap.xml: 130 changed page(s)",
   "https://www.wonder.legal/ng/sitemap.xml: 0 changed page(s)",
   "https://diylaw.ng/sitemap.xml: 0 changed page(s)",
   "https://sabilaw.org/feed/: 2 fresh post(s)",
   "https://legalnaija.com/feed/: 2 fresh post(s)",
   "https://rently.ng/sitemap.xml: 0 changed page(s)",
   "https://homz.ng/sitemap.xml: 0 changed page(s)",
-  "https://mushrooms.ng/sitemap.xml: 42 changed page(s)",
+  "https://mushrooms.ng/sitemap.xml: 43 changed page(s)",
   "https://lexpraxisng.com/feed/: 2 fresh post(s)",
   "https://olamideoyetayolegal.com/feed/: 0 fresh post(s)",
   "https://www.youtube.com/feeds/videos.xml?channel_id=UCa158r8OZoEia4z2DhPg2LA: 2 fresh post(s)"
