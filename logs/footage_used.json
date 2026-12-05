@@ -7,6 +7,13 @@
    "door": "pixabay",
    "lane": ""
   },
+  "pixabay:629962": {
+   "n": 2,
+   "last": "2026-12-05",
+   "query": "keys wooden door nigeria",
+   "door": "pixabay",
+   "lane": ""
+  },
   "pixabay:4628418": {
    "n": 36,
    "last": "2026-12-04",
@@ -2223,13 +2230,6 @@
    "n": 1,
    "last": "2026-11-02",
    "query": "padlocked door nigeria",
-   "door": "pixabay",
-   "lane": ""
-  },
-  "pixabay:629962": {
-   "n": 1,
-   "last": "2026-11-02",
-   "query": "keys wooden door nigeria",
    "door": "pixabay",
    "lane": ""
   },
