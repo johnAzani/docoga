@@ -1,0 +1,526 @@
+{
+ "id": "dd13",
+ "number": 13,
+ "title": "Illegal Eviction and Self-Help: Kwara and Lagos Rules",
+ "kicker": "DOCOGA — DEEP-DIVE · EPISODE 13",
+ "disclaimer": "GENERAL INFORMATION · NOT LEGAL ADVICE · RULES VARY BY STATE AND AGREEMENT",
+ "voice": {
+  "_locked": "LOCKED by the owner 14 Oct 2026 — must equal tools/deepdive.py LOCKED_VOICE_*; the engine refuses anything else",
+  "name": "Orus",
+  "instruction": "Narrate this in a natural Nigerian English accent, like a confident Lagos radio presenter:"
+ },
+ "audio": {
+  "_comment": "Sound plan — synthesized by tools/soundkit.py, cued from the beats (python3 tools/deepdive.py dd2 cues). Bed levels are dB(A) relative to the narrator's speech; SFX are dB below the voice peak. Run #1 (-27 raw) was inaudible on phones — these are broadcast-documentary levels.",
+  "bed": true,
+  "bpm": 72,
+  "seed": 7,
+  "bed_gap_db": -8,
+  "bed_speech_db": -16,
+  "sfx_db": -12,
+  "hit_db": -9,
+  "tick_db": -16,
+  "riser_db": -14,
+  "stinger_db": -9,
+  "tail_fade_s": 4
+ },
+ "youtube": {
+  "title": "Illegal Eviction and Self-Help: Kwara and Lagos Rules (Deep-Dive 13)",
+  "description": "When rent expires, landlords often turn to self-help: removing roofs, locking gates, and seizing properties. Both Lagos and Kwara make forced ejectment a criminal offence. In Lagos, molesting or forcibly ejecting a tenant brings up to 250,000 naira in fines or six months in prison. In Kwara, demolition or harassment brings six months imprisonment, property distress without court orders is barred, and a repeat offender can even have their premises acquired by the Governor. Know the exact rules, warrant restrictions, and how to defend your home with clean documentation.\n\nMake your tenancy papers today in two minutes at https://docoga.com.ng\n\nGeneral information, not legal advice.",
+  "tags": [
+   "DocOga",
+   "illegal eviction Nigeria",
+   "Lagos tenancy law",
+   "Kwara tenancy law",
+   "self help eviction",
+   "landlord tenant dispute Nigeria",
+   "notice to quit Nigeria",
+   "rent tribunal Kwara",
+   "tenant rights Lagos",
+   "eviction warrant Nigeria"
+  ]
+ },
+ "cover": {
+  "img": "door",
+  "kicker": "KNOW YOUR RIGHTS",
+  "line1": "SELF-HELP EVICTION",
+  "highlight": "ILLEGAL",
+  "label": "KWARA & LAGOS",
+  "line2": "LANDLORDS FACE PRISON",
+  "line3": "WHAT THE LAW ENFORCES",
+  "sub": "KNOW THE CODES BEFORE THEY TOUCH DOORS"
+ },
+ "sections": [
+  {
+   "n": 1,
+   "title": "The Hook"
+  },
+  {
+   "n": 2,
+   "title": "The Self-Help Trap"
+  },
+  {
+   "n": 3,
+   "title": "The Criminal Offence in Lagos"
+  },
+  {
+   "n": 4,
+   "title": "Penalties Across the Niger: Kwara State"
+  },
+  {
+   "n": 5,
+   "title": "Warrants and Time Rules"
+  },
+  {
+   "n": 6,
+   "title": "Kwara's Unique Tenant Shield"
+  },
+  {
+   "n": 7,
+   "title": "Losing the House Entirely"
+  },
+  {
+   "n": 8,
+   "title": "Practical Steps When Under Attack"
+  },
+  {
+   "n": 9,
+   "title": "The Law, and DocOga"
+  }
+ ],
+ "beats": [
+  {
+   "sec": 1,
+   "trig": null,
+   "head": "MIDNIGHT LOCKOUT",
+   "sub": "When landlords take the law into their own hands",
+   "img": "door",
+   "shot": "chained iron gate"
+  },
+  {
+   "sec": 1,
+   "trig": [
+    "balcony",
+    "with",
+    "his",
+    "hands"
+   ],
+   "head": "UNLAWFUL FORCE",
+   "sub": "Self-help evictions happen across cities weekly",
+   "img": "rooftops",
+   "shot": "lagos residential balcony"
+  },
+  {
+   "sec": 1,
+   "trig": [
+    "pull",
+    "down",
+    "your",
+    "doors"
+   ],
+   "head": "CRIMINAL TRESPASS",
+   "sub": "Cutting wires and removing roofs is strictly illegal",
+   "img": "kiosk",
+   "shot": "damaged rooftop sheet"
+  },
+  {
+   "sec": 1,
+   "trig": [
+    "alternative",
+    "accommodation",
+    "rules"
+   ],
+   "head": "KWARA AND LAGOS RULES",
+   "sub": "Statutory codes ban forceful ejectment outright",
+   "img": "court",
+   "shot": "state high court"
+  },
+  {
+   "sec": 2,
+   "trig": null,
+   "head": "THE SELF HELP TRAP",
+   "sub": "Property ownership is not a licence for violence",
+   "img": "danfo",
+   "shot": "busy lagos road"
+  },
+  {
+   "sec": 2,
+   "trig": [
+    "avoid",
+    "violence",
+    "and",
+    "complete"
+   ],
+   "head": "POSSESSION PROTECTED",
+   "sub": "Courts protect peace by requiring formal process",
+   "img": "artisan",
+   "shot": "iron gate padlock"
+  },
+  {
+   "sec": 2,
+   "trig": [
+    "moment",
+    "a",
+    "caretaker",
+    "touches"
+   ],
+   "head": "OUT OF CIVIL LAW",
+   "sub": "Touching doors without warrants turns criminal",
+   "img": "door",
+   "shot": "padlocked wooden entrance"
+  },
+  {
+   "sec": 2,
+   "trig": [
+    "difference",
+    "is",
+    "your",
+    "first"
+   ],
+   "head": "LEGAL SHIELD",
+   "sub": "Knowing the statutory boundary protects you",
+   "img": "phone",
+   "shot": "smartphone on table"
+  },
+  {
+   "sec": 3,
+   "trig": null,
+   "head": "LAGOS CRIMINAL CLAUSE",
+   "sub": "Statutory penalties for landlords acting by force",
+   "img": "court",
+   "shot": "magistrate court building"
+  },
+  {
+   "sec": 3,
+   "trig": [
+    "removes",
+    "your",
+    "louvers",
+    "or"
+   ],
+   "head": "ROOF REMOVAL BANNED",
+   "sub": "Hiring thugs or stripping fittings is a crime",
+   "img": "generator",
+   "shot": "residential generator house"
+  },
+  {
+   "sec": 3,
+   "trig": [
+    "threatening",
+    "or",
+    "molesting",
+    "a"
+   ],
+   "head": "POLICE INTERVENTION",
+   "sub": "Threats alone trigger immediate criminal charges",
+   "img": "letter",
+   "shot": "formal written summons"
+  },
+  {
+   "sec": 4,
+   "trig": null,
+   "head": "KWARA STATE LAW",
+   "sub": "Strict rules against unlawful property seizures",
+   "img": "court",
+   "shot": "ilorin rent tribunal"
+  },
+  {
+   "sec": 4,
+   "trig": [
+    "cannot",
+    "simply",
+    "seize",
+    "a"
+   ],
+   "head": "NO ILLEGAL DISTRAINT",
+   "sub": "Landlords cannot seize your items for rent",
+   "img": "kiosk",
+   "shot": "locked room interior"
+  },
+  {
+   "sec": 4,
+   "trig": [
+    "requires",
+    "formal",
+    "judgment",
+    "execution"
+   ],
+   "head": "FORMAL ORDER NEEDED",
+   "sub": "Only a court judgment permits property distress",
+   "img": "pen",
+   "shot": "signed court writ"
+  },
+  {
+   "sec": 5,
+   "trig": null,
+   "head": "EXECUTION RULES",
+   "sub": "Only court bailiffs can execute warrants",
+   "img": "letter",
+   "shot": "stamped court warrant"
+  },
+  {
+   "sec": 5,
+   "trig": [
+    "runs",
+    "for",
+    "three",
+    "months"
+   ],
+   "head": "THREE MONTH LIMIT",
+   "sub": "Lagos possession warrants carry strict lifespan",
+   "img": "calendar",
+   "shot": "monthly wall calendar"
+  },
+  {
+   "sec": 5,
+   "trig": [
+    "sunday",
+    "or",
+    "a",
+    "public"
+   ],
+   "head": "NO SUNDAY ENTRY",
+   "sub": "Lagos and Kwara ban holiday and weekend entry",
+   "img": "door",
+   "shot": "closed apartment entrance"
+  },
+  {
+   "sec": 5,
+   "trig": [
+    "outside",
+    "the",
+    "hours",
+    "of"
+   ],
+   "head": "6AM TO 6PM ONLY",
+   "sub": "Kwara bans night evictions and crowbar attacks",
+   "img": "dusk",
+   "shot": "city dusk skyline"
+  },
+  {
+   "sec": 6,
+   "trig": null,
+   "head": "ALTERNATIVE HOUSING",
+   "sub": "Kwara unique rule on tenant accommodation",
+   "img": "rooftops",
+   "shot": "ilorin residential street"
+  },
+  {
+   "sec": 6,
+   "trig": [
+    "considers",
+    "it",
+    "reasonable",
+    "and"
+   ],
+   "head": "SUITABLE HOUSING",
+   "sub": "Court checks family needs before making order",
+   "img": "court",
+   "shot": "tribunal bench interior"
+  },
+  {
+   "sec": 6,
+   "trig": [
+    "served",
+    "afterwards",
+    "has",
+    "no"
+   ],
+   "head": "QUIT NOTICE FROZEN",
+   "sub": "Notice served after filing has zero effect",
+   "img": "letter",
+   "shot": "dated quit notice"
+  },
+  {
+   "sec": 6,
+   "trig": [
+    "malicious",
+    "retaliatory",
+    "notices",
+    "in"
+   ],
+   "head": "SHIELD FROM SPITE",
+   "sub": "Landlords cannot rush eviction during hearings",
+   "img": "ankara",
+   "shot": "folded legal brief"
+  },
+  {
+   "sec": 7,
+   "trig": null,
+   "head": "LOSING PROPERTY TITLE",
+   "sub": "The extreme penalty for persistent rogue landlords",
+   "img": "rooftops",
+   "shot": "residential compound gate"
+  },
+  {
+   "sec": 7,
+   "trig": [
+    "governor",
+    "shall",
+    "acquire",
+    "the"
+   ],
+   "head": "GOVERNOR ACQUISITION",
+   "sub": "Two tenancy violations can forfeit ownership",
+   "img": "court",
+   "shot": "official state seal"
+  },
+  {
+   "sec": 7,
+   "trig": [
+    "take",
+    "over",
+    "the",
+    "title"
+   ],
+   "head": "TITLE FORFEITURE",
+   "sub": "Kwara law penalizes serial lawlessness severely",
+   "img": "pen",
+   "shot": "certificate of occupancy"
+  },
+  {
+   "sec": 7,
+   "trig": [
+    "assault",
+    "on",
+    "public",
+    "peace"
+   ],
+   "head": "PUBLIC ORDER RISK",
+   "sub": "Self-help puts property ownership on the line",
+   "img": "danfo",
+   "shot": null
+  },
+  {
+   "sec": 8,
+   "trig": null,
+   "head": "EMERGENCY STEPS",
+   "sub": "What to do immediately when facing eviction threats",
+   "img": "phone",
+   "shot": "phone camera recording"
+  },
+  {
+   "sec": 8,
+   "trig": [
+    "take",
+    "crystal",
+    "clear",
+    "video"
+   ],
+   "head": "DOCUMENT DAMAGE",
+   "sub": "Film cut power cables and removed fittings",
+   "img": "generator",
+   "shot": "severed electric cables"
+  },
+  {
+   "sec": 8,
+   "trig": [
+    "nearest",
+    "police",
+    "station",
+    "to"
+   ],
+   "head": "REPORT CRIMINALITY",
+   "sub": "File formal complaints for trespass and threats",
+   "img": "kiosk",
+   "shot": "neighborhood police post"
+  },
+  {
+   "sec": 8,
+   "trig": [
+    "confront",
+    "illegal",
+    "force",
+    "with"
+   ],
+   "head": "FACTS OVER FEAR",
+   "sub": "Statutory citations deflate landlord arrogance",
+   "img": "letter",
+   "shot": "official police report"
+  },
+  {
+   "sec": 9,
+   "trig": null,
+   "head": "PAPER BEATS MEMORY",
+   "sub": "Fight unlawful actions with proper legal papers",
+   "img": "pen",
+   "shot": "fountain pen signing"
+  },
+  {
+   "sec": 9,
+   "trig": [
+    "all",
+    "ten",
+    "tools",
+    "are"
+   ],
+   "head": "FREE TO START",
+   "sub": "Ten tools online with no sign up needed",
+   "img": "letter",
+   "shot": "clean paper agreement"
+  },
+  {
+   "sec": 9,
+   "trig": [
+    "with",
+    "clean",
+    "paperwork"
+   ],
+   "head": "DOCOGA",
+   "sub": "docoga.com.ng — link in the description",
+   "img": "celebration",
+   "shot": null,
+   "endcard": true
+  }
+ ],
+ "brain": {
+  "written": "2026-12-05T01:34:43+01:00",
+  "theme": "illegal-eviction-kwara-lagos",
+  "claims": [
+   {
+    "text": "In Kwara State, demolishing, altering, or modifying a building to eject a tenant without court or tribunal approval carries a fine of 5,000 naira or six months imprisonment.",
+    "fact_id": "kwara:penalties:1"
+   },
+   {
+    "text": "Forcibly ejecting, harassing, or molesting a tenant to force them out in Kwara brings a penalty of 5,000 naira or six months in prison.",
+    "fact_id": "kwara:penalties:2"
+   },
+   {
+    "text": "Under Lagos law, demolishing, altering, or modifying a building to eject a tenant without court approval, or forcibly ejecting or threatening a tenant, is an offence punishable by 250,000 naira or six months imprisonment.",
+    "fact_id": "lagos:protections:4"
+   },
+   {
+    "text": "In Kwara, a landlord cannot simply seize a tenant's belongings for rent without a court judgment or tribunal order.",
+    "fact_id": "kwara:distress:2"
+   },
+   {
+    "text": "A warrant for possession in Lagos runs for three months and may be renewed every three months, up to a maximum of three renewals.",
+    "fact_id": "lagos:protections:5"
+   },
+   {
+    "text": "In Kwara State, a possession warrant runs for three months, and officers cannot enter premises on a Sunday, a public holiday, or outside the hours of 6am to 6pm.",
+    "fact_id": "kwara:grounds_and_forms:4"
+   },
+   {
+    "text": "No entry on a warrant of possession may be made in Lagos on a Sunday or a public holiday.",
+    "fact_id": "lagos:protections:6"
+   },
+   {
+    "text": "In Kwara State, no order for possession can be made unless the court or tribunal considers it reasonable and is satisfied that suitable alternative accommodation is available for the tenant.",
+    "fact_id": "kwara:suitable_alternative_accommodation:1"
+   },
+   {
+    "text": "Once a Kwara tenant applies to the court or tribunal, any quit notice served afterwards has no effect until a decision is reached.",
+    "fact_id": "kwara:security_of_tenancy:1"
+   },
+   {
+    "text": "Where a Kwara landlord violates the tenancy law on two occasions, the Governor shall acquire the landlord's interest in the premises on recommendation.",
+    "fact_id": "kwara:compulsory_acquisition:1"
+   },
+   {
+    "text": "The court looks at whether the alternative place fits your family needs, your place of work, and your actual income.",
+    "fact_id": "kwara:suitable_alternative_accommodation:2",
+    "recalled": true
+   }
+  ]
+ }
+}

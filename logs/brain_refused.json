@@ -1,5 +1,14 @@
 [
  {
+  "date": "2026-12-07",
+  "at": "2026-12-05T01:33:17+01:00",
+  "short_day": true,
+  "state": "lagos",
+  "problems": [
+   "a cited post names the section number (e.g. s.5) in its copy"
+  ]
+ },
+ {
   "date": "2026-12-06",
   "at": "2026-12-04T02:20:54+01:00",
   "short_day": false,
@@ -409,16 +418,6 @@
    "verifier: legal statement not on the shelf — \"No be for routine repaint or maintenance. That one na your work, not tenant's caution fee.\"",
    "verifier: legal statement not on the shelf — 'Caution fee dey included.'",
    "verifier: legal statement not on the shelf — 'Any money collected wrongly, tenant fit get am back.'"
-  ]
- },
- {
-  "date": "2026-11-18",
-  "at": "2026-11-16T08:14:33+01:00",
-  "short_day": true,
-  "state": "kwara",
-  "problems": [
-   "threads.text must end with a question the reader can answer in five words (replies are what Threads ranks on)",
-   "fact id typed into the copy: kwara:distress:2, nigeria:rent_relief:1 — ids live only in `claims`, never in words a reader sees"
   ]
  }
 ]

@@ -1,0 +1,78 @@
+{
+ "version": 1,
+ "status": "approved",
+ "date": "2026-12-06",
+ "generated_at": "2026-12-05T01:32:45+01:00",
+ "theme": "kwara-rent-book-fine-duty-engagement",
+ "post_type": "engagement",
+ "hook_type": "STAT",
+ "state": "kwara",
+ "claims": [
+  {
+   "text": "In Kwara State, landlords in high density areas must issue prescribed rent books in addition to receipts.",
+   "fact_id": "kwara:rent_book:1"
+  },
+  {
+   "text": "A Kwara landlord who fails to issue the rent book faces a ₦2,000 fine or three months imprisonment.",
+   "fact_id": "kwara:rent_book:2"
+  },
+  {
+   "text": "The rent book stays in the tenant's custody while the landlord records every payment made.",
+   "fact_id": "kwara:rent_book:1",
+   "recalled": true
+  }
+ ],
+ "recalled": [],
+ "post": {
+  "headline": "₦2,000 fine or jail for skipping the rent book",
+  "lines": [
+   "In Kwara State, landlords in high density areas must issue prescribed rent books in addition to receipts.",
+   "A Kwara landlord who fails to issue the rent book faces a ₦2,000 fine or three months imprisonment.",
+   "The rent book stays in the tenant's custody while the landlord records every payment made.",
+   "Paper protects both sides when December renewal arguments start."
+  ],
+  "cta": "Did your landlord ever give you a rent book? Tell us below.",
+  "hashtags": [
+   "#DocOga",
+   "#KwaraRent",
+   "#NigerianLandlords",
+   "#TenancyLaw"
+  ]
+ },
+ "threads": {
+  "text": "In Kwara State, landlords in high density areas face a ₦2,000 fine or three months in jail for failing to issue a rent book alongside receipts. It stays with the tenant to record payments. Does your landlord use a rent book?",
+  "hashtags": [
+   "#DocOga",
+   "#RentKwara"
+  ],
+  "topic": "Rent Laws Nigeria",
+  "poll": {
+   "option_a": "Yes, I have one",
+   "option_b": "Receipts only",
+   "option_c": "Transfer alert only",
+   "option_d": "Never heard of it"
+  },
+  "evening": "In Kwara, rent receipts alone are not enough in high density zones. Landlords must issue a rent book or risk prosecution."
+ },
+ "visual": {
+  "kicker": "Kwara Rent Rule",
+  "layout": "stat",
+  "big": "₦2,000",
+  "plate": "naira notes table"
+ },
+ "short": null,
+ "why": "Sunday engagement post on Kwara's specific rent book duty using a STAT hook (the ₦2,000 fine / 3 months jail), written for Mr Okafor to drive poll and comment velocity.",
+ "tool": "rent-receipt",
+ "tool_routed": false,
+ "reader": "okafor",
+ "news_hook": null,
+ "quiz": null,
+ "gates": [
+  "citation",
+  "verification",
+  "lint",
+  "repetition",
+  "shape"
+ ],
+ "note": ""
+}

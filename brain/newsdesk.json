@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-04T01:20:21+00:00",
+ "fetched": "2026-12-05T00:31:06+00:00",
  "sources": [
   "Punch: 30 stories",
   "Vanguard: 20 stories",
@@ -9,18 +9,5 @@
   "The Guardian Nigeria: unreachable (HTTP Error 403: Forbidden)",
   "Nairametrics: 20 stories"
  ],
- "items": [
-  {
-   "title": "Lagos Grade A+ offices rent for up to $800 per sqm in 2026 – Report",
-   "link": "https://nairametrics.com/2026/12/03/lagos-grade-a-offices-rent-for-up-to-800-per-sqm-in-2026-report/",
-   "published": "2026-12-03T11:18:40+00:00",
-   "source": "Nairametrics",
-   "score": 8,
-   "matched": [
-    "rent",
-    "rents"
-   ],
-   "summary": "Grade A+ office rents in Lagos range from $600 to $800 per square metre annually in 2026, reflecting the premium businesses pay for high-quality office spaces in the city's major commercial districts."
-  }
- ]
+ "items": []
 }

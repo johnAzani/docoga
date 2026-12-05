@@ -717,5 +717,25 @@
   "tool": "caution-fee",
   "tool_routed": false,
   "news_hook": null
+ },
+ {
+  "date": "2026-12-06",
+  "theme": "kwara-rent-book-fine-duty-engagement",
+  "headline": "₦2,000 fine or jail for skipping the rent book",
+  "post_type": "engagement",
+  "hook_type": "STAT",
+  "state": "kwara",
+  "fact_ids": [
+   "kwara:rent_book:1",
+   "kwara:rent_book:2",
+   "kwara:rent_book:1"
+  ],
+  "recalled": 0,
+  "plate": "naira notes table",
+  "short": false,
+  "reader": "okafor",
+  "tool": "rent-receipt",
+  "tool_routed": false,
+  "news_hook": null
  }
 ]
