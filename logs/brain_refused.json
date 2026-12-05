@@ -1,6 +1,15 @@
 [
  {
   "date": "2026-12-07",
+  "at": "2026-12-05T09:16:34+01:00",
+  "short_day": true,
+  "state": "lagos",
+  "problems": [
+   "a cited post names the section number (e.g. s.5) in its copy"
+  ]
+ },
+ {
+  "date": "2026-12-07",
   "at": "2026-12-05T01:33:17+01:00",
   "short_day": true,
   "state": "lagos",
@@ -398,26 +407,6 @@
   "state": "lagos",
   "problems": [
    "fact id typed into the copy: lagos:notice_extras:4, lagos:notice_ladder:5, lagos:protections:4 — ids live only in `claims`, never in words a reader sees"
-  ]
- },
- {
-  "date": "2026-11-18",
-  "at": "2026-11-17T01:33:57+01:00",
-  "short_day": true,
-  "state": "kwara",
-  "problems": [
-   "verifier: legal statement not on the shelf — 'Kwara law no allow you deduct anything from caution fee'",
-   "verifier: legal statement not on the shelf — 'If you collect caution fee for Kwara, know say e get rules for wetin you fit deduct.'",
-   "verifier: legal statement not on the shelf — 'That money na for damages wey pass normal wear and tear.'",
-   "verifier: legal statement not on the shelf — 'Routine repaint? Na your work, not tenant caution fee.'",
-   "verifier: legal statement not on the shelf — 'Oga Landlord, for Kwara, wetin you fit cut from caution fee get rules.'",
-   "verifier: legal statement not on the shelf — 'If e no be damage wey pass normal use, you no fit touch am.'",
-   "verifier: legal statement not on the shelf — 'Oga Landlord, if you deduct from caution fee wrongly, you fit pay double.'",
-   "verifier: legal statement not on the shelf — 'Kwara law get specific rules for wetin you fit remove.'",
-   "verifier: legal statement not on the shelf — 'In Kwara, you only deduct for damage wey pass normal wear and tear.'",
-   "verifier: legal statement not on the shelf — \"No be for routine repaint or maintenance. That one na your work, not tenant's caution fee.\"",
-   "verifier: legal statement not on the shelf — 'Caution fee dey included.'",
-   "verifier: legal statement not on the shelf — 'Any money collected wrongly, tenant fit get am back.'"
   ]
  }
 ]
