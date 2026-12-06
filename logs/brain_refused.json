@@ -1,6 +1,25 @@
 [
  {
   "date": "2026-12-08",
+  "at": "2026-12-06T09:00:42+01:00",
+  "short_day": true,
+  "state": "anambra",
+  "problems": [
+   "quiz.explanation must carry the section of its fact (not verified)",
+   "a cited post names the section number (e.g. s.5) in its copy"
+  ]
+ },
+ {
+  "date": "2026-12-07",
+  "at": "2026-12-06T09:00:19+01:00",
+  "short_day": true,
+  "state": "lagos",
+  "problems": [
+   "a cited post names the section number (e.g. s.5) in its copy"
+  ]
+ },
+ {
+  "date": "2026-12-08",
   "at": "2026-12-06T01:31:50+01:00",
   "short_day": true,
   "state": "anambra",
@@ -384,24 +403,6 @@
    "a cited post names the section number (e.g. s.5) in its copy",
    "short.title: 1-64 characters",
    "fact id typed into the copy: kano:advance_rent:1 — ids live only in `claims`, never in words a reader sees"
-  ]
- },
- {
-  "date": "2026-11-23",
-  "at": "2026-11-21T08:38:31+01:00",
-  "short_day": true,
-  "state": "kano",
-  "problems": [
-   "a cited post names the section number (e.g. s.5) in its copy"
-  ]
- },
- {
-  "date": "2026-11-23",
-  "at": "2026-11-21T01:33:42+01:00",
-  "short_day": true,
-  "state": "kano",
-  "problems": [
-   "a cited post names the section number (e.g. s.5) in its copy"
   ]
  }
 ]
