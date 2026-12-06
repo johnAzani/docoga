@@ -21,6 +21,13 @@
    "door": "pixabay",
    "lane": ""
   },
+  "openverse:05ee535a-efc1-49db-a2cd-4b107d39f0b0": {
+   "n": 12,
+   "last": "2026-12-06",
+   "query": "paper receipt",
+   "door": "openverse",
+   "lane": ""
+  },
   "pixabay:2926843": {
    "n": 2,
    "last": "2026-12-05",
@@ -68,13 +75,6 @@
    "last": "2026-12-04",
    "query": "naira notes table nigeria",
    "door": "pixabay",
-   "lane": ""
-  },
-  "openverse:05ee535a-efc1-49db-a2cd-4b107d39f0b0": {
-   "n": 11,
-   "last": "2026-12-04",
-   "query": "paper receipt",
-   "door": "openverse",
    "lane": ""
   },
   "pixabay:154140": {
