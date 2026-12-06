@@ -535,6 +535,111 @@
     }
    ],
    "brief": null
+  },
+  {
+   "id": "find-tenant-agent-landlord",
+   "question": "Find tenant without agent nigeria landlord",
+   "status": "watching",
+   "first_seen": "2026-12-06",
+   "last_seen": "2026-12-06",
+   "sightings": [
+    {
+     "competitor": "NigeriaBuildingCost — tenancy agreement generator",
+     "title": "Find tenant without agent nigeria landlord",
+     "published": "2026-12-05",
+     "seen": "2026-12-06"
+    }
+   ],
+   "brief": null
+  },
+  {
+   "id": "landlord-whatsapp-rent-remind",
+   "question": "Landlord whatsapp rent reminders service charge nigeria",
+   "status": "watching",
+   "first_seen": "2026-12-06",
+   "last_seen": "2026-12-06",
+   "sightings": [
+    {
+     "competitor": "NigeriaBuildingCost — tenancy agreement generator",
+     "title": "Landlord whatsapp rent reminders service charge nigeria",
+     "published": "2026-12-05",
+     "seen": "2026-12-06"
+    }
+   ],
+   "brief": null
+  },
+  {
+   "id": "rent-financ",
+   "question": "Rent financing nigeria 2026",
+   "status": "watching",
+   "first_seen": "2026-12-06",
+   "last_seen": "2026-12-06",
+   "sightings": [
+    {
+     "competitor": "Mushrooms.ng blog",
+     "title": "Rent financing nigeria 2026",
+     "published": "2026-12-05",
+     "seen": "2026-12-06"
+    }
+   ],
+   "brief": null
+  },
+  {
+   "id": "rent-loan-bank-fintech",
+   "question": "Rent loans nigeria banks vs fintechs",
+   "status": "watching",
+   "first_seen": "2026-12-06",
+   "last_seen": "2026-12-06",
+   "sightings": [
+    {
+     "competitor": "Mushrooms.ng blog",
+     "title": "Rent loans nigeria banks vs fintechs",
+     "published": "2026-12-05",
+     "seen": "2026-12-06"
+    }
+   ],
+   "brief": null
+  },
+  {
+   "id": "rent-now-pay-later",
+   "question": "Rent now pay later nigeria",
+   "status": "briefed",
+   "first_seen": "2026-12-06",
+   "last_seen": "2026-12-06",
+   "sightings": [
+    {
+     "competitor": "Mushrooms.ng blog",
+     "title": "Rent now pay later nigeria",
+     "published": "2026-12-05",
+     "seen": "2026-12-06"
+    },
+    {
+     "competitor": "Mushrooms.ng blog",
+     "title": "Rent now pay later platforms nigeria compared",
+     "published": "2026-12-05",
+     "seen": "2026-12-06"
+    }
+   ],
+   "brief": {
+    "verdict": "build",
+    "reason": "DocOga lacks content on monthly rent financing schemes and how financing contracts interact with statutory tenancy notices and recovery laws.",
+    "working_title": "Rent Now Pay Later in Nigeria: What Happens When You Miss a Monthly Payment?",
+    "the_question": "Can a rent-financing company lock me out or can my landlord still evict me if the platform paid my annual rent upfront?",
+    "who_asks": "tenant",
+    "angle": "Financing companies cannot bypass statutory tenancy recovery procedures or step into the landlord's shoes without proper legal standing. The tenant remains protected by state tenancy laws against self-help evictions regardless of loan defaults.",
+    "verify": [
+     "Lagos State Tenancy Law 2011 Section 16 on unlawful entry and forceful ejection",
+     "Recovery of Premises Act provisions on service of statutory notices versus third-party loan default clauses",
+     "Moneylenders Law of relevant states regarding licensing of consumer rent-credit providers",
+     "Enforceability of direct debit mandates (NIBSS e-BillsPay/Remita) alongside landlord rent receipt obligations under state laws"
+    ],
+    "tool": "tenancy-agreement",
+    "extend_page": "",
+    "shelf": [],
+    "closest_page": ""
+   },
+   "drafted_by": "gemini",
+   "briefed_at": "2026-12-06T00:31:08+00:00"
   }
  ]
 }

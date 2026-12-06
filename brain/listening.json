@@ -1,15 +1,6 @@
 {
- "pulled_at": "2026-12-05T08:14:08+00:00",
- "items": [
-  {
-   "title": "My Landlord Refused To Refund My Remaining",
-   "url": "https://www.nairaland.com/8788031/landlord-refused-refund-remaining",
-   "board": "family",
-   "source": "Nairaland",
-   "order": 8788031,
-   "score": 7
-  }
- ],
+ "pulled_at": "2026-12-06T00:31:20+00:00",
+ "items": [],
  "answered": [
   {
    "date": "2026-10-30",
@@ -64,9 +55,5 @@
    "topic": "advance_rent"
   }
  ],
- "sources": [
-  "Nairaland Properties: 66",
-  "Nairaland Family: 62",
-  "Nairaland Politics: 65"
- ]
+ "sources": []
 }
