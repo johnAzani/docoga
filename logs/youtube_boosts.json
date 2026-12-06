@@ -715,11 +715,13 @@
     "title": "Kano caution fee? Get it in writing.",
     "date": "2026-12-02",
     "comment_text": "Full episode (free, 9 minutes): Quit Notice in Rivers vs Lagos: The Anniversary Trap (Deep-Dive 8) — https://www.youtube.com/watch?v=_5rGrKWFi0A\nPart 3 of 5 · Repairs and moving in.\nPart 4 tomorrow, 7:00pm.\n\nWhich of these do you already do — and which one have you been skipping? Tell me below 👇\n\nFree receipt, tenancy agreement and notice templates (no sign-up): https://docoga.com.ng/?s=yt",
-    "comment_id": "",
-    "playlist_id": "",
-    "playlist_item_id": "",
+    "comment_id": "UgwohAPZ39YZ6720UXd4AaABAg",
+    "playlist_id": "PLGn3YRk7msT0",
+    "playlist_item_id": "UExHbjNZUms3bXNUMC4yQUE2Q0JEMTk4NTM3RTZC",
     "planned_at": "2026-12-02T17:14:27+00:00",
-    "notes": [],
+    "notes": [
+      "2026-12-06T00:16:20+00:00: series playlistItems.insert HTTP 409 (SERVICE_UNAVAILABLE)"
+    ],
     "series": {
       "slug": "repairs-and-moving-in",
       "name": "Repairs and moving in",
@@ -728,7 +730,8 @@
       "week_start": "2026-11-30"
     },
     "series_playlist_id": "",
-    "series_item_id": ""
+    "series_item_id": "",
+    "commented_at": "2026-12-06T00:16:21+00:00"
   },
   {
     "video_id": "ThMs6NKhJU8",
