@@ -1,4 +1,4 @@
-# What the numbers said — written 2026-11-30 by tools/brain.py feedback
+# What the numbers said — written 2026-12-07 by tools/brain.py feedback
 
 ## Scorecard 2026-W49 (taken 2026-11-30 17:24)
 
@@ -83,27 +83,27 @@ Threads engagement by posting hour (WAT): 20:00 → 3.0, 13:00 → 0.86, 7:00 �
 - last brain improvement: 2026-11-12 (18 day(s) ago) — **The brief names the right page, or none.** Read back: the first page brief (the — ⚠️ past 14 days: the brain is owed an improvement
 
 ### Competitor watch — the field this week (🔒 docs/DOMINANCE.md)
-- last deep research: 2026-11-16 (14 day(s) ago) — **Dive: the sentinel's false alarm, the FCT bill's true stage, and the week's
-- field map verified: 2026-11-07 (23 day(s) ago)
-- field pulled 2026-11-30: 11 item(s) from 4 competitor(s); not watchable at ₦0: @legalfriendng — Real Estate Lawyer (TikTok), @talk360law — KING, ESQ. (TikTok), @theonlybusayoadesanya (TikTok)
-- Mushrooms.ng blog — Single woman safe flatmate lagos; Student housing unilag yaba guide; Avoid rental scams jiji nigeria
-- NigeriaBuildingCost — tenancy agreement generator — Shop office lease agreement nigeria key clauses; How to recover unpaid rent nigeria landlord notices; Joint venture agreement landowner developer nigeria
-- Lexpraxis Solicitors blog — HOW TO OBTAIN A MONEY LENDERS LICENSE IN ABUJA; HOW TO RENEW A NITDA LICENSE IN NIGERIA
+- last deep research: 2026-11-16 (21 day(s) ago) — **Dive: the sentinel's false alarm, the FCT bill's true stage, and the week's ⚠️ past 14 days — a new dive is owed
+- field map verified: 2026-11-07 (30 day(s) ago)
+- field pulled 2026-12-07: 10 item(s) from 4 competitor(s); not watchable at ₦0: @legalfriendng — Real Estate Lawyer (TikTok), @talk360law — KING, ESQ. (TikTok), @theonlybusayoadesanya (TikTok)
+- NigeriaBuildingCost — tenancy agreement generator — Land purchase receipt template; Find tenant without agent nigeria landlord; Landlord whatsapp rent reminders service charge nigeria
+- Mushrooms.ng blog — Rent financing nigeria 2026; Rent loans nigeria banks vs fintechs; Rent now pay later nigeria
 - Legalnaija templates — Winning the Award Is Only Half the Battle: Lessons from the Lagos Inte
-- ⚔️ collision: NigeriaBuildingCost — tenancy agreement generator — "Shop office lease agreement nigeria key clauses" (2026-11-26) ↔ /tenancy-agreement-sample-nigeria (ours, published 2026-11-03) → the brain is told to point there
-- ⚔️ collision: NigeriaBuildingCost — tenancy agreement generator — "How to recover unpaid rent nigeria landlord notices" (2026-11-25) ↔ /demand-letter-rent-arrears-nigeria (ours, published 2026-11-04) → the brain is told to point there
-- ◻ uncovered: Mushrooms.ng blog — "Single woman safe flatmate lagos" (2026-11-30) — no DocOga page answers this title; a Growth candidate, not an order
-- ◻ uncovered: Mushrooms.ng blog — "Student housing unilag yaba guide" (2026-11-30) — no DocOga page answers this title; a Growth candidate, not an order
-- ◻ uncovered: Legalnaija templates — "Winning the Award Is Only Half the Battle: Lessons from the Lagos Inte" (2026-11-28) — no DocOga page answers this title; a Growth candidate, not an order
-- ◻ uncovered: Lexpraxis Solicitors blog — "HOW TO OBTAIN A MONEY LENDERS LICENSE IN ABUJA" (2026-11-26) — no DocOga page answers this title; a Growth candidate, not an order
-- ◻ uncovered: Mushrooms.ng blog — "Avoid rental scams jiji nigeria" (2026-11-26) — no DocOga page answers this title; a Growth candidate, not an order
-- ◻ uncovered: Mushrooms.ng blog — "Complete guide renting gbagada 2026" (2026-11-26) — no DocOga page answers this title; a Growth candidate, not an order
+- Lexpraxis Solicitors blog — HOW TO OBTAIN A MONEY LENDERS LICENSE IN ABUJA
+- ⚔️ collision: NigeriaBuildingCost — tenancy agreement generator — "Rent receipt template nigeria" (2026-12-03) ↔ /rent-receipt-format-nigeria (ours, published 2026-11-16) → the brain is told to point there
+- ◻ uncovered: NigeriaBuildingCost — tenancy agreement generator — "Land purchase receipt template" (2026-12-06) — no DocOga page answers this title; a Growth candidate, not an order
+- ◻ uncovered: NigeriaBuildingCost — tenancy agreement generator — "Find tenant without agent nigeria landlord" (2026-12-05) — no DocOga page answers this title; a Growth candidate, not an order
+- ◻ uncovered: NigeriaBuildingCost — tenancy agreement generator — "Landlord whatsapp rent reminders service charge nigeria" (2026-12-05) — no DocOga page answers this title; a Growth candidate, not an order
+- ◻ uncovered: Mushrooms.ng blog — "Rent financing nigeria 2026" (2026-12-05) — no DocOga page answers this title; a Growth candidate, not an order
+- ◻ uncovered: Mushrooms.ng blog — "Rent loans nigeria banks vs fintechs" (2026-12-05) — no DocOga page answers this title; a Growth candidate, not an order
+- ◻ uncovered: Mushrooms.ng blog — "Rent now pay later nigeria" (2026-12-05) — no DocOga page answers this title; a Growth candidate, not an order
 - rival prices: NigeriaBuildingCost — tenancy agreement generator — ₦4,000, ₦500, as mapped
 - rival prices: DIYLaw — ₦5,000, ₦2,000, ₦3,500, as mapped
 - rival prices: SabiLaw Solutions — ₦3,200, as mapped
 
 ### Page briefs — what the field asked twice that we have no page for (🔒 docs/BRAIN_GROWTH.md)
 - 📝 page brief: Renting in Gbagada and Magodo: Your Legal Guide to Lagos Tenancy Law — build; seen 2× on the field; brain/briefs/complete-rent-gbagada.md
+- 📝 page brief: Rent Now Pay Later in Nigeria: What Happens When You Miss a Monthly Payment? — build; seen 2× on the field; brain/briefs/rent-now-pay-later.md
 - watching: "Why your firm’s year-end party should leave something on the wall" — seen 1× (brief at 2)
 - watching: "City Engineering Nigeria Ltd v. Federal Housing Authority (1997)" — seen 1× (brief at 2)
 - watching: "Leading Law firm in Abuja: Olamide Oyetayo & Co | Dispute Resolution |" — seen 1× (brief at 2)
@@ -116,17 +116,30 @@ Threads engagement by posting hour (WAT): 20:00 → 3.0, 13:00 → 0.86, 7:00 �
 - watching: "Winning the Award Is Only Half the Battle: Lessons from the Lagos Inte" — seen 1× (brief at 2)
 - watching: "Single woman safe flatmate lagos" — seen 1× (brief at 2)
 - watching: "Student housing unilag yaba guide" — seen 1× (brief at 2)
+- watching: "Agency fee lagos abuja" — seen 1× (brief at 2)
+- watching: "Best areas lagos families" — seen 1× (brief at 2)
+- watching: "Best areas live abuja" — seen 1× (brief at 2)
+- watching: "Cheapest areas rent ibadan" — seen 1× (brief at 2)
+- watching: "Escrow for rent nigeria" — seen 1× (brief at 2)
+- watching: "Inspect apartment for me nigeria" — seen 1× (brief at 2)
+- watching: "Is sharing a flat in lagos safe" — seen 1× (brief at 2)
+- watching: "What is total package rent nigeria" — seen 1× (brief at 2)
+- watching: "Lagos tenancy bill 2026 explained" — seen 1× (brief at 2)
+- watching: "Find tenant without agent nigeria landlord" — seen 1× (brief at 2)
+- watching: "Landlord whatsapp rent reminders service charge nigeria" — seen 1× (brief at 2)
+- watching: "Rent financing nigeria 2026" — seen 1× (brief at 2)
+- watching: "Rent loans nigeria banks vs fintechs" — seen 1× (brief at 2)
 - declined: "House for rent captions nigeria"; "House for rent captions nigeria"; "Land purchase documents nigeria agreement receipt "
 
 ### Law watch — are the bills on our pages still bills
-- pulled 2026-11-26: 4 bill(s) watched, 11 passage alert(s)
+- pulled 2026-12-04: 4 bill(s) watched, 3 passage alert(s)
 - Anambra — quiet; stage verified 2026-11-03 (announced by the Assembly 26 March 2026 and the Governor 21 June 2026;)
-- Enugu — 🔴 PASSAGE REPORTED — re-verify and rewrite the page; stage verified 2026-11-03 (executive bill announced 26 October 2026; four-week pledge); newest: Enugu Assembly Passes Bill Capping Rent Increase At 2%
+- Enugu — 🔴 PASSAGE REPORTED — re-verify and rewrite the page; stage verified 2026-11-03 (executive bill announced 26 October 2026; four-week pledge); newest: Enugu’s rent bill and the difficult business of protecting tenants
 - Lagos — 🔴 PASSAGE REPORTED — re-verify and rewrite the page; stage verified 2026-11-03 (second reading 10 July 2025; with the House Committee on Housing as at); newest: Lagos Assembly passes Wealth Fund bill, considers tenancy law
-- Abuja (FCT) — 🟡 moving; stage verified 2026-11-05 (second reading, House of Representatives, 4 November 2026; next: commi); newest: Nigeria’s Rent Bill Seeks to Cap Compulsory Advance Payments at 12 Months as Rep
+- Abuja (FCT) — quiet; stage verified 2026-11-05 (second reading, House of Representatives, 4 November 2026; next: commi); newest: Rent regulation and housing reality
 
 ### Growth — where the next naira is (🔒 docs/GROWTH.md)
-- ⚠️ the last growth dive is 14 days old (limit 7) — research first, then build
+- ⚠️ the last growth dive is 21 days old (limit 7) — research first, then build
 - money-page share of Google impressions (2026-10-30 → 2026-11-27): 100% (3 of 3) — target 40% ✅
 - zero-click top spots: none in the pull
 - this week's order: no leak in the pull — grow the footprint: a new intent page from the shelf.
@@ -161,8 +174,8 @@ A lawyer drafts one ' (2) — write the next facebook post in that register, on 
 - Top longform: 'Tenancy Agreement in Nigeria: The 8 Clauses That Decide Everything' 7 views; 'Caution Fee: The Refund War' 6 views; 'The Rent Receipt: The ₦50 Paper That Wins Cases' 5 views
 
 ## Last 28 days of the brain's own output
-- post types: pidgin ×5, promo ×4, checklist ×4, engagement ×4, state_spotlight ×3, story ×3, educational ×2
-- hooks: STORY ×6, HOWTO ×4, QUESTION ×4, STAKES ×3, STAT ×3, CLAIM ×3, CURIOSITY ×2
-- states: kwara ×4, lagos ×4, anambra ×4, edo ×3, abuja ×2, cross-river ×2, enugu ×2, rivers ×2, kano ×2
+- post types: pidgin ×4, promo ×4, checklist ×4, engagement ×4, state_spotlight ×3, story ×3, educational ×1
+- hooks: CLAIM ×4, CURIOSITY ×4, STORY ×4, STAT ×4, QUESTION ×3, HOWTO ×2, STAKES ×2
+- states: kwara ×4, anambra ×3, lagos ×3, rivers ×3, enugu ×2, kano ×2, abuja ×2, edo ×2, cross-river ×2
 
 Rotate away from the most-used type and hook above; the least-used state is overdue.

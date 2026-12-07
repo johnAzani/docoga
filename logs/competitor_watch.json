@@ -1,7 +1,14 @@
 {
- "pulled_at": "2026-12-06T07:58:45+00:00",
+ "pulled_at": "2026-12-07T00:31:01+00:00",
  "days": 14,
  "items": [
+  {
+   "competitor": "NigeriaBuildingCost — tenancy agreement generator",
+   "kind": "tool",
+   "title": "Land purchase receipt template",
+   "link": "https://nigeriabuildingcost.ng/sample-downloads/land-purchase-receipt-template",
+   "published": "2026-12-06T18:26:42+00:00"
+  },
   {
    "competitor": "NigeriaBuildingCost — tenancy agreement generator",
    "kind": "tool",
@@ -52,13 +59,6 @@
    "published": "2026-12-03T05:56:36+00:00"
   },
   {
-   "competitor": "NigeriaBuildingCost — tenancy agreement generator",
-   "kind": "tool",
-   "title": "Land sale agreement template nigeria",
-   "link": "https://nigeriabuildingcost.ng/sample-downloads/land-sale-agreement-template-nigeria",
-   "published": "2026-12-02T13:48:21+00:00"
-  },
-  {
    "competitor": "Legalnaija templates",
    "kind": "tool",
    "title": "Winning the Award Is Only Half the Battle: Lessons from the Lagos International Arbitration Masterclass",
@@ -74,7 +74,7 @@
   }
  ],
  "sources": [
-  "https://nigeriabuildingcost.ng/sitemap.xml: 116 changed page(s)",
+  "https://nigeriabuildingcost.ng/sitemap.xml: 115 changed page(s)",
   "https://www.wonder.legal/ng/sitemap.xml: 0 changed page(s)",
   "https://diylaw.ng/sitemap.xml: 0 changed page(s)",
   "https://sabilaw.org/feed/: 3 fresh post(s)",

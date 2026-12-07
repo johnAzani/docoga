@@ -1,0 +1,47 @@
+{
+ "version": 1,
+ "status": "approved",
+ "source": "listening",
+ "kind": "answer_page",
+ "date": "2026-12-07",
+ "theme": "how-much-advance-rent-can-you-pay-in-lagos",
+ "state": "lagos",
+ "tool": "tenancy-agreement",
+ "topic": "advance_rent",
+ "post": {
+  "headline": "How Much Advance Rent Can You Pay In Lagos?",
+  "lines": [
+   "Landlords in Lagos often demand two or three years of rent upfront, leaving many tenants struggling to raise the money. Knowing what the law actually says can help you negotiate better and avoid illegal demands.",
+   "1. Sitting tenants on a monthly tenancy must not be asked for, or pay, more than 6 months of advance rent [s.4(1)–(2)].",
+   "2. Sitting tenants on a yearly tenancy must not be asked for, or pay, more than 1 year of advance rent [s.4(1)–(2)].",
+   "3. New or would-be tenants must not be asked for, or pay, more than 1 year of advance rent, as there is no six-month rule for them [s.4(3)–(4)].",
+   "4. Both the landlord who receives and the tenant who pays excess rent commit an offence and face a fine of 100,000 naira or 3 months imprisonment upon conviction [s.4].",
+   "Count the months carefully and keep your payment receipts safe."
+  ]
+ },
+ "quiz": {
+  "question": "How many months or years of advance rent can a landlord demand in Lagos?",
+  "explanation": "In Lagos, the law limits advance rent to one year for new tenants, while sitting tenants on monthly pay cannot exceed six months [s.4]."
+ },
+ "claims": [
+  {
+   "text": "Sitting tenants on a monthly tenancy must not be asked for, or pay, more than 6 months of advance rent [s.4(1)–(2)].",
+   "fact_id": "lagos:advance_rent:2"
+  },
+  {
+   "text": "Sitting tenants on a yearly tenancy must not be asked for, or pay, more than 1 year of advance rent [s.4(1)–(2)].",
+   "fact_id": "lagos:advance_rent:3"
+  },
+  {
+   "text": "New or would-be tenants must not be asked for, or pay, more than 1 year of advance rent, as there is no six-month rule for them [s.4(3)–(4)].",
+   "fact_id": "lagos:advance_rent:4"
+  },
+  {
+   "text": "Both the landlord who receives and the tenant who pays excess rent commit an offence and face a fine of 100,000 naira or 3 months imprisonment upon conviction [s.4].",
+   "fact_id": "lagos:advance_rent:5"
+  }
+ ],
+ "why": "Tenants in Lagos frequently face heavy multi-year rent demands despite legal limits.",
+ "asked": "",
+ "url": "https://docoga.com.ng/guides/how-much-advance-rent-can-you-pay-in-lagos"
+}

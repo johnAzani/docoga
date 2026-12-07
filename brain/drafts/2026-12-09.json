@@ -1,0 +1,97 @@
+{
+ "version": 1,
+ "status": "approved",
+ "date": "2026-12-09",
+ "generated_at": "2026-12-07T01:35:57+01:00",
+ "theme": "enugu-rent-receipt-paid-no-paper",
+ "post_type": "pidgin",
+ "hook_type": "CURIOSITY",
+ "state": "enugu",
+ "claims": [
+  {
+   "text": "The ordinary position applies: the receipt is the evidence that rent was paid, and in a possession claim built on arrears the tenant’s receipts are the answer",
+   "fact_id": "enugu:receipts:2"
+  }
+ ],
+ "recalled": [],
+ "post": {
+  "headline": "You pay rent for Enugu flat and get no paper?",
+  "lines": [
+   "Landlord collect your money and give you ordinary alert?",
+   "The receipt na your only proof when court enter matter.",
+   "Make your clean copy on your phone inside two minutes."
+  ],
+  "cta": "Send this to the friend wey pay rent without paper.",
+  "hashtags": [
+   "#DocOga",
+   "#EnuguLandlord",
+   "#RentReceipt",
+   "#NaijaTenants"
+  ]
+ },
+ "threads": {
+  "text": "You pay rent for Enugu flat and your landlord just say thank you. No paper, no receipt. When small wahala start, how you wan prove say you pay? Paper beats memory every day. Which state are you renting in?",
+  "hashtags": [
+   "#DocOga",
+   "#Tenants"
+  ],
+  "topic": "Rent Receipt Nigeria",
+  "poll": null,
+  "evening": "One transfer alert is not a rent receipt. Get paper before you drop the key."
+ },
+ "visual": {
+  "kicker": "Know your rights",
+  "layout": "poster",
+  "big": "",
+  "plate": "naira notes table"
+ },
+ "short": {
+  "title": "Paid, no receipt. Now what",
+  "hook_sub": "Your money is gone. Where is paper?",
+  "hook_say": "You pay rent for Enugu and the landlord give you ordinary alert. No receipt. Your money don enter road if wahala start.",
+  "tips": [
+   {
+    "text": "Ask for paper immediately",
+    "sub": "Do not leave without a receipt.",
+    "say": "When you pay transfer or cash, demand your paper right there. Memory fail agents, but paper stay."
+   },
+   {
+    "text": "Write down the date",
+    "sub": "Every payment must bear today.",
+    "say": "Make sure the day you pay match the date on the paper. Backdated receipts bring big trouble."
+   },
+   {
+    "text": "Include the period",
+    "sub": "State month and year clearly.",
+    "say": "The receipt must show exactly which months your money covers so nobody come back tomorrow for arrears."
+   },
+   {
+    "text": "Make your own copy",
+    "sub": "Use DocOga on your phone.",
+    "say": "In Enugu, your receipt na your safety net. Make clean standard copies on your phone in two minutes."
+   }
+  ],
+  "hook_text": "PAID, NO RECEIPT.\nNOW WHAT",
+  "series": {
+   "slug": "rent-receipt-law",
+   "name": "Rent receipt law",
+   "part": 3,
+   "total": 5,
+   "label": "Paid, no receipt. Now what"
+  }
+ },
+ "why": "Wednesday pidgin explainer targets Ngozi on Enugu rent receipts using CURIOSITY and the required short series.",
+ "tool": "rent-receipt",
+ "tool_routed": false,
+ "reader": "ngozi",
+ "news_hook": null,
+ "quiz": null,
+ "gates": [
+  "citation",
+  "verification",
+  "lint",
+  "repetition",
+  "shape"
+ ],
+ "note": ""
+}

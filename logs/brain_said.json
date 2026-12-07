@@ -737,5 +737,23 @@
   "tool": "rent-receipt",
   "tool_routed": false,
   "news_hook": null
+ },
+ {
+  "date": "2026-12-09",
+  "theme": "enugu-rent-receipt-paid-no-paper",
+  "headline": "You pay rent for Enugu flat and get no paper?",
+  "post_type": "pidgin",
+  "hook_type": "CURIOSITY",
+  "state": "enugu",
+  "fact_ids": [
+   "enugu:receipts:2"
+  ],
+  "recalled": 0,
+  "plate": "naira notes table",
+  "short": true,
+  "reader": "ngozi",
+  "tool": "rent-receipt",
+  "tool_routed": false,
+  "news_hook": null
  }
 ]

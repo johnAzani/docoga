@@ -1,6 +1,26 @@
 [
  {
   "date": "2026-12-08",
+  "at": "2026-12-07T01:35:06+01:00",
+  "short_day": true,
+  "state": "anambra",
+  "problems": [
+   "a cited post names the section number (e.g. s.5) in its copy"
+  ]
+ },
+ {
+  "date": "2026-12-07",
+  "at": "2026-12-07T01:32:45+01:00",
+  "short_day": true,
+  "state": "lagos",
+  "problems": [
+   "a cited post names the section number (e.g. s.5) in its copy",
+   "short.tips[1].say: 12-45 words",
+   "short.tips[4].say: 12-45 words"
+  ]
+ },
+ {
+  "date": "2026-12-08",
   "at": "2026-12-06T09:00:42+01:00",
   "short_day": true,
   "state": "anambra",
@@ -382,26 +402,6 @@
   "state": "kano",
   "problems": [
    "a cited post names the section number (e.g. s.5) in its copy",
-   "fact id typed into the copy: kano:advance_rent:1 — ids live only in `claims`, never in words a reader sees"
-  ]
- },
- {
-  "date": "2026-11-24",
-  "at": "2026-11-22T01:36:08+01:00",
-  "short_day": true,
-  "state": "abuja",
-  "problems": [
-   "a cited post names the section number (e.g. s.5) in its copy"
-  ]
- },
- {
-  "date": "2026-11-23",
-  "at": "2026-11-22T01:33:46+01:00",
-  "short_day": true,
-  "state": "kano",
-  "problems": [
-   "a cited post names the section number (e.g. s.5) in its copy",
-   "short.title: 1-64 characters",
    "fact id typed into the copy: kano:advance_rent:1 — ids live only in `claims`, never in words a reader sees"
   ]
  }
