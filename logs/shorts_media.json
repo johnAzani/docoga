@@ -1,19 +1,6 @@
 {
   "history": [
     {
-      "date": "2026-11-12",
-      "video_id": "sXi6eLkS-00",
-      "title": "What happens when an Enugu landlord changes your lock? (part 4 of 5) #Shorts",
-      "url": "https://docoga-pass.johnazani.workers.dev/m/I18OwvUK3KOwGPOWNVfvPa_1bc6u0tkI.mp4",
-      "name": "I18OwvUK3KOwGPOWNVfvPa_1bc6u0tkI",
-      "bytes": 28256139,
-      "hosted_at": "2026-11-12T17:10:48+00:00",
-      "expires_at": "2026-11-13T23:10:48+00:00",
-      "run_id": "43264814023",
-      "series": "Part 4 of 5 · Notice to quit",
-      "series_topic": "Notice to quit"
-    },
-    {
       "date": "2026-11-13",
       "video_id": "AeluF6uRkms",
       "title": "Answering a notice: Is it valid? (part 5 of 5) #Shorts",
@@ -181,19 +168,32 @@
       "run_id": "47382262880",
       "series": "Part 5 of 5 · Repairs and moving in",
       "series_topic": "Repairs and moving in"
+    },
+    {
+      "date": "2026-12-07",
+      "video_id": "2vXDeVfyMNE",
+      "title": "Caution fee refund in Nigeria: sign without asking, fund the repaint #Shorts",
+      "url": "https://docoga-pass.johnazani.workers.dev/m/WEPPFDWjadUI2B34Dpo3bat35hUM6lX8.mp4",
+      "name": "WEPPFDWjadUI2B34Dpo3bat35hUM6lX8",
+      "bytes": 48440943,
+      "hosted_at": "2026-12-07T17:17:07+00:00",
+      "expires_at": "2026-12-08T23:17:07+00:00",
+      "run_id": "47873425817",
+      "series": "",
+      "series_topic": ""
     }
   ],
   "latest": {
-    "date": "2026-12-04",
-    "video_id": "8oPbRZt5PLg",
-    "title": "Moving out clean (part 5 of 5) #Shorts",
-    "url": "https://docoga-pass.johnazani.workers.dev/m/6AAiORSylTL-0GoKXKQ7hgZWtTdCQvt6.mp4",
-    "name": "6AAiORSylTL-0GoKXKQ7hgZWtTdCQvt6",
-    "bytes": 30355941,
-    "hosted_at": "2026-12-04T17:11:25+00:00",
-    "expires_at": "2026-12-05T23:11:25+00:00",
-    "run_id": "47382262880",
-    "series": "Part 5 of 5 · Repairs and moving in",
-    "series_topic": "Repairs and moving in"
+    "date": "2026-12-07",
+    "video_id": "2vXDeVfyMNE",
+    "title": "Caution fee refund in Nigeria: sign without asking, fund the repaint #Shorts",
+    "url": "https://docoga-pass.johnazani.workers.dev/m/WEPPFDWjadUI2B34Dpo3bat35hUM6lX8.mp4",
+    "name": "WEPPFDWjadUI2B34Dpo3bat35hUM6lX8",
+    "bytes": 48440943,
+    "hosted_at": "2026-12-07T17:17:07+00:00",
+    "expires_at": "2026-12-08T23:17:07+00:00",
+    "run_id": "47873425817",
+    "series": "",
+    "series_topic": ""
   }
 }
