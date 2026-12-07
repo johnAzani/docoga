@@ -1,5 +1,5 @@
 {
   "_comment": "Video candidates derived from logs/search_console.json — real queries the site already appears for. Ordered by proven demand. Written by tools/yt_search_lane.py; nothing here touches YouTube or episodes/queue.json.",
-  "taken_at": "2026-11-30",
+  "taken_at": "2026-12-07",
   "candidates": []
 }
