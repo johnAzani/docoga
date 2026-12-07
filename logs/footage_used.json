@@ -148,9 +148,16 @@
    "lane": ""
   },
   "pixabay:4628418": {
-   "n": 38,
-   "last": "2026-12-06",
-   "query": "naira notes table nigeria",
+   "n": 39,
+   "last": "2026-12-07",
+   "query": "naira banknotes nigeria",
+   "door": "pixabay",
+   "lane": ""
+  },
+  "pixabay:2409714": {
+   "n": 10,
+   "last": "2026-12-07",
+   "query": "naira banknotes nigeria",
    "door": "pixabay",
    "lane": ""
   },
@@ -396,13 +403,6 @@
    "n": 2,
    "last": "2026-12-02",
    "query": "contract signature pen nigeria",
-   "door": "pixabay",
-   "lane": ""
-  },
-  "pixabay:2409714": {
-   "n": 9,
-   "last": "2026-12-01",
-   "query": "naira banknotes nigeria",
    "door": "pixabay",
    "lane": ""
   },
