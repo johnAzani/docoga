@@ -1,5 +1,5 @@
 {
- "pulled_at": "2026-12-07T00:31:21+00:00",
+ "pulled_at": "2026-12-07T08:45:55+00:00",
  "items": [],
  "answered": [
   {
@@ -63,12 +63,5 @@
    "topic": "advance_rent"
   }
  ],
- "sources": [],
- "answer_log": [
-  {
-   "at": "2026-12-07T00:36:27+00:00",
-   "outcome": "drafted",
-   "reason": "https://docoga.com.ng/guides/how-much-advance-rent-can-you-pay-in-lagos"
-  }
- ]
+ "sources": []
 }

@@ -1,6 +1,26 @@
 [
  {
   "date": "2026-12-08",
+  "at": "2026-12-07T09:51:07+01:00",
+  "short_day": true,
+  "state": "anambra",
+  "problems": [
+   "quiz.explanation must carry the section of its fact (not verified)",
+   "a cited post names the section number (e.g. s.5) in its copy"
+  ]
+ },
+ {
+  "date": "2026-12-07",
+  "at": "2026-12-07T09:49:30+01:00",
+  "short_day": true,
+  "state": "lagos",
+  "problems": [
+   "the disclaimer is added by the renderer — remove it from the copy",
+   "a cited post names the section number (e.g. s.5) in its copy"
+  ]
+ },
+ {
+  "date": "2026-12-08",
   "at": "2026-12-07T01:35:06+01:00",
   "short_day": true,
   "state": "anambra",
@@ -383,26 +403,6 @@
    "the disclaimer is added by the renderer — remove it from the copy",
    "a cited post names the section number (e.g. s.5) in its copy",
    "fact id typed into the copy: kano:advance_rent:1, kano:receipts:1, kano:verified_negative:3 — ids live only in `claims`, never in words a reader sees"
-  ]
- },
- {
-  "date": "2026-11-24",
-  "at": "2026-11-22T08:17:05+01:00",
-  "short_day": true,
-  "state": "abuja",
-  "problems": [
-   "a cited post names the section number (e.g. s.5) in its copy",
-   "fact id typed into the copy: abuja:advance_rent:1, abuja:caution_fee:1, abuja:pending_bill:7 — ids live only in `claims`, never in words a reader sees"
-  ]
- },
- {
-  "date": "2026-11-23",
-  "at": "2026-11-22T08:16:38+01:00",
-  "short_day": true,
-  "state": "kano",
-  "problems": [
-   "a cited post names the section number (e.g. s.5) in its copy",
-   "fact id typed into the copy: kano:advance_rent:1 — ids live only in `claims`, never in words a reader sees"
   ]
  }
 ]
