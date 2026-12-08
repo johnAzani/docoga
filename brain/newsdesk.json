@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-07T08:45:41+00:00",
+ "fetched": "2026-12-08T00:31:02+00:00",
  "sources": [
   "Punch: 30 stories",
   "Vanguard: 20 stories",
@@ -9,5 +9,17 @@
   "The Guardian Nigeria: unreachable (HTTP Error 403: Forbidden)",
   "Nairametrics: 20 stories"
  ],
- "items": []
+ "items": [
+  {
+   "title": "Gombe AAC candidate promises minimum wage, YPP pledges free education",
+   "link": "https://punchng.com/gombe-aac-candidate-promises-minimum-wage-ypp-pledges-free-education/?utm_source=rss.punchng.com&utm_medium=web",
+   "published": "2026-12-08T00:08:05+00:00",
+   "source": "Punch",
+   "score": 6,
+   "matched": [
+    "minimum wage"
+   ],
+   "summary": "Gombe governorship candidates outline plans at a youth dialogue: AAC’s Benson Bobo promises N500,000 minimum wage, while YPP’s Victor Laima pledges free ed Read More: https://punchng.com/gombe-aac-can"
+  }
+ ]
 }

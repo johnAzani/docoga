@@ -755,5 +755,23 @@
   "tool": "rent-receipt",
   "tool_routed": false,
   "news_hook": null
+ },
+ {
+  "date": "2026-12-10",
+  "theme": "rivers-rent-in-arrears-default",
+  "headline": "Did your Rivers landlord demand rent upfront",
+  "post_type": "story",
+  "hook_type": "QUESTION",
+  "state": "rivers",
+  "fact_ids": [
+   "rivers:rent_in_arrears:1"
+  ],
+  "recalled": 0,
+  "plate": "naira notes table",
+  "short": true,
+  "reader": "tunde",
+  "tool": "tenancy-agreement",
+  "tool_routed": false,
+  "news_hook": null
  }
 ]

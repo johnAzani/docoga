@@ -1,0 +1,97 @@
+{
+ "version": 1,
+ "status": "approved",
+ "date": "2026-12-10",
+ "generated_at": "2026-12-08T01:35:42+01:00",
+ "theme": "rivers-rent-in-arrears-default",
+ "post_type": "story",
+ "hook_type": "QUESTION",
+ "state": "rivers",
+ "claims": [
+  {
+   "text": "rent is payable in arrears — at the end of the period — unless the parties agree otherwise",
+   "fact_id": "rivers:rent_in_arrears:1"
+  }
+ ],
+ "recalled": [],
+ "post": {
+  "headline": "Did your Rivers landlord demand rent upfront",
+  "lines": [
+   "In Rivers State, rent defaults to arrears by law.",
+   "That means rent is payable at the end of the period.",
+   "Put your advance terms in writing before you pay."
+  ],
+  "cta": "Send this to the friend paying rent in Port Harcourt.",
+  "hashtags": [
+   "#DocOga",
+   "#PortHarcourt",
+   "#TenantRights",
+   "#RiversState"
+  ]
+ },
+ "threads": {
+  "text": "Your Rivers landlord wants two years upfront before you move in. By default under Rivers law, rent is payable at the end of the period unless you agree otherwise in writing. Which state are you renting in?",
+  "hashtags": [
+   "#DocOga",
+   "#TenantRights"
+  ],
+  "topic": "Rent in Rivers",
+  "poll": null,
+  "evening": "A transfer alert is not a receipt. In Port Harcourt, make sure your agreement covers every advance payment before money moves."
+ },
+ "visual": {
+  "kicker": "rivers state rule",
+  "layout": "poster",
+  "big": "",
+  "plate": "naira notes table"
+ },
+ "short": {
+  "title": "Bank transfers and agents in Rivers",
+  "hook_sub": "A transfer alert is not a receipt.",
+  "hook_say": "You sent rent to the agent by transfer. You think you are safe. But a bank alert is not a rent receipt in Rivers State.",
+  "tips": [
+   {
+    "text": "Demand paper receipt",
+    "sub": "Get a signed paper receipt.",
+    "say": "Always demand a signed paper receipt after any bank transfer for your rent."
+   },
+   {
+    "text": "Check agent authority",
+    "sub": "Confirm the agent has proof.",
+    "say": "Confirm the agent has written authority from the landlord before you hand over cash."
+   },
+   {
+    "text": "Put terms down",
+    "sub": "Write your agreement clearly.",
+    "say": "Put every payment term down in writing to protect your money from disputes."
+   },
+   {
+    "text": "Keep every record",
+    "sub": "Save your bank transfer slips.",
+    "say": "Keep every transfer slip and receipt together because memory fails in court."
+   }
+  ],
+  "hook_text": "BANK TRANSFERS AND AGENTS IN RIVERS",
+  "series": {
+   "slug": "rent-receipt-law",
+   "name": "Rent receipt law",
+   "part": 4,
+   "total": 5,
+   "label": "Transfers and agents"
+  }
+ },
+ "why": "Today is Thursday, story-style scenario on Rivers state focusing on rent in arrears and bank transfers for Tunde.",
+ "tool": "tenancy-agreement",
+ "tool_routed": false,
+ "reader": "tunde",
+ "news_hook": null,
+ "quiz": null,
+ "gates": [
+  "citation",
+  "verification",
+  "lint",
+  "repetition",
+  "shape"
+ ],
+ "note": ""
+}

@@ -1,6 +1,17 @@
 [
  {
   "date": "2026-12-08",
+  "at": "2026-12-08T01:35:30+01:00",
+  "short_day": true,
+  "state": "anambra",
+  "problems": [
+   "quiz.explanation must carry the section of its fact (s.173 (with s.172 and s.174))",
+   "a cited post names the section number (e.g. s.5) in its copy",
+   "theme 'anambra-alternative-accommodation-rule' was used on 2026-11-29 (cooldown 21 days)"
+  ]
+ },
+ {
+  "date": "2026-12-08",
   "at": "2026-12-07T09:51:07+01:00",
   "short_day": true,
   "state": "anambra",
@@ -392,17 +403,6 @@
   "problems": [
    "a cited post names the section number (e.g. s.5) in its copy",
    "short.title: 1-64 characters"
-  ]
- },
- {
-  "date": "2026-11-23",
-  "at": "2026-11-23T01:31:45+01:00",
-  "short_day": true,
-  "state": "kano",
-  "problems": [
-   "the disclaimer is added by the renderer — remove it from the copy",
-   "a cited post names the section number (e.g. s.5) in its copy",
-   "fact id typed into the copy: kano:advance_rent:1, kano:receipts:1, kano:verified_negative:3 — ids live only in `claims`, never in words a reader sees"
   ]
  }
 ]

@@ -1,7 +1,14 @@
 {
- "pulled_at": "2026-12-07T08:45:41+00:00",
+ "pulled_at": "2026-12-08T00:31:02+00:00",
  "days": 14,
  "items": [
+  {
+   "competitor": "Mushrooms.ng blog",
+   "kind": "content",
+   "title": "Lagos rent prices 2026",
+   "link": "https://mushrooms.ng/blog/lagos-rent-prices-2026",
+   "published": "2026-12-07T00:00:00+00:00"
+  },
   {
    "competitor": "NigeriaBuildingCost — tenancy agreement generator",
    "kind": "tool",
@@ -45,13 +52,6 @@
    "published": "2026-12-05T00:00:00+00:00"
   },
   {
-   "competitor": "Mushrooms.ng blog",
-   "kind": "content",
-   "title": "Rent now pay later platforms nigeria compared",
-   "link": "https://mushrooms.ng/blog/rent-now-pay-later-platforms-nigeria-compared",
-   "published": "2026-12-05T00:00:00+00:00"
-  },
-  {
    "competitor": "NigeriaBuildingCost — tenancy agreement generator",
    "kind": "tool",
    "title": "Rent receipt template nigeria",
@@ -74,16 +74,16 @@
   }
  ],
  "sources": [
-  "https://nigeriabuildingcost.ng/sitemap.xml: 117 changed page(s)",
+  "https://nigeriabuildingcost.ng/sitemap.xml: 120 changed page(s)",
   "https://www.wonder.legal/ng/sitemap.xml: 0 changed page(s)",
   "https://diylaw.ng/sitemap.xml: 0 changed page(s)",
   "https://sabilaw.org/feed/: 3 fresh post(s)",
   "https://legalnaija.com/feed/: 2 fresh post(s)",
   "https://rently.ng/sitemap.xml: 0 changed page(s)",
   "https://homz.ng/sitemap.xml: 0 changed page(s)",
-  "https://mushrooms.ng/sitemap.xml: 47 changed page(s)",
+  "https://mushrooms.ng/sitemap.xml: 48 changed page(s)",
   "https://lexpraxisng.com/feed/: 2 fresh post(s)",
-  "https://olamideoyetayolegal.com/feed/: 0 fresh post(s)",
+  "https://olamideoyetayolegal.com/feed/: 1 fresh post(s)",
   "https://www.youtube.com/feeds/videos.xml?channel_id=UCa158r8OZoEia4z2DhPg2LA: 2 fresh post(s)"
  ],
  "unwatchable": [

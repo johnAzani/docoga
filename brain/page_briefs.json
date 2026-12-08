@@ -640,6 +640,22 @@
    },
    "drafted_by": "gemini",
    "briefed_at": "2026-12-06T00:31:08+00:00"
+  },
+  {
+   "id": "rent-pric",
+   "question": "Lagos rent prices 2026",
+   "status": "watching",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "sightings": [
+    {
+     "competitor": "Mushrooms.ng blog",
+     "title": "Lagos rent prices 2026",
+     "published": "2026-12-07",
+     "seen": "2026-12-08"
+    }
+   ],
+   "brief": null
   }
  ]
 }
