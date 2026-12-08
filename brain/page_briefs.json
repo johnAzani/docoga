@@ -379,18 +379,43 @@
   {
    "id": "student-hous-unilag-yaba",
    "question": "Student housing unilag yaba guide",
-   "status": "watching",
+   "status": "briefed",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-08",
    "sightings": [
     {
      "competitor": "Mushrooms.ng blog",
      "title": "Student housing unilag yaba guide",
      "published": "2026-11-30",
      "seen": "2026-11-30"
+    },
+    {
+     "competitor": "Mushrooms.ng blog",
+     "title": "Student housing ui ibadan guide",
+     "published": "2026-12-09",
+     "seen": "2026-12-08"
     }
    ],
-   "brief": null
+   "brief": {
+    "verdict": "build",
+    "reason": "DocOga lacks campus accommodation guides, and student tenancy in Lagos and Oyo requires specific statutory backing.",
+    "working_title": "Student Housing Guide: Know Your Rights as a Tenant in Unilag and UI",
+    "the_question": "What are the legal rights and obligations of university students renting off-campus housing in Yaba and Ibadan?",
+    "who_asks": "tenant",
+    "angle": "Unlike generic campus blogs, every rule we state cites the exact section of the Lagos State Tenancy Law or Oyo State Landlord and Tenant Law governing advance rent and arbitrary ejection.",
+    "verify": [
+     "Lagos State Tenancy Law section on advance rent payment limits",
+     "Oyo State Tenancy Law provisions on notice to quit for residential premises",
+     "University of Lagos student hostel regulations versus off-campus landlord laws",
+     "Practice of caution fee refunds under Nigerian tenancy law"
+    ],
+    "tool": "caution-fee",
+    "extend_page": "",
+    "shelf": [],
+    "closest_page": ""
+   },
+   "drafted_by": "gemini",
+   "briefed_at": "2026-12-08T11:08:15+00:00"
   },
   {
    "id": "agency-fee",
