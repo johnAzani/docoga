@@ -773,5 +773,24 @@
   "tool": "tenancy-agreement",
   "tool_routed": false,
   "news_hook": null
+ },
+ {
+  "date": "2026-12-11",
+  "theme": "kano-rent-receipt-demand-letter-stakes",
+  "headline": "Pay your rent in Kano without paper and pay twice",
+  "post_type": "promo",
+  "hook_type": "STAKES",
+  "state": "kano",
+  "fact_ids": [
+   "kano:receipts:1",
+   "kano:verified_negative:2"
+  ],
+  "recalled": 1,
+  "plate": "receipt paper wooden desk",
+  "short": true,
+  "reader": "tunde",
+  "tool": "rent-receipt",
+  "tool_routed": false,
+  "news_hook": null
  }
 ]

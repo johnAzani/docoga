@@ -1,0 +1,106 @@
+{
+ "version": 1,
+ "status": "approved",
+ "date": "2026-12-11",
+ "generated_at": "2026-12-09T01:31:32+01:00",
+ "theme": "kano-rent-receipt-demand-letter-stakes",
+ "post_type": "promo",
+ "hook_type": "STAKES",
+ "state": "kano",
+ "claims": [
+  {
+   "text": "With no statutory rent record and no tribunal, a tenant evidence that rent was paid is the receipt itself.",
+   "fact_id": "kano:receipts:1"
+  },
+  {
+   "text": "Kano has no rent control statute and no tribunal waiting to hear your case.",
+   "fact_id": "kano:verified_negative:2",
+   "recalled": true
+  }
+ ],
+ "recalled": [
+  "kano:verified_negative:2"
+ ],
+ "post": {
+  "headline": "Pay your rent in Kano without paper and pay twice",
+  "lines": [
+   "Kano has no rent control statute and no tribunal waiting to hear your case.",
+   "With no statutory rent record and no tribunal, a tenant evidence that rent was paid is the receipt itself.",
+   "A bank transfer screenshot will not stop an ejection claim when memories fade.",
+   "Demand your signed rent receipt in writing before this year closes.",
+   "Generate a clean rent receipt on your phone in two minutes, free to start."
+  ],
+  "cta": "Send this to the friend paying rent in Kano this December.",
+  "hashtags": [
+   "#DocOga",
+   "#KanoTenants",
+   "#RentReceipt",
+   "#NigerianLaw"
+  ]
+ },
+ "threads": {
+  "text": "Pay rent in Kano without paper and you could easily pay twice. Kano has no rent tribunal to step in for you, so your written receipt is your only real defence. If your landlord delays, demand it in writing today. Did you get a paper receipt for your last rent?",
+  "hashtags": [
+   "#DocOga",
+   "#TenantRights"
+  ],
+  "topic": "Rent Receipts Nigeria",
+  "poll": null,
+  "evening": "In Kano, there is no rent tribunal to save you from disputed cash payments. Your signed paper receipt is the only evidence that counts."
+ },
+ "visual": {
+  "kicker": "Kano rent alert",
+  "layout": "poster",
+  "big": "",
+  "plate": "receipt paper wooden desk"
+ },
+ "short": {
+  "title": "Demand your rent receipt in writing.",
+  "hook_sub": "Do not pay twice in Kano",
+  "hook_say": "You transferred rent to your landlord and never received a receipt. Now year end is here and they claim you are owing.",
+  "tips": [
+   {
+    "text": "Bank alerts are not enough",
+    "sub": "Transfers alone do not prove rent",
+    "say": "A bank statement shows money left your account, but it does not specify rental period, caution fees, or property terms."
+   },
+   {
+    "text": "Put your demand in writing",
+    "sub": "Send a dated formal letter",
+    "say": "Write a short dated note requesting your signed receipt. A written trail stops landlords from denying payment later."
+   },
+   {
+    "text": "Check all required details",
+    "sub": "Names dates and exact amount",
+    "say": "Ensure the document states your full name, the property address, the amount paid, and the exact rental dates."
+   },
+   {
+    "text": "Keep your signed copy",
+    "sub": "Paper beats memory every time",
+    "say": "File your paper copy safely on your phone. In Kano, your written receipt is the only evidence that protects you."
+   }
+  ],
+  "hook_text": "DEMAND YOUR RENT RECEIPT IN WRITING.",
+  "series": {
+   "slug": "rent-receipt-law",
+   "name": "Rent receipt law",
+   "part": 5,
+   "total": 5,
+   "label": "Demand it in writing"
+  }
+ },
+ "why": "Friday promo matching series part 5 on demanding a rent receipt in writing, targeting Kano's absence of statutory tribunals with a STAKES hook for Tunde.",
+ "tool": "rent-receipt",
+ "tool_routed": false,
+ "reader": "tunde",
+ "news_hook": null,
+ "quiz": null,
+ "gates": [
+  "citation",
+  "verification",
+  "lint",
+  "repetition",
+  "shape"
+ ],
+ "note": ""
+}

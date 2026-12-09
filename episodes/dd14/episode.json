@@ -1,0 +1,582 @@
+{
+ "id": "dd14",
+ "number": 14,
+ "title": "Eviction Notice and Due Process in Lagos and Abuja",
+ "kicker": "DOCOGA — DEEP-DIVE · EPISODE 14",
+ "disclaimer": "GENERAL INFORMATION · NOT LEGAL ADVICE · RULES VARY BY STATE AND AGREEMENT",
+ "voice": {
+  "_locked": "LOCKED by the owner 14 Oct 2026 — must equal tools/deepdive.py LOCKED_VOICE_*; the engine refuses anything else",
+  "name": "Orus",
+  "instruction": "Narrate this in a natural Nigerian English accent, like a confident Lagos radio presenter:"
+ },
+ "audio": {
+  "_comment": "Sound plan — synthesized by tools/soundkit.py, cued from the beats (python3 tools/deepdive.py dd2 cues). Bed levels are dB(A) relative to the narrator's speech; SFX are dB below the voice peak. Run #1 (-27 raw) was inaudible on phones — these are broadcast-documentary levels.",
+  "bed": true,
+  "bpm": 72,
+  "seed": 7,
+  "bed_gap_db": -8,
+  "bed_speech_db": -16,
+  "sfx_db": -12,
+  "hit_db": -9,
+  "tick_db": -16,
+  "riser_db": -14,
+  "stinger_db": -9,
+  "tail_fade_s": 4
+ },
+ "youtube": {
+  "title": "Eviction Notice and Due Process in Lagos and Abuja (Deep-Dive 14)",
+  "description": "Can your landlord simply give you fourteen days to pack out? In this deep-dive, we break down the legal notice ladder in Lagos State and the Federal Capital Territory. Learn the exact statutory timelines for yearly and monthly tenants, why self-help eviction is a criminal offence under Lagos law, and how to verify if a notice is legally valid before panicking.\n\nGenerate standard Tenancy Agreements, Notices to Quit, and Rent Receipts on your phone in two minutes at https://docoga.com.ng\n\nGeneral information, not legal advice.",
+  "tags": [
+   "lagos tenancy law",
+   "notice to quit nigeria",
+   "abuja eviction law",
+   "tenant rights nigeria",
+   "recovery of premises",
+   "illegal eviction lagos",
+   "nigerian landlord tenant",
+   "docoga tenancy agreement",
+   "six months notice lagos",
+   "form e abuja"
+  ]
+ },
+ "cover": {
+  "img": "door",
+  "kicker": "KNOW YOUR RIGHTS",
+  "line1": "EVICTION RULES",
+  "highlight": "NOTICES",
+  "label": "LAGOS & ABUJA",
+  "line2": "HOW TO SPOT AN ILLEGAL",
+  "line3": "NOTICE TO QUIT TODAY",
+  "sub": "Understand the statutory timelines"
+ },
+ "sections": [
+  {
+   "n": 1,
+   "title": "The Hook"
+  },
+  {
+   "n": 2,
+   "title": "The Lagos Notice Ladder"
+  },
+  {
+   "n": 3,
+   "title": "The Lagos Notice Exceptions"
+  },
+  {
+   "n": 4,
+   "title": "The Abuja Notice Rules"
+  },
+  {
+   "n": 5,
+   "title": "Counting Days in Abuja"
+  },
+  {
+   "n": 6,
+   "title": "The Seven-Day Notice Step"
+  },
+  {
+   "n": 7,
+   "title": "The Trap of Self-Help"
+  },
+  {
+   "n": 8,
+   "title": "How to Handle a Bad Notice"
+  },
+  {
+   "n": 9,
+   "title": "The Law, and DocOga"
+  }
+ ],
+ "beats": [
+  {
+   "sec": 1,
+   "trig": null,
+   "head": "THE KNOCK AT THE GATE",
+   "sub": "An unexpected letter threatens your peace of mind",
+   "img": "door",
+   "shot": "wooden apartment door"
+  },
+  {
+   "sec": 1,
+   "trig": [
+    "pack",
+    "your",
+    "bags"
+   ],
+   "head": "SHORT NOTICE SCARE",
+   "sub": "Fourteen days to leave is rarely legal",
+   "img": "letter",
+   "shot": "folded paper letter"
+  },
+  {
+   "sec": 1,
+   "trig": [
+    "strict",
+    "steps",
+    "that"
+   ],
+   "head": "DUE PROCESS APPLIES",
+   "sub": "The statute governs every landlord eviction",
+   "img": "court",
+   "shot": "empty courtroom bench"
+  },
+  {
+   "sec": 1,
+   "trig": [
+    "roof",
+    "over",
+    "your"
+   ],
+   "head": "YOUR LEGAL ROOF",
+   "sub": "Tenancy rights do not vanish overnight",
+   "img": "rooftops",
+   "shot": "city building rooftops"
+  },
+  {
+   "sec": 2,
+   "trig": null,
+   "head": "LAGOS NOTICE LADDER",
+   "sub": "Statutory rules under the Lagos Tenancy Law",
+   "img": "calendar",
+   "shot": "monthly desk calendar"
+  },
+  {
+   "sec": 2,
+   "trig": [
+    "statutory",
+    "notice",
+    "period",
+    "is"
+   ],
+   "head": "SIX MONTHS NOTICE",
+   "sub": "Yearly tenants in Lagos get half a year",
+   "img": "calendar",
+   "shot": "calendar with marked days"
+  },
+  {
+   "sec": 2,
+   "trig": [
+    "one",
+    "full",
+    "month"
+   ],
+   "head": "MONTHLY TENANTS",
+   "sub": "One month notice is required by law",
+   "img": "pen",
+   "shot": "ballpoint pen on desk"
+  },
+  {
+   "sec": 2,
+   "trig": [
+    "agreement",
+    "does",
+    "not"
+   ],
+   "head": "AGREEMENT CONTROLS",
+   "sub": "Statute steps in when contracts are silent",
+   "img": "letter",
+   "shot": "typed paper document"
+  },
+  {
+   "sec": 3,
+   "trig": null,
+   "head": "LAGOS SPECIAL RULES",
+   "sub": "Key exceptions in Lagos tenancy practice",
+   "img": "danfo",
+   "shot": "yellow transit bus"
+  },
+  {
+   "sec": 3,
+   "trig": [
+    "anniversary",
+    "of",
+    "the",
+    "tenancy"
+   ],
+   "head": "ANNIVERSARY EXCEPTION",
+   "sub": "Notice can end on or after the expiry date",
+   "img": "calendar",
+   "shot": "wall calendar page"
+  },
+  {
+   "sec": 3,
+   "trig": [
+    "form",
+    "tl5"
+   ],
+   "head": "FORM TL5 NOTICE",
+   "sub": "Seven days notice to recover possession",
+   "img": "court",
+   "shot": "court registry desk"
+  },
+  {
+   "sec": 4,
+   "trig": null,
+   "head": "THE ABUJA STATUTE",
+   "sub": "Recovery of Premises Act rules in the FCT",
+   "img": "letter",
+   "shot": "printed statute paper"
+  },
+  {
+   "sec": 4,
+   "trig": [
+    "six",
+    "calendar",
+    "months"
+   ],
+   "head": "SIX CALENDAR MONTHS",
+   "sub": "Half a year notice for Abuja yearly tenants",
+   "img": "calendar",
+   "shot": "desk calendar pages"
+  },
+  {
+   "sec": 4,
+   "trig": [
+    "one",
+    "calendar",
+    "month"
+   ],
+   "head": "ABUJA NOTICE TIERS",
+   "sub": "One quarter or one calendar month",
+   "img": "door",
+   "shot": "front entrance porch"
+  },
+  {
+   "sec": 4,
+   "trig": [
+    "separate",
+    "tier",
+    "for"
+   ],
+   "head": "NO HALF-YEARLY TIER",
+   "sub": "Abuja treats tenancies over one year as yearly",
+   "img": "court",
+   "shot": "court building exterior"
+  },
+  {
+   "sec": 5,
+   "trig": null,
+   "head": "COUNTING SERVICE DAYS",
+   "sub": "When service actually happens matters most",
+   "img": "calendar",
+   "shot": "calendar date square"
+  },
+  {
+   "sec": 5,
+   "trig": [
+    "date",
+    "of",
+    "service",
+    "is"
+   ],
+   "head": "SERVICE DATE COUNTS",
+   "sub": "Not the date written at the top of the letter",
+   "img": "pen",
+   "shot": "signing dated paper"
+  },
+  {
+   "sec": 5,
+   "trig": [
+    "lost",
+    "two",
+    "weeks"
+   ],
+   "head": "DEFECTIVE TIMELINES",
+   "sub": "Short notice invalidates legal proceedings",
+   "img": "letter",
+   "shot": "official paper notice"
+  },
+  {
+   "sec": 5,
+   "trig": [
+    "conspicuous",
+    "part",
+    "of",
+    "the"
+   ],
+   "head": "SUBSTITUTED SERVICE",
+   "sub": "Posting on the premises counts as valid service",
+   "img": "door",
+   "shot": "notice pasted on door"
+  },
+  {
+   "sec": 6,
+   "trig": null,
+   "head": "THE SEVEN-DAY NOTICE",
+   "sub": "The mandatory second step before court action",
+   "img": "court",
+   "shot": "courtroom entrance door"
+  },
+  {
+   "sec": 6,
+   "trig": [
+    "form",
+    "e",
+    "of",
+    "intention"
+   ],
+   "head": "FORM E NOTICE",
+   "sub": "Seven clear days to recover possession",
+   "img": "letter",
+   "shot": "stamped legal form"
+  },
+  {
+   "sec": 6,
+   "trig": [
+    "serving",
+    "both",
+    "papers"
+   ],
+   "head": "NO DOUBLE SERVING",
+   "sub": "Quit notice must expire before Form E is served",
+   "img": "calendar",
+   "shot": "timeline on calendar"
+  },
+  {
+   "sec": 6,
+   "trig": [
+    "written",
+    "authority",
+    "under"
+   ],
+   "head": "AGENT WRITTEN AUTHORITY",
+   "sub": "Solicitors need signed authority from the owner",
+   "img": "pen",
+   "shot": "fountain pen signing"
+  },
+  {
+   "sec": 7,
+   "trig": null,
+   "head": "SELF-HELP IS ILLEGAL",
+   "sub": "Landlords cannot take law into their hands",
+   "img": "door",
+   "shot": "heavy iron padlock"
+  },
+  {
+   "sec": 7,
+   "trig": [
+    "becomes",
+    "a",
+    "statutory"
+   ],
+   "head": "STATUTORY TENANT",
+   "sub": "Court orders are required to remove tenants",
+   "img": "court",
+   "shot": "gavel on courtroom table"
+  },
+  {
+   "sec": 7,
+   "trig": [
+    "demolishing",
+    "altering",
+    "or"
+   ],
+   "head": "CRIMINAL OFFENCE",
+   "sub": "Removing roofs or doors violates Lagos law",
+   "img": "generator",
+   "shot": "generator outside flat"
+  },
+  {
+   "sec": 7,
+   "trig": [
+    "six",
+    "months",
+    "imprisonment"
+   ],
+   "head": "STRICT PENALTIES",
+   "sub": "Fine of 250,000 naira or six months prison",
+   "img": "court",
+   "shot": "magistrate court gate"
+  },
+  {
+   "sec": 8,
+   "trig": null,
+   "head": "RESPONDING TO NOTICE",
+   "sub": "Practical steps when facing illegal notices",
+   "img": "phone",
+   "shot": "smartphone on table"
+  },
+  {
+   "sec": 8,
+   "trig": [
+    "inspect",
+    "the",
+    "document"
+   ],
+   "head": "INSPECT THE PAPER",
+   "sub": "Check service dates, signatures, and timelines",
+   "img": "letter",
+   "shot": "reading paper letter"
+  },
+  {
+   "sec": 8,
+   "trig": [
+    "keep",
+    "every",
+    "single"
+   ],
+   "head": "PRESERVE YOUR EVIDENCE",
+   "sub": "Keep all letters and receipts in one file",
+   "img": "naira",
+   "shot": "stack of paper receipts"
+  },
+  {
+   "sec": 8,
+   "trig": [
+    "respond",
+    "politely",
+    "in"
+   ],
+   "head": "PUT IT IN WRITING",
+   "sub": "Paper trails beat emotional arguments",
+   "img": "pen",
+   "shot": "writing formal response"
+  },
+  {
+   "sec": 9,
+   "trig": null,
+   "head": "THE LAW, AND DOCOGA",
+   "sub": "Standard legal documents on your phone",
+   "img": "phone",
+   "shot": "phone loading website"
+  },
+  {
+   "sec": 9,
+   "trig": [
+    "clean",
+    "standard",
+    "notice"
+   ],
+   "head": "TWO-MINUTE DOCUMENTS",
+   "sub": "Generate agreements and notices in two minutes",
+   "img": "letter",
+   "shot": "clean document printout"
+  },
+  {
+   "sec": 9,
+   "trig": [
+    "free",
+    "to",
+    "start"
+   ],
+   "head": "FREE TO START",
+   "sub": "No signup and no credit card required",
+   "img": "celebration",
+   "shot": "hand holding smartphone"
+  },
+  {
+   "sec": 9,
+   "trig": [
+    "oga",
+    "pass",
+    "for"
+   ],
+   "head": "OGA PASS N2,000",
+   "sub": "Unlimited banner-free downloads for 30 days",
+   "img": "naira",
+   "shot": "naira notes on table"
+  },
+  {
+   "sec": 9,
+   "trig": [
+    "fifty",
+    "thousand",
+    "naira"
+   ],
+   "head": "PROTECT YOUR PEACE",
+   "sub": "Standard paperwork without lawyer fees",
+   "img": "door",
+   "shot": "secure apartment doorway"
+  },
+  {
+   "sec": 9,
+   "trig": [
+    "every",
+    "single",
+    "day"
+   ],
+   "head": "DOCOGA",
+   "sub": "docoga.com.ng — link in the description",
+   "img": "celebration",
+   "shot": null,
+   "endcard": true
+  }
+ ],
+ "brain": {
+  "written": "2026-12-09T01:32:22+01:00",
+  "theme": "eviction-notice-lagos-abuja",
+  "claims": [
+   {
+    "text": "For a yearly tenant under the Tenancy Law of Lagos State, the statutory notice period is six months.",
+    "fact_id": "lagos:notice_ladder:5"
+   },
+   {
+    "text": "In Lagos, three-month and six-month notices need not terminate on the anniversary of the tenancy, as they may terminate on or after the date the tenancy expires.",
+    "fact_id": "lagos:notice_extras:1"
+   },
+   {
+    "text": "A fixed-term tenancy in Lagos needs no quit notice at all once it determines by effluxion of time, and the landlord serves a seven-day notice of intention to recover possession in Form TL5.",
+    "fact_id": "lagos:notice_extras:4"
+   },
+   {
+    "text": "Under the Lagos Tenancy Law, demolishing, altering, or modifying a building to eject a tenant without court approval, or forcibly ejecting, attempting to eject, threatening, or molesting a tenant, is an offence punishable by a fine of 250,000 naira or six months imprisonment.",
+    "fact_id": "lagos:protections:4"
+   },
+   {
+    "text": "Under the Recovery of Premises Act in Abuja, the statutory notice period for a yearly tenant is half a year, which means six calendar months.",
+    "fact_id": "abuja:notice_ladder:4"
+   },
+   {
+    "text": "In the Federal Capital Territory, the date of service is what counts, not the date written on the notice, and the full statutory period must fall between service and expiry.",
+    "fact_id": "abuja:notice_extras:3"
+   },
+   {
+    "text": "In Abuja, once the term has ended or been determined by a written notice to quit in Form B, C, or D, the landlord serves a written notice in Form E of intention to proceed to recover possession, dated not less than seven days from the date of service, which cannot be served before the quit notice expires.",
+    "fact_id": "abuja:notice_extras:4"
+   },
+   {
+    "text": "In the Federal Capital Territory, an agent or solicitor needs written authority under the landlord's hand before issuing a valid notice.",
+    "fact_id": "abuja:notice_extras:5"
+   },
+   {
+    "text": "In Abuja, a landlord may not resort to self-help because once the seven days expire the occupier becomes a statutory tenant, removable only by a lawful court order.",
+    "fact_id": "abuja:protections:1"
+   },
+   {
+    "text": "If you pay rent quarterly or half-yearly, the statutory notice period is three months.",
+    "fact_id": "lagos:notice_ladder:3",
+    "recalled": true
+   },
+   {
+    "text": "For a monthly tenant, the statutory requirement is one full month, while a tenant at will gets one week.",
+    "fact_id": "lagos:notice_ladder:2",
+    "recalled": true
+   },
+   {
+    "text": "For a quarterly tenant, the law requires a full quarter, which is three calendar months, while a monthly tenant must receive one calendar month.",
+    "fact_id": "abuja:notice_ladder:3",
+    "recalled": true
+   },
+   {
+    "text": "A tenant at will or a weekly occupant gets one week.",
+    "fact_id": "abuja:notice_ladder:1",
+    "recalled": true
+   },
+   {
+    "text": "But notice an important distinction: unlike Lagos, the Abuja statute does not provide a separate tier for half-yearly tenants.",
+    "fact_id": "abuja:notice_extras:1",
+    "recalled": true
+   },
+   {
+    "text": "In Abuja, tenancies exceeding one year are treated as yearly arrangements, requiring that full half-year notice.",
+    "fact_id": "abuja:notice_extras:1",
+    "recalled": true
+   },
+   {
+    "text": "Moreover, where a tenant cannot be found or admission cannot be obtained, posting a copy of the legal process on a conspicuous part of the premises is deemed valid service.",
+    "fact_id": "abuja:service:1",
+    "recalled": true
+   }
+  ]
+ }
+}

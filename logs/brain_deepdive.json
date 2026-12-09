@@ -1307,6 +1307,18 @@
     "beat 36 dropped: trigger 'oga pass at 2000' not spoken in section 9 after word 68"
    ],
    "run_id": "47454868491"
+  },
+  {
+   "at": "2026-12-09T01:32:23+01:00",
+   "episode": "dd14",
+   "attempt": 1,
+   "outcome": "written",
+   "title": "Eviction Notice and Due Process in Lagos and Abuja",
+   "problems": [],
+   "healed": [
+    "beat 11 dropped: trigger 'fixedterm tenancy in lagos' not spoken in section 3 after word 23"
+   ],
+   "run_id": "48196635800"
   }
  ]
 }
