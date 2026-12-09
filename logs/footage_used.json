@@ -14,6 +14,76 @@
    "door": "pixabay",
    "lane": ""
   },
+  "pixabay:192649": {
+   "n": 1,
+   "last": "2026-12-09",
+   "query": "enugu hills nigeria",
+   "door": "pixabay",
+   "lane": ""
+  },
+  "pixabay:1261": {
+   "n": 1,
+   "last": "2026-12-09",
+   "query": "paper receipt nigeria",
+   "door": "pixabay",
+   "lane": ""
+  },
+  "pixabay:187690": {
+   "n": 8,
+   "last": "2026-12-09",
+   "query": "naira banknotes nigeria",
+   "door": "pixabay",
+   "lane": ""
+  },
+  "pixabay:7102": {
+   "n": 1,
+   "last": "2026-12-09",
+   "query": "atm card bank nigeria",
+   "door": "pixabay",
+   "lane": ""
+  },
+  "pixabay:39888": {
+   "n": 1,
+   "last": "2026-12-09",
+   "query": "paper documents stack nigeria",
+   "door": "pixabay",
+   "lane": ""
+  },
+  "pixabay:87593": {
+   "n": 1,
+   "last": "2026-12-09",
+   "query": "paper documents stack nigeria",
+   "door": "pixabay",
+   "lane": ""
+  },
+  "pixabay:174007": {
+   "n": 2,
+   "last": "2026-12-09",
+   "query": "paper receipt nigeria",
+   "door": "pixabay",
+   "lane": ""
+  },
+  "pixabay:277042": {
+   "n": 2,
+   "last": "2026-12-09",
+   "query": "paper receipt nigeria",
+   "door": "pixabay",
+   "lane": ""
+  },
+  "pixabay:145360": {
+   "n": 2,
+   "last": "2026-12-09",
+   "query": "paper receipt nigeria",
+   "door": "pixabay",
+   "lane": ""
+  },
+  "pixabay:19498": {
+   "n": 1,
+   "last": "2026-12-09",
+   "query": "smartphone hand message nigeria",
+   "door": "pixabay",
+   "lane": ""
+  },
   "pixabay:1056463": {
    "n": 1,
    "last": "2026-12-08",
@@ -135,13 +205,6 @@
   },
   "pixabay:201009": {
    "n": 9,
-   "last": "2026-12-07",
-   "query": "naira banknotes nigeria",
-   "door": "pixabay",
-   "lane": ""
-  },
-  "pixabay:187690": {
-   "n": 7,
    "last": "2026-12-07",
    "query": "naira banknotes nigeria",
    "door": "pixabay",
@@ -1932,13 +1995,6 @@
    "door": "pixabay",
    "lane": ""
   },
-  "pixabay:174007": {
-   "n": 1,
-   "last": "2026-11-10",
-   "query": "paper receipt nigeria",
-   "door": "pixabay",
-   "lane": ""
-  },
   "pixabay:49395": {
    "n": 1,
    "last": "2026-11-10",
@@ -1950,20 +2006,6 @@
    "n": 1,
    "last": "2026-11-10",
    "query": "law books shelf nigeria",
-   "door": "pixabay",
-   "lane": ""
-  },
-  "pixabay:277042": {
-   "n": 1,
-   "last": "2026-11-10",
-   "query": "paper receipt nigeria",
-   "door": "pixabay",
-   "lane": ""
-  },
-  "pixabay:145360": {
-   "n": 1,
-   "last": "2026-11-10",
-   "query": "paper receipt nigeria",
    "door": "pixabay",
    "lane": ""
   },

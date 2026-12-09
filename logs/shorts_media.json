@@ -1,19 +1,6 @@
 {
   "history": [
     {
-      "date": "2026-11-13",
-      "video_id": "AeluF6uRkms",
-      "title": "Answering a notice: Is it valid? (part 5 of 5) #Shorts",
-      "url": "https://docoga-pass.johnazani.workers.dev/m/o3fvqfxjgeTzUAs2_PbO0g7JjHuRR_bI.mp4",
-      "name": "o3fvqfxjgeTzUAs2_PbO0g7JjHuRR_bI",
-      "bytes": 39710770,
-      "hosted_at": "2026-11-13T17:13:54+00:00",
-      "expires_at": "2026-11-14T23:13:54+00:00",
-      "run_id": "43468425104",
-      "series": "Part 5 of 5 · Notice to quit",
-      "series_topic": "Notice to quit"
-    },
-    {
       "date": "2026-11-16",
       "video_id": "x6TLkyL0mag",
       "title": "Repairs in a rented flat in Nigeria: report it by mouth, own the repair bill #Shorts",
@@ -181,19 +168,32 @@
       "run_id": "47873425817",
       "series": "",
       "series_topic": ""
+    },
+    {
+      "date": "2026-12-09",
+      "video_id": "9oG9-3-ZNKg",
+      "title": "Paid, no receipt. Now what (part 3 of 5) #Shorts",
+      "url": "https://docoga-pass.johnazani.workers.dev/m/fYe7f4q5lhoeu1HxoWCf6Z0P-cHagAr2.mp4",
+      "name": "fYe7f4q5lhoeu1HxoWCf6Z0P-cHagAr2",
+      "bytes": 40495204,
+      "hosted_at": "2026-12-09T17:21:28+00:00",
+      "expires_at": "2026-12-10T23:21:28+00:00",
+      "run_id": "48356206974",
+      "series": "Part 3 of 5 · Rent receipt law",
+      "series_topic": "Rent receipt law"
     }
   ],
   "latest": {
-    "date": "2026-12-07",
-    "video_id": "2vXDeVfyMNE",
-    "title": "Caution fee refund in Nigeria: sign without asking, fund the repaint #Shorts",
-    "url": "https://docoga-pass.johnazani.workers.dev/m/WEPPFDWjadUI2B34Dpo3bat35hUM6lX8.mp4",
-    "name": "WEPPFDWjadUI2B34Dpo3bat35hUM6lX8",
-    "bytes": 48440943,
-    "hosted_at": "2026-12-07T17:17:07+00:00",
-    "expires_at": "2026-12-08T23:17:07+00:00",
-    "run_id": "47873425817",
-    "series": "",
-    "series_topic": ""
+    "date": "2026-12-09",
+    "video_id": "9oG9-3-ZNKg",
+    "title": "Paid, no receipt. Now what (part 3 of 5) #Shorts",
+    "url": "https://docoga-pass.johnazani.workers.dev/m/fYe7f4q5lhoeu1HxoWCf6Z0P-cHagAr2.mp4",
+    "name": "fYe7f4q5lhoeu1HxoWCf6Z0P-cHagAr2",
+    "bytes": 40495204,
+    "hosted_at": "2026-12-09T17:21:28+00:00",
+    "expires_at": "2026-12-10T23:21:28+00:00",
+    "run_id": "48356206974",
+    "series": "Part 3 of 5 · Rent receipt law",
+    "series_topic": "Rent receipt law"
   }
 }

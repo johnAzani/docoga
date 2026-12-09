@@ -812,5 +812,26 @@
     "playlist_item_id": "",
     "planned_at": "2026-12-09T02:11:49+00:00",
     "notes": []
+  },
+  {
+    "video_id": "9oG9-3-ZNKg",
+    "kind": "short",
+    "title": "Paid, no receipt. Now what",
+    "date": "2026-12-09",
+    "comment_text": "Full episode (free, 9 minutes): Rent Increase Laws: Lagos Courts vs. Kano Agreements (Deep-Dive 9) — https://www.youtube.com/watch?v=dRvgmPVg8go\nPart 3 of 5 · Rent receipt law.\nPart 4 tomorrow, 7:00pm.\n\nWhich of these do you already do — and which one have you been skipping? Tell me below 👇\n\nFree receipt, tenancy agreement and notice templates (no sign-up): https://docoga.com.ng/?s=yt",
+    "comment_id": "",
+    "playlist_id": "",
+    "playlist_item_id": "",
+    "planned_at": "2026-12-09T17:20:28+00:00",
+    "notes": [],
+    "series": {
+      "slug": "rent-receipt-law",
+      "name": "Rent receipt law",
+      "part": 3,
+      "total": 5,
+      "week_start": "2026-12-07"
+    },
+    "series_playlist_id": "",
+    "series_item_id": ""
   }
 ]
