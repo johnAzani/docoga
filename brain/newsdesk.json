@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-09T00:31:02+00:00",
+ "fetched": "2026-12-09T11:50:31+00:00",
  "sources": [
   "Punch: 30 stories",
   "Vanguard: 20 stories",
@@ -9,18 +9,5 @@
   "The Guardian Nigeria: unreachable (HTTP Error 403: Forbidden)",
   "Nairametrics: 20 stories"
  ],
- "items": [
-  {
-   "title": "How Nigerians are cutting their data bills with SME and corporate gifting plans",
-   "link": "https://nairametrics.com/2026/12/08/how-nigerians-are-cutting-their-data-bills-with-sme-and-corporate-gifting-plans/",
-   "published": "2026-12-08T18:26:57+00:00",
-   "source": "Nairametrics",
-   "score": 4,
-   "matched": [
-    "sme",
-    "small business"
-   ],
-   "summary": "Mobile data has become one of the most regular expenses for Nigerian households, students and small businesses. Yet many subscribers still buy their data the most expensive way: through standard bundl"
-  }
- ]
+ "items": []
 }
