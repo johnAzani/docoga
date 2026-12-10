@@ -1,0 +1,76 @@
+{
+ "version": 1,
+ "status": "approved",
+ "date": "2026-12-12",
+ "generated_at": "2026-12-10T01:33:21+01:00",
+ "theme": "how-to-spot-invalid-quit-notice-abuja",
+ "post_type": "checklist",
+ "hook_type": "HOWTO",
+ "state": "abuja",
+ "claims": [
+  {
+   "text": "For a yearly tenancy in Abuja, the statutory period is half a year (six calendar months).",
+   "fact_id": "abuja:notice_ladder:4"
+  },
+  {
+   "text": "The full statutory period must fall between service and expiry; the date of service is what counts.",
+   "fact_id": "abuja:notice_extras:3"
+  },
+  {
+   "text": "Once the quit notice expires, a landlord serves seven days written notice of intention to recover possession.",
+   "fact_id": "abuja:notice_extras:4"
+  },
+  {
+   "text": "An agent or solicitor needs written authority under the landlord hand before issuing a valid notice.",
+   "fact_id": "abuja:notice_extras:5"
+  }
+ ],
+ "recalled": [],
+ "post": {
+  "headline": "How to verify an Abuja quit notice",
+  "lines": [
+   "Check the length: a yearly tenant in Abuja is entitled to six full calendar months.",
+   "Count from delivery: the date of service is what counts, not the date written at the top.",
+   "Watch the next step: the seven days notice of owner intention cannot come before the quit notice expires.",
+   "Ask for written proof: an agent or lawyer must hold written authority signed by the landlord."
+  ],
+  "cta": "Send this to the friend whose Abuja landlord wants them out before Christmas.",
+  "hashtags": [
+   "#DocOga",
+   "#AbujaTenants",
+   "#AbujaRealEstate",
+   "#TenantRights"
+  ]
+ },
+ "threads": {
+  "text": "How to verify an Abuja quit notice: yearly tenants get six calendar months, counting from actual delivery. Once that expires, the landlord serves a separate seven days notice of intention to recover possession. An agent issuing it must have written authority from the landlord. Did your last quit notice give full six months?",
+  "hashtags": [
+   "#DocOga",
+   "#AbujaRent"
+  ],
+  "topic": "Abuja Rent Rules",
+  "poll": null,
+  "evening": "In Abuja, an agent serving a quit notice needs signed written authority from the landlord. A verbal instruction does not make that notice valid."
+ },
+ "visual": {
+  "kicker": "Abuja checklist",
+  "layout": "checklist",
+  "big": "",
+  "plate": "keys wooden door"
+ },
+ "short": null,
+ "why": "Saturday checklist on Abuja notice to quit addresses year-end ejectment pressure for Tunde, following the HOWTO hook mandated by the scorecard.",
+ "tool": "notice-to-quit",
+ "tool_routed": false,
+ "reader": "tunde",
+ "news_hook": null,
+ "quiz": null,
+ "gates": [
+  "citation",
+  "verification",
+  "lint",
+  "repetition",
+  "shape"
+ ],
+ "note": ""
+}

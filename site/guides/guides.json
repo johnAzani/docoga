@@ -1,5 +1,13 @@
 [
  {
+  "slug": "rivers-rent-in-arrears-default",
+  "title": "Did your Rivers landlord demand rent upfront",
+  "date": "2026-12-10",
+  "state": "Rivers",
+  "theme": "rivers-rent-in-arrears-default",
+  "kind": "guide"
+ },
+ {
   "slug": "enugu-rent-receipt-paid-no-paper",
   "title": "You pay rent for Enugu flat and get no paper?",
   "date": "2026-12-09",

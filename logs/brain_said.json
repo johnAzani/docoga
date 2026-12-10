@@ -792,5 +792,26 @@
   "tool": "rent-receipt",
   "tool_routed": false,
   "news_hook": null
+ },
+ {
+  "date": "2026-12-12",
+  "theme": "how-to-spot-invalid-quit-notice-abuja",
+  "headline": "How to verify an Abuja quit notice",
+  "post_type": "checklist",
+  "hook_type": "HOWTO",
+  "state": "abuja",
+  "fact_ids": [
+   "abuja:notice_ladder:4",
+   "abuja:notice_extras:3",
+   "abuja:notice_extras:4",
+   "abuja:notice_extras:5"
+  ],
+  "recalled": 0,
+  "plate": "keys wooden door",
+  "short": false,
+  "reader": "tunde",
+  "tool": "notice-to-quit",
+  "tool_routed": false,
+  "news_hook": null
  }
 ]
