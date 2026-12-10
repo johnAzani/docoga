@@ -833,5 +833,26 @@
     },
     "series_playlist_id": "",
     "series_item_id": ""
+  },
+  {
+    "video_id": "6mP5sVJ6I7c",
+    "kind": "short",
+    "title": "Bank transfers and agents in Rivers",
+    "date": "2026-12-10",
+    "comment_text": "Full episode (free, 9 minutes): Rent Increase Laws: Lagos Courts vs. Kano Agreements (Deep-Dive 9) — https://www.youtube.com/watch?v=dRvgmPVg8go\nPart 4 of 5 · Rent receipt law.\nPart 3: https://youtube.com/shorts/9oG9-3-ZNKg\nPart 5 tomorrow, 7:00pm.\n\nWhich of these do you already do — and which one have you been skipping? Tell me below 👇\n\nFree receipt, tenancy agreement and notice templates (no sign-up): https://docoga.com.ng/?s=yt",
+    "comment_id": "",
+    "playlist_id": "",
+    "playlist_item_id": "",
+    "planned_at": "2026-12-10T17:07:51+00:00",
+    "notes": [],
+    "series": {
+      "slug": "rent-receipt-law",
+      "name": "Rent receipt law",
+      "part": 4,
+      "total": 5,
+      "week_start": "2026-12-07"
+    },
+    "series_playlist_id": "",
+    "series_item_id": ""
   }
 ]
