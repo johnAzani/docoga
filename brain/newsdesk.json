@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-10T00:31:00+00:00",
+ "fetched": "2026-12-10T14:43:59+00:00",
  "sources": [
   "Punch: 30 stories",
   "Vanguard: 20 stories",
@@ -9,5 +9,18 @@
   "The Guardian Nigeria: unreachable (HTTP Error 403: Forbidden)",
   "Nairametrics: 20 stories"
  ],
- "items": []
+ "items": [
+  {
+   "title": "Nvidia cuts Jensen Huang’s salary to $1, warns of fines amid export probe",
+   "link": "https://nairametrics.com/2026/12/10/nvidia-cuts-jensen-huangs-salary-to-1-warns-of-fines-amid-export-probe/",
+   "published": "2026-12-10T07:21:42+00:00",
+   "source": "Nairametrics",
+   "score": 4,
+   "matched": [
+    "lease",
+    "salary"
+   ],
+   "summary": "Nvidia has cut the annual base salary of its co-founder and chief executive, Jensen Huang, to $1 following his reinstatement, while warning that it could face substantial fines over potential breaches"
+  }
+ ]
 }
