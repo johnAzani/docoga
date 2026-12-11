@@ -1,0 +1,69 @@
+{
+ "version": 1,
+ "status": "approved",
+ "date": "2026-12-13",
+ "generated_at": "2026-12-11T01:32:33+01:00",
+ "theme": "cross-river-advance-rent-individual-limit-question",
+ "post_type": "engagement",
+ "hook_type": "QUESTION",
+ "state": "cross-river",
+ "claims": [
+  {
+   "text": "In Cross River State, a landlord may demand and receive advance rent for not more than three months from an individual tenant.",
+   "fact_id": "cross-river:advance_rent:1"
+  }
+ ],
+ "recalled": [],
+ "post": {
+  "headline": "How many months upfront can a landlord demand in Cross River?",
+  "lines": [
+   "In Cross River State,",
+   "a landlord may demand and receive advance rent for not more than three months from an individual tenant.",
+   "Yet many new tenants moving in this December are being asked for one or two full years upfront.",
+   "A written tenancy agreement sets your terms clearly before money leaves your account."
+  ],
+  "cta": "How many months did your landlord demand upfront? Tell us below.",
+  "hashtags": [
+   "#DocOga",
+   "#CrossRiverRent",
+   "#NigerianTenants",
+   "#TenantRightsNG"
+  ]
+ },
+ "threads": {
+  "text": "In Cross River State, a landlord may demand advance rent for not more than three months from an individual tenant. How many months did your landlord ask you to pay upfront?",
+  "hashtags": [
+   "#DocOga",
+   "#TenantRightsNG"
+  ],
+  "topic": "Tenant Rights Nigeria",
+  "poll": {
+   "option_a": "3 months or less",
+   "option_b": "6 months",
+   "option_c": "1 year",
+   "option_d": "2 years"
+  },
+  "evening": "In Cross River, individual tenants cannot lawfully be asked for more than three months rent in advance. Never pay two years upfront without a written agreement."
+ },
+ "visual": {
+  "kicker": "cross river rent",
+  "layout": "stat",
+  "big": "3 MONTHS",
+  "plate": "calabar street residential morning"
+ },
+ "short": null,
+ "why": "Sunday engagement on the rotation state Cross River exploring the QUESTION hook with an interactive poll on year-end advance rent demands.",
+ "tool": "tenancy-agreement",
+ "tool_routed": false,
+ "reader": "tunde",
+ "news_hook": null,
+ "quiz": null,
+ "gates": [
+  "citation",
+  "verification",
+  "lint",
+  "repetition",
+  "shape"
+ ],
+ "note": ""
+}

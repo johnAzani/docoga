@@ -813,5 +813,23 @@
   "tool": "notice-to-quit",
   "tool_routed": false,
   "news_hook": null
+ },
+ {
+  "date": "2026-12-13",
+  "theme": "cross-river-advance-rent-individual-limit-question",
+  "headline": "How many months upfront can a landlord demand in Cross River?",
+  "post_type": "engagement",
+  "hook_type": "QUESTION",
+  "state": "cross-river",
+  "fact_ids": [
+   "cross-river:advance_rent:1"
+  ],
+  "recalled": 0,
+  "plate": "calabar street residential morning",
+  "short": false,
+  "reader": "tunde",
+  "tool": "tenancy-agreement",
+  "tool_routed": false,
+  "news_hook": null
  }
 ]

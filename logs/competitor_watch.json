@@ -1,7 +1,14 @@
 {
- "pulled_at": "2026-12-10T14:43:59+00:00",
+ "pulled_at": "2026-12-11T00:31:13+00:00",
  "days": 14,
  "items": [
+  {
+   "competitor": "NigeriaBuildingCost — tenancy agreement generator",
+   "kind": "tool",
+   "title": "Sample tenancy agreement nigeria",
+   "link": "https://nigeriabuildingcost.ng/sample-downloads/sample-tenancy-agreement-nigeria",
+   "published": "2026-12-10T16:18:06+00:00"
+  },
   {
    "competitor": "NigeriaBuildingCost — tenancy agreement generator",
    "kind": "tool",
@@ -45,13 +52,6 @@
    "published": "2026-12-05T19:38:07+00:00"
   },
   {
-   "competitor": "NigeriaBuildingCost — tenancy agreement generator",
-   "kind": "tool",
-   "title": "Landlord whatsapp rent reminders service charge nigeria",
-   "link": "https://nigeriabuildingcost.ng/blog/landlord-whatsapp-rent-reminders-service-charge-nigeria",
-   "published": "2026-12-05T19:03:25+00:00"
-  },
-  {
    "competitor": "Mushrooms.ng blog",
    "kind": "content",
    "title": "Rent financing nigeria 2026",
@@ -67,7 +67,7 @@
   }
  ],
  "sources": [
-  "https://nigeriabuildingcost.ng/sitemap.xml: 109 changed page(s)",
+  "https://nigeriabuildingcost.ng/sitemap.xml: 110 changed page(s)",
   "https://www.wonder.legal/ng/sitemap.xml: 0 changed page(s)",
   "https://diylaw.ng/sitemap.xml: 0 changed page(s)",
   "https://sabilaw.org/feed/: 2 fresh post(s)",
