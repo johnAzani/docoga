@@ -21,6 +21,62 @@
    "door": "pixabay",
    "lane": ""
   },
+  "pixabay:7096": {
+   "n": 1,
+   "last": "2026-12-11",
+   "query": "atm card bank nigeria",
+   "door": "pixabay",
+   "lane": ""
+  },
+  "pixabay:199127": {
+   "n": 1,
+   "last": "2026-12-11",
+   "query": "wall calendar nigeria",
+   "door": "pixabay",
+   "lane": ""
+  },
+  "pixabay:201012": {
+   "n": 13,
+   "last": "2026-12-11",
+   "query": "naira banknotes nigeria",
+   "door": "pixabay",
+   "lane": ""
+  },
+  "pixabay:209424": {
+   "n": 1,
+   "last": "2026-12-11",
+   "query": "paper receipt nigeria",
+   "door": "pixabay",
+   "lane": ""
+  },
+  "pixabay:127450": {
+   "n": 1,
+   "last": "2026-12-11",
+   "query": "house gate compound nigeria",
+   "door": "pixabay",
+   "lane": ""
+  },
+  "pixabay:13236": {
+   "n": 1,
+   "last": "2026-12-11",
+   "query": "paper documents stack nigeria",
+   "door": "pixabay",
+   "lane": ""
+  },
+  "pixabay:83871": {
+   "n": 1,
+   "last": "2026-12-11",
+   "query": "smartphone hand message nigeria",
+   "door": "pixabay",
+   "lane": ""
+  },
+  "pixabay:9082": {
+   "n": 3,
+   "last": "2026-12-11",
+   "query": "paper receipt nigeria",
+   "door": "pixabay",
+   "lane": ""
+  },
   "pixabay:4628418": {
    "n": 53,
    "last": "2026-12-10",
@@ -65,13 +121,6 @@
   },
   "pixabay:201011": {
    "n": 5,
-   "last": "2026-12-10",
-   "query": "naira banknotes nigeria",
-   "door": "pixabay",
-   "lane": ""
-  },
-  "pixabay:201012": {
-   "n": 12,
    "last": "2026-12-10",
    "query": "naira banknotes nigeria",
    "door": "pixabay",
@@ -1523,13 +1572,6 @@
    "n": 1,
    "last": "2026-11-20",
    "query": "courthouse columns nigeria",
-   "door": "pixabay",
-   "lane": ""
-  },
-  "pixabay:9082": {
-   "n": 2,
-   "last": "2026-11-20",
-   "query": "envelope letter paper nigeria",
    "door": "pixabay",
    "lane": ""
   },

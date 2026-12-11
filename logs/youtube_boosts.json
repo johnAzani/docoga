@@ -854,5 +854,26 @@
     },
     "series_playlist_id": "",
     "series_item_id": ""
+  },
+  {
+    "video_id": "v8Q1warGDf0",
+    "kind": "short",
+    "title": "Demand your rent receipt in writing.",
+    "date": "2026-12-11",
+    "comment_text": "Full episode (free, 9 minutes): Rent Increase Laws: Lagos Courts vs. Kano Agreements (Deep-Dive 9) — https://www.youtube.com/watch?v=dRvgmPVg8go\nPart 5 of 5 · Rent receipt law.\nPart 3: https://youtube.com/shorts/9oG9-3-ZNKg\nPart 4: https://youtube.com/shorts/6mP5sVJ6I7c\n\nWhich of these do you already do — and which one have you been skipping? Tell me below 👇\n\nFree receipt, tenancy agreement and notice templates (no sign-up): https://docoga.com.ng/?s=yt",
+    "comment_id": "",
+    "playlist_id": "",
+    "playlist_item_id": "",
+    "planned_at": "2026-12-11T17:13:35+00:00",
+    "notes": [],
+    "series": {
+      "slug": "rent-receipt-law",
+      "name": "Rent receipt law",
+      "part": 5,
+      "total": 5,
+      "week_start": "2026-12-07"
+    },
+    "series_playlist_id": "",
+    "series_item_id": ""
   }
 ]

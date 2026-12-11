@@ -1,19 +1,6 @@
 {
   "history": [
     {
-      "date": "2026-11-18",
-      "video_id": "tkkbU8J56vI",
-      "title": "Deduct caution fee blindly. Pay twice in court (part 3 of 5) #Shorts",
-      "url": "https://docoga-pass.johnazani.workers.dev/m/vw-8cWZbLBRzcVk8zNzwXLbCIuo2wg8U.mp4",
-      "name": "vw-8cWZbLBRzcVk8zNzwXLbCIuo2wg8U",
-      "bytes": 42583083,
-      "hosted_at": "2026-11-18T17:19:04+00:00",
-      "expires_at": "2026-11-19T23:19:04+00:00",
-      "run_id": "44353754023",
-      "series": "Part 3 of 5 · Caution fee",
-      "series_topic": "Caution fee"
-    },
-    {
       "date": "2026-11-19",
       "video_id": "1Z7BHd_xRB0",
       "title": "Getting your caution fee back (part 4 of 5) #Shorts",
@@ -181,19 +168,32 @@
       "run_id": "48599842456",
       "series": "Part 4 of 5 · Rent receipt law",
       "series_topic": "Rent receipt law"
+    },
+    {
+      "date": "2026-12-11",
+      "video_id": "v8Q1warGDf0",
+      "title": "Demand your rent receipt in writing (part 5 of 5) #Shorts",
+      "url": "https://docoga-pass.johnazani.workers.dev/m/uS5wvjPIdRslE5QnmG9jGMujmDrZMeKI.mp4",
+      "name": "uS5wvjPIdRslE5QnmG9jGMujmDrZMeKI",
+      "bytes": 37758325,
+      "hosted_at": "2026-12-11T17:14:35+00:00",
+      "expires_at": "2026-12-12T23:14:35+00:00",
+      "run_id": "48831371206",
+      "series": "Part 5 of 5 · Rent receipt law",
+      "series_topic": "Rent receipt law"
     }
   ],
   "latest": {
-    "date": "2026-12-10",
-    "video_id": "6mP5sVJ6I7c",
-    "title": "Bank transfers and agents in Rivers (part 4 of 5) #Shorts",
-    "url": "https://docoga-pass.johnazani.workers.dev/m/WkkjO6SYjEG_l_PrOdxucrbPB4jnAzZj.mp4",
-    "name": "WkkjO6SYjEG_l_PrOdxucrbPB4jnAzZj",
-    "bytes": 32332499,
-    "hosted_at": "2026-12-10T17:08:49+00:00",
-    "expires_at": "2026-12-11T23:08:49+00:00",
-    "run_id": "48599842456",
-    "series": "Part 4 of 5 · Rent receipt law",
+    "date": "2026-12-11",
+    "video_id": "v8Q1warGDf0",
+    "title": "Demand your rent receipt in writing (part 5 of 5) #Shorts",
+    "url": "https://docoga-pass.johnazani.workers.dev/m/uS5wvjPIdRslE5QnmG9jGMujmDrZMeKI.mp4",
+    "name": "uS5wvjPIdRslE5QnmG9jGMujmDrZMeKI",
+    "bytes": 37758325,
+    "hosted_at": "2026-12-11T17:14:35+00:00",
+    "expires_at": "2026-12-12T23:14:35+00:00",
+    "run_id": "48831371206",
+    "series": "Part 5 of 5 · Rent receipt law",
     "series_topic": "Rent receipt law"
   }
 }
