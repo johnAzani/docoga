@@ -1,6 +1,15 @@
 [
  {
   "date": "2026-12-14",
+  "at": "2026-12-12T16:01:14+01:00",
+  "short_day": true,
+  "state": "edo",
+  "problems": [
+   "a cited post names the section number (e.g. s.5) in its copy"
+  ]
+ },
+ {
+  "date": "2026-12-14",
   "at": "2026-12-12T01:32:47+01:00",
   "short_day": true,
   "state": "edo",
@@ -392,16 +401,6 @@
   "state": "abuja",
   "problems": [
    "short.title: 1-64 characters"
-  ]
- },
- {
-  "date": "2026-11-23",
-  "at": "2026-11-23T09:03:36+01:00",
-  "short_day": true,
-  "state": "kano",
-  "problems": [
-   "a cited post names the section number (e.g. s.5) in its copy",
-   "short.tips[4].say: no link — the end card carries it"
   ]
  }
 ]

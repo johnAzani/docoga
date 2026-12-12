@@ -167,7 +167,7 @@
    "question": "Land purchase documents nigeria agreement receipt deed",
    "status": "declined",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-12",
    "sightings": [
     {
      "competitor": "NigeriaBuildingCost — tenancy agreement generator",
@@ -192,6 +192,12 @@
      "title": "Subcontractor artisan agreement template",
      "published": "2026-12-02",
      "seen": "2026-12-02"
+    },
+    {
+     "competitor": "NigeriaBuildingCost — tenancy agreement generator",
+     "title": "Joint venture development agreement template",
+     "published": "2026-12-12",
+     "seen": "2026-12-12"
     }
    ],
    "brief": {

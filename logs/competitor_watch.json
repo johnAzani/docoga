@@ -1,7 +1,14 @@
 {
- "pulled_at": "2026-12-12T00:31:04+00:00",
+ "pulled_at": "2026-12-12T14:59:13+00:00",
  "days": 14,
  "items": [
+  {
+   "competitor": "NigeriaBuildingCost — tenancy agreement generator",
+   "kind": "tool",
+   "title": "Joint venture development agreement template",
+   "link": "https://nigeriabuildingcost.ng/sample-downloads/joint-venture-development-agreement-template",
+   "published": "2026-12-12T11:41:59+00:00"
+  },
   {
    "competitor": "NigeriaBuildingCost — tenancy agreement generator",
    "kind": "tool",
@@ -45,33 +52,19 @@
    "published": "2026-12-07T00:00:00+00:00"
   },
   {
-   "competitor": "NigeriaBuildingCost — tenancy agreement generator",
-   "kind": "tool",
-   "title": "Find tenant without agent nigeria landlord",
-   "link": "https://nigeriabuildingcost.ng/blog/find-tenant-without-agent-nigeria-landlord",
-   "published": "2026-12-05T19:38:07+00:00"
-  },
-  {
    "competitor": "Mushrooms.ng blog",
    "kind": "content",
    "title": "Rent financing nigeria 2026",
    "link": "https://mushrooms.ng/blog/rent-financing-nigeria-2026",
    "published": "2026-12-05T00:00:00+00:00"
-  },
-  {
-   "competitor": "Legalnaija templates",
-   "kind": "tool",
-   "title": "Winning the Award Is Only Half the Battle: Lessons from the Lagos International Arbitration Masterclass",
-   "link": "https://legalnaija.com/winning-the-award-is-only-half-the-battle-lessons-from-the-lagos-international-arbitration-masterclass/",
-   "published": "2026-11-28T10:45:46+00:00"
   }
  ],
  "sources": [
-  "https://nigeriabuildingcost.ng/sitemap.xml: 109 changed page(s)",
+  "https://nigeriabuildingcost.ng/sitemap.xml: 108 changed page(s)",
   "https://www.wonder.legal/ng/sitemap.xml: 0 changed page(s)",
   "https://diylaw.ng/sitemap.xml: 0 changed page(s)",
   "https://sabilaw.org/feed/: 2 fresh post(s)",
-  "https://legalnaija.com/feed/: 2 fresh post(s)",
+  "https://legalnaija.com/feed/: 1 fresh post(s)",
   "https://rently.ng/sitemap.xml: unreachable (<urlopen error [Errno 101] Network is unreachable>)",
   "https://homz.ng/sitemap.xml: 0 changed page(s)",
   "https://mushrooms.ng/sitemap.xml: 41 changed page(s)",
