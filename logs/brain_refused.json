@@ -1,5 +1,25 @@
 [
  {
+  "date": "2026-12-15",
+  "at": "2026-12-13T01:32:59+01:00",
+  "short_day": true,
+  "state": "kwara",
+  "problems": [
+   "quiz must be null or {question <= 300, options 2-4 of <= 100 chars, correct index, explanation <= 200}",
+   "a cited post names the section number (e.g. s.5) in its copy"
+  ]
+ },
+ {
+  "date": "2026-12-14",
+  "at": "2026-12-13T01:32:25+01:00",
+  "short_day": true,
+  "state": "edo",
+  "problems": [
+   "a cited post names the section number (e.g. s.5) in its copy",
+   "short.tips[3].text: 1-5 words, <= 30 characters"
+  ]
+ },
+ {
   "date": "2026-12-14",
   "at": "2026-12-12T16:01:14+01:00",
   "short_day": true,
@@ -382,25 +402,6 @@
    "short.title: 1-64 characters",
    "short.tips[4].say: no link — the end card carries it",
    "fact id typed into the copy: edo:forum:1, edo:premium:1, edo:rent_control:1 — ids live only in `claims`, never in words a reader sees"
-  ]
- },
- {
-  "date": "2026-11-24",
-  "at": "2026-11-24T01:33:55+01:00",
-  "short_day": true,
-  "state": "abuja",
-  "problems": [
-   "price ₦100,000 is neither ours nor in a cited fact",
-   "a cited post names the section number (e.g. s.5) in its copy"
-  ]
- },
- {
-  "date": "2026-11-24",
-  "at": "2026-11-23T09:05:41+01:00",
-  "short_day": true,
-  "state": "abuja",
-  "problems": [
-   "short.title: 1-64 characters"
   ]
  }
 ]

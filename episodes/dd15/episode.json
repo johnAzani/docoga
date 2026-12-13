@@ -1,0 +1,568 @@
+{
+ "id": "dd15",
+ "number": 15,
+ "title": "Eviction and Possession: Anambra's Rule vs Lagos",
+ "kicker": "DOCOGA — DEEP-DIVE · EPISODE 15",
+ "disclaimer": "GENERAL INFORMATION · NOT LEGAL ADVICE · RULES VARY BY STATE AND AGREEMENT",
+ "voice": {
+  "_locked": "LOCKED by the owner 14 Oct 2026 — must equal tools/deepdive.py LOCKED_VOICE_*; the engine refuses anything else",
+  "name": "Orus",
+  "instruction": "Narrate this in a natural Nigerian English accent, like a confident Lagos radio presenter:"
+ },
+ "audio": {
+  "_comment": "Sound plan — synthesized by tools/soundkit.py, cued from the beats (python3 tools/deepdive.py dd2 cues). Bed levels are dB(A) relative to the narrator's speech; SFX are dB below the voice peak. Run #1 (-27 raw) was inaudible on phones — these are broadcast-documentary levels.",
+  "bed": true,
+  "bpm": 72,
+  "seed": 7,
+  "bed_gap_db": -8,
+  "bed_speech_db": -16,
+  "sfx_db": -12,
+  "hit_db": -9,
+  "tick_db": -16,
+  "riser_db": -14,
+  "stinger_db": -9,
+  "tail_fade_s": 4
+ },
+ "youtube": {
+  "title": "Eviction Notice and Due Process: Anambra vs Lagos Tenancy Law (Deep-Dive 15)",
+  "description": "Can your landlord throw your property outside once rent expires? We compare eviction laws in Anambra and Lagos, explaining the alternative accommodation rule, anniversary quit notices, the seven-day notice of owner intention, and self-help penalties.\n\nGenerate your Tenancy Agreement, Notice to Quit, and Rent Receipt in two minutes on https://docoga.com.ng\n\nGeneral information, not legal advice.",
+  "tags": [
+   "DocOga",
+   "Anambra Tenancy Law",
+   "Lagos Tenancy Law 2011",
+   "Quit Notice Nigeria",
+   "Tenant Rights Nigeria",
+   "Illegal Eviction Nigeria",
+   "Alternative Accommodation",
+   "Seven Days Notice",
+   "Rent Receipt Nigeria",
+   "Nigerian Real Estate Law"
+  ]
+ },
+ "cover": {
+  "img": "door",
+  "kicker": "EVICTION RULES",
+  "line1": "ANAMBRA VS",
+  "highlight": "LAGOS",
+  "label": "TENANT RIGHTS",
+  "line2": "ALTERNATIVE HOUSING & NOTICES",
+  "line3": "WHAT THE LAW REQUIRES TODAY",
+  "sub": "Know the rules before moving out"
+ },
+ "sections": [
+  {
+   "n": 1,
+   "title": "The Hook"
+  },
+  {
+   "n": 2,
+   "title": "The Law in Anambra State"
+  },
+  {
+   "n": 3,
+   "title": "The Alternative Accommodation Rule"
+  },
+  {
+   "n": 4,
+   "title": "The Quit Notice Calendar"
+  },
+  {
+   "n": 5,
+   "title": "Agreement First: The Written Clause"
+  },
+  {
+   "n": 6,
+   "title": "The Seven-Day Notice of Intention"
+  },
+  {
+   "n": 7,
+   "title": "Self-Help and Landlord Offenses"
+  },
+  {
+   "n": 8,
+   "title": "Receipts and Paper Evidence"
+  },
+  {
+   "n": 9,
+   "title": "The Law, and DocOga"
+  }
+ ],
+ "beats": [
+  {
+   "sec": 1,
+   "trig": null,
+   "head": "UNLAWFUL EVICTION SCENE",
+   "sub": "When rent expires, do rights disappear overnight?",
+   "img": "door",
+   "shot": "padlocked wooden entrance"
+  },
+  {
+   "sec": 1,
+   "trig": [
+    "they",
+    "start",
+    "removing",
+    "the"
+   ],
+   "head": "ROOF REMOVAL AND LOCKOUTS",
+   "sub": "Landlords cannot resort to forceful self-help tactics",
+   "img": "rooftops",
+   "shot": "corrugated zinc rooftops"
+  },
+  {
+   "sec": 1,
+   "trig": [
+    "ownership",
+    "of",
+    "the",
+    "building"
+   ],
+   "head": "PROPERTY RIGHTS HAVE LIMITS",
+   "sub": "Building ownership does not permit bypassing courts",
+   "img": "court",
+   "shot": "empty courtroom benches"
+  },
+  {
+   "sec": 1,
+   "trig": [
+    "today",
+    "we",
+    "break",
+    "down"
+   ],
+   "head": "ANAMBRA VS LAGOS RULES",
+   "sub": "Comparing eviction protections and notice calendars",
+   "img": "letter",
+   "shot": "folded official papers"
+  },
+  {
+   "sec": 2,
+   "trig": null,
+   "head": "ANAMBRA TENANCY REALITY",
+   "sub": "Statutory recovery rules apply fully in Anambra State",
+   "img": "market",
+   "shot": "busy eastern market"
+  },
+  {
+   "sec": 2,
+   "trig": [
+    "clarified",
+    "that",
+    "the",
+    "landlord"
+   ],
+   "head": "CAP 76 IS IN FORCE",
+   "sub": "Landlord and Tenant Law governs possession recovery",
+   "img": "letter",
+   "shot": "legal statute book"
+  },
+  {
+   "sec": 2,
+   "trig": [
+    "while",
+    "state",
+    "authorities",
+    "have"
+   ],
+   "head": "PROPOSED BILLS ARE NOT LAW",
+   "sub": "Announced policy changes do not replace Cap 76 yet",
+   "img": "pen",
+   "shot": "fountain pen document"
+  },
+  {
+   "sec": 2,
+   "trig": [
+    "the",
+    "law",
+    "establishes",
+    "clear"
+   ],
+   "head": "MAGISTRATE COURT JURISDICTION",
+   "sub": "Due process channels ordinary tenancy suits downward",
+   "img": "court",
+   "shot": "magistrate court gavel"
+  },
+  {
+   "sec": 3,
+   "trig": null,
+   "head": "ALTERNATIVE ACCOMMODATION",
+   "sub": "An unexpected statutory safeguard for eastern tenants",
+   "img": "rooftops",
+   "shot": "residential estate roofs"
+  },
+  {
+   "sec": 3,
+   "trig": [
+    "satisfied",
+    "that",
+    "suitable",
+    "alternative"
+   ],
+   "head": "PROOF OF NEW SHELTER",
+   "sub": "Court considers suitable alternative living arrangements",
+   "img": "door",
+   "shot": "residential apartment door"
+  },
+  {
+   "sec": 3,
+   "trig": [
+    "reasonable",
+    "circumstances",
+    "set",
+    "out"
+   ],
+   "head": "STATUTORY EXCEPTIONS",
+   "sub": "Discretionary ejectment orders require specific proof",
+   "img": "court",
+   "shot": "judge bench seal"
+  },
+  {
+   "sec": 3,
+   "trig": [
+    "in",
+    "contrast",
+    "lagos",
+    "tenancy"
+   ],
+   "head": "NO LAGOS EQUIVALENT",
+   "sub": "Lagos tenancy law omits alternative accommodation rules",
+   "img": "danfo",
+   "shot": "lagos yellow commercial bus"
+  },
+  {
+   "sec": 4,
+   "trig": null,
+   "head": "QUIT NOTICE TIMING",
+   "sub": "One day error invalidates the entire notice",
+   "img": "calendar",
+   "shot": "monthly desk calendar"
+  },
+  {
+   "sec": 4,
+   "trig": [
+    "eve",
+    "of",
+    "the",
+    "anniversary"
+   ],
+   "head": "THE ANNIVERSARY EVE RULE",
+   "sub": "Quit notice must expire on the exact term midnight",
+   "img": "calendar",
+   "shot": "calendar circled date"
+  },
+  {
+   "sec": 4,
+   "trig": [
+    "however",
+    "creates",
+    "a",
+    "famous"
+   ],
+   "head": "THE LAGOS EXCEPTION",
+   "sub": "Lagos notices can expire on or after the expiry date",
+   "img": "letter",
+   "shot": "formal written quit notice"
+  },
+  {
+   "sec": 4,
+   "trig": [
+    "in",
+    "anambra",
+    "landlords",
+    "must"
+   ],
+   "head": "RESTARTING FROM SCRATCH",
+   "sub": "Defective notice dates force landlords to serve again",
+   "img": "dusk",
+   "shot": "evening city skyline"
+  },
+  {
+   "sec": 5,
+   "trig": null,
+   "head": "AGREEMENT GOVERNS FIRST",
+   "sub": "Signed contracts take priority over statutory defaults",
+   "img": "pen",
+   "shot": "contract signed with pen"
+  },
+  {
+   "sec": 5,
+   "trig": [
+    "statutory",
+    "ladder",
+    "of",
+    "notice"
+   ],
+   "head": "THE STATUTORY LADDER",
+   "sub": "Statutory timelines only apply where agreement is silent",
+   "img": "letter",
+   "shot": "printed tenancy agreement"
+  },
+  {
+   "sec": 5,
+   "trig": [
+    "one",
+    "week",
+    "notice",
+    "is"
+   ],
+   "head": "HARSH NOTICE CLAUSES BIND",
+   "sub": "Short notice agreed in writing will bind both parties",
+   "img": "court",
+   "shot": "sworn legal affidavit"
+  },
+  {
+   "sec": 5,
+   "trig": [
+    "if",
+    "there",
+    "is",
+    "no"
+   ],
+   "head": "STATUTORY MINIMUM FLOORS",
+   "sub": "Unwritten agreements revert straight to legal minimums",
+   "img": "phone",
+   "shot": "smartphone screen forms"
+  },
+  {
+   "sec": 6,
+   "trig": null,
+   "head": "THE SEVEN-DAY NOTICE",
+   "sub": "Statutory notice of owner intention to apply to court",
+   "img": "letter",
+   "shot": "legal seven day notice"
+  },
+  {
+   "sec": 6,
+   "trig": [
+    "must",
+    "give",
+    "you",
+    "not"
+   ],
+   "head": "CALCULATING CLEAR DAYS",
+   "sub": "Seven clear days exclude service day and include expiry",
+   "img": "calendar",
+   "shot": "wall calendar days"
+  },
+  {
+   "sec": 6,
+   "trig": [
+    "this",
+    "extra",
+    "week",
+    "offers"
+   ],
+   "head": "FINAL WINDOW BEFORE SUIT",
+   "sub": "Last opportunity for amicable resolution before court filing",
+   "img": "market",
+   "shot": "street commercial building"
+  },
+  {
+   "sec": 7,
+   "trig": null,
+   "head": "SELF-HELP IS UNLAWFUL",
+   "sub": "Lockouts and threats expose landlords to heavy damages",
+   "img": "door",
+   "shot": "heavy iron padlock"
+  },
+  {
+   "sec": 7,
+   "trig": [
+    "direct",
+    "crime",
+    "demolishing",
+    "altering"
+   ],
+   "head": "CRIMINAL OFFENSE IN LAGOS",
+   "sub": "Demolition or forceful ejection carries prison or fine",
+   "img": "court",
+   "shot": "law court pillars"
+  },
+  {
+   "sec": 7,
+   "trig": [
+    "bars",
+    "the",
+    "execution",
+    "of"
+   ],
+   "head": "SUNDAY PROTECTION RULE",
+   "sub": "Possession warrants cannot be executed on Sundays",
+   "img": "calendar",
+   "shot": "calendar sunday column"
+  },
+  {
+   "sec": 7,
+   "trig": [
+    "the",
+    "law",
+    "forces",
+    "every"
+   ],
+   "head": "ONLY COURT BAILIFFS ENTER",
+   "sub": "Landlords cannot deploy informal force or street thugs",
+   "img": "artisan",
+   "shot": "tools resting on table"
+  },
+  {
+   "sec": 8,
+   "trig": null,
+   "head": "PAPER EVIDENCE WINS",
+   "sub": "Rent receipts anchor your legal rights in any dispute",
+   "img": "letter",
+   "shot": "carbon copy paper receipt"
+  },
+  {
+   "sec": 8,
+   "trig": [
+    "every",
+    "landlord",
+    "must",
+    "provide"
+   ],
+   "head": "STATUTORY RECEIPT DUTY",
+   "sub": "Lagos landlords face fine for failing to issue receipts",
+   "img": "naira",
+   "shot": "naira notes on table"
+  },
+  {
+   "sec": 8,
+   "trig": [
+    "in",
+    "anambra",
+    "state",
+    "while"
+   ],
+   "head": "PROOF OF PAYMENT MATTERS",
+   "sub": "Evidential rules demand proof of rent payment dates",
+   "img": "pen",
+   "shot": "signing payment voucher"
+  },
+  {
+   "sec": 8,
+   "trig": [
+    "without",
+    "written",
+    "receipts",
+    "and"
+   ],
+   "head": "PREVENT FABRICATED ARREARS",
+   "sub": "Paper trails prevent false claims of rent default",
+   "img": "phone",
+   "shot": "digital payment receipt"
+  },
+  {
+   "sec": 9,
+   "trig": null,
+   "head": "PAPER BEATS MEMORY",
+   "sub": "Clear legal documentation protects your home",
+   "img": "letter",
+   "shot": "official agreement document"
+  },
+  {
+   "sec": 9,
+   "trig": [
+    "generate",
+    "a",
+    "clean",
+    "standard"
+   ],
+   "head": "READY IN TWO MINUTES",
+   "sub": "Create standard notices and agreements on your phone",
+   "img": "phone",
+   "shot": "typing on smartphone"
+  },
+  {
+   "sec": 9,
+   "trig": [
+    "oga",
+    "pass",
+    "is",
+    "just"
+   ],
+   "head": "OGA PASS AT 2,000 NAIRA",
+   "sub": "Unlimited document generation for thirty days",
+   "img": "celebration",
+   "shot": "smiling tenant holding keys"
+  },
+  {
+   "sec": 9,
+   "trig": [
+    "compare",
+    "that",
+    "against",
+    "a"
+   ],
+   "head": "WITHOUT LAWYER FEES",
+   "sub": "Avoid 50,000 lawyer fees with clean standard templates",
+   "img": "court",
+   "shot": "legal office desk"
+  },
+  {
+   "sec": 9,
+   "trig": [
+    "work",
+    "for",
+    "you"
+   ],
+   "head": "DOCOGA",
+   "sub": "docoga.com.ng — link in the description",
+   "img": "celebration",
+   "shot": null,
+   "endcard": true
+  }
+ ],
+ "brain": {
+  "written": "2026-12-13T01:34:43+01:00",
+  "theme": "anambra-lagos-eviction-rules",
+  "claims": [
+   {
+    "text": "The Court of Appeal in Amah v. Ozouli identifies the Landlord and Tenant Law, Cap. 76, Laws of Anambra State as the law governing recovery of possession.",
+    "fact_id": "anambra:correction:2"
+   },
+   {
+    "text": "In Anambra, no order for recovery of possession or ejectment may be made unless the court is satisfied that suitable alternative accommodation is available for the tenant, unless circumstances set out in the law make it reasonable to order without it.",
+    "fact_id": "anambra:alternative_accommodation:1"
+   },
+   {
+    "text": "A quit notice in Anambra must terminate at midnight on the eve of the anniversary of the current term, unlike Lagos which allows notices to terminate on or after the date the tenancy expires.",
+    "fact_id": "anambra:notice_extras:1"
+   },
+   {
+    "text": "What the parties agree in writing governs first, and where the tenancy agreement fixes the notice period, that period binds even if it is shorter than the statutory ladder.",
+    "fact_id": "anambra:notice_extras:3"
+   },
+   {
+    "text": "After the quit notice expires in Anambra, the landlord must serve a written notice of owner intention to apply to court of not less than seven clear days.",
+    "fact_id": "anambra:notice_extras:5"
+   },
+   {
+    "text": "In Lagos, demolishing, altering or modifying a building to eject a tenant without court approval, or forcibly ejecting them, is an offence carrying a fine of two hundred and fifty thousand naira or six months imprisonment.",
+    "fact_id": "lagos:protections:4"
+   },
+   {
+    "text": "A landlord in Anambra may not resort to self-help, and unlawful eviction sounds in damages.",
+    "fact_id": "anambra:protections:1"
+   },
+   {
+    "text": "In Lagos, every landlord must issue a rent receipt upon payment, and failure to do so carries a fine of one hundred thousand naira.",
+    "fact_id": "lagos:receipts:7"
+   },
+   {
+    "text": "Lagos law also bars the execution of possession warrants on Sundays and public holidays.",
+    "fact_id": "lagos:protections:6",
+    "recalled": true
+   },
+   {
+    "text": "Now, there is a balancing provision where the court may make an order without proof of suitable alternative accommodation if specific reasonable circumstances set out under the statute are proved.",
+    "fact_id": "anambra:alternative_accommodation:2",
+    "recalled": true
+   },
+   {
+    "text": "Every landlord must provide a receipt showing the date, the parties names, the property address, the exact amount paid, and the period covered.",
+    "fact_id": "lagos:receipts:1",
+    "recalled": true
+   }
+  ]
+ }
+}

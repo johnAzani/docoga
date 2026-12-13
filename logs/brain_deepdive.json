@@ -1319,6 +1319,33 @@
     "beat 11 dropped: trigger 'fixedterm tenancy in lagos' not spoken in section 3 after word 23"
    ],
    "run_id": "48196635800"
+  },
+  {
+   "at": "2026-12-13T01:33:27+01:00",
+   "episode": "dd15",
+   "attempt": 1,
+   "outcome": "refused",
+   "title": "Anambra and Lagos Rent Rules Compared",
+   "problems": [
+    "36-48 beats (got 26)"
+   ],
+   "healed": [
+    "beat 6 dropped: trigger 'old cap seventy six' not spoken in section 2 after word 34",
+    "beat 22 shot 'person holding phone' dropped"
+   ],
+   "run_id": "49046016142"
+  },
+  {
+   "at": "2026-12-13T01:34:43+01:00",
+   "episode": "dd15",
+   "attempt": 2,
+   "outcome": "written",
+   "title": "Eviction and Possession: Anambra's Rule vs Lagos",
+   "problems": [],
+   "healed": [
+    "beat 23 dropped: trigger 'cannot issue this sevenday' not spoken in section 6 after word 64"
+   ],
+   "run_id": "49046016142"
   }
  ]
 }
