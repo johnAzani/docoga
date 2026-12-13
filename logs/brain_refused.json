@@ -1,6 +1,27 @@
 [
  {
   "date": "2026-12-15",
+  "at": "2026-12-13T14:47:44+01:00",
+  "short_day": true,
+  "state": "kwara",
+  "problems": [
+   "short.tips[1].say: 12-45 words",
+   "short.tips[2].say: 12-45 words",
+   "short.tips[3].say: 12-45 words",
+   "short.tips[4].say: 12-45 words"
+  ]
+ },
+ {
+  "date": "2026-12-14",
+  "at": "2026-12-13T14:46:21+01:00",
+  "short_day": true,
+  "state": "edo",
+  "problems": [
+   "a cited post names the section number (e.g. s.5) in its copy"
+  ]
+ },
+ {
+  "date": "2026-12-15",
   "at": "2026-12-13T01:32:59+01:00",
   "short_day": true,
   "state": "kwara",
@@ -378,30 +399,6 @@
   "problems": [
    "short.tips[4].say: no link — the end card carries it",
    "fact id typed into the copy: edo:rent_control:1, edo:rent_control:2, edo:security_of_tenancy:1 — ids live only in `claims`, never in words a reader sees"
-  ]
- },
- {
-  "date": "2026-11-24",
-  "at": "2026-11-24T11:18:07+01:00",
-  "short_day": true,
-  "state": "abuja",
-  "problems": [
-   "quiz.explanation must carry the section of its fact (no provision)",
-   "a cited post names the section number (e.g. s.5) in its copy",
-   "fact id typed into the copy: abuja:advance_rent:1, abuja:advance_rent:1, abuja:caution_fee:1, abuja:notice_extras:5 — ids live only in `claims`, never in words a reader sees"
-  ]
- },
- {
-  "date": "2026-11-26",
-  "at": "2026-11-24T01:34:17+01:00",
-  "short_day": true,
-  "state": "edo",
-  "problems": [
-   "statistic '40%' is not in a cited fact — DocOga publishes no number it cannot source",
-   "visual.layout must be one of poster, stat, checklist",
-   "short.title: 1-64 characters",
-   "short.tips[4].say: no link — the end card carries it",
-   "fact id typed into the copy: edo:forum:1, edo:premium:1, edo:rent_control:1 — ids live only in `claims`, never in words a reader sees"
   ]
  }
 ]
