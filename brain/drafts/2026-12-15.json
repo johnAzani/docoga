@@ -1,0 +1,121 @@
+{
+ "version": 1,
+ "status": "approved",
+ "date": "2026-12-15",
+ "generated_at": "2026-12-14T01:33:29+01:00",
+ "theme": "kwara-unlawful-premium-loan-fine-stakes",
+ "post_type": "state_spotlight",
+ "hook_type": "STAKES",
+ "state": "kwara",
+ "claims": [
+  {
+   "text": "Under s.5(4) of the Rent Control Law in Kwara State, demanding a loan or premium to grant a tenancy is unlawful.",
+   "fact_id": "kwara:premium:1"
+  },
+  {
+   "text": "Under s.35(5), receiving an unlawful premium carries a fine of twice the amount received.",
+   "fact_id": "kwara:premium:2"
+  },
+  {
+   "text": "An agreement cannot secretly strip away protections guaranteed by tenancy law.",
+   "fact_id": "kwara:contracting_out:1",
+   "recalled": true
+  }
+ ],
+ "recalled": [
+  "kwara:contracting_out:1"
+ ],
+ "post": {
+  "headline": "Demand a side premium in Kwara and pay double",
+  "lines": [
+   "Under s.5(4) of the Rent Control Law in Kwara State,",
+   "demanding a loan or premium to grant a tenancy is unlawful.",
+   "Any premium paid under the table is recoverable by the tenant and can be deducted straight from rent.",
+   "Under s.35(5), receiving an unlawful premium carries a fine of twice the amount received on conviction.",
+   "A clean written tenancy agreement records legitimate rent so neither side faces penalties in court."
+  ],
+  "cta": "Send this to a landlord preparing a new agreement this December.",
+  "hashtags": [
+   "#DocOga",
+   "#KwaraState",
+   "#NigerianLandlords",
+   "#TenancyLaw"
+  ]
+ },
+ "threads": {
+  "text": "In Kwara State, asking a tenant for a secret loan or extra premium before handing over keys violates s.5(4). Under s.35(5), a landlord who collects it risks a court fine of twice that amount. Put the agreed rent in a proper contract instead of risky side fees. Did your landlord ask for extra fees?",
+  "hashtags": [
+   "#DocOga",
+   "#Nigeria"
+  ],
+  "topic": "Tenant Rights Nigeria",
+  "poll": null,
+  "evening": "Charging extra side fees to grant a flat in Kwara is illegal under s.5(4). If caught, the penalty under s.35(5) is double the cash collected. Keep every payment written and lawful."
+ },
+ "visual": {
+  "kicker": "Kwara State Law",
+  "layout": "stat",
+  "big": "2X FINE",
+  "plate": "wooden desk keys documents"
+ },
+ "short": {
+  "title": "The five clauses to find",
+  "hook_sub": "Check your tenancy agreement first",
+  "hook_say": "Before you pay rent or sign any agreement this season, look for five vital clauses on that paper, or you might sign away your statutory rights.",
+  "tips": [
+   {
+    "text": "Check the exact rent",
+    "sub": "Confirm the exact sum and date",
+    "say": "First verify the rent figure and payment interval. A vague rent clause allows surprise demands before your term actually ends."
+   },
+   {
+    "text": "Check the term dates",
+    "sub": "State when the tenancy begins",
+    "say": "Second make sure the start date and duration are written. In Kwara, knowing your exact term protects your statutory notice length."
+   },
+   {
+    "text": "Find the notice clause",
+    "sub": "Ensure standard notice is stated",
+    "say": "Third verify how many months notice either party must give. An agreement cannot secretly strip away protections guaranteed by tenancy law."
+   },
+   {
+    "text": "Confirm deposit and repairs",
+    "sub": "List what caution fees cover",
+    "say": "Fourth check the repair rules and caution fee refund terms. Never leave deposit return conditions to verbal promises."
+   }
+  ],
+  "hook_text": "THE FIVE CLAUSES TO FIND",
+  "series": {
+   "slug": "tenancy-agreement",
+   "name": "Tenancy agreement",
+   "part": 2,
+   "total": 5,
+   "label": "The five clauses to find"
+  }
+ },
+ "why": "Explains Kwara's strict double-penalty against unlawful tenancy premiums and side loans using the required STAKES hook.",
+ "tool": "tenancy-agreement",
+ "tool_routed": false,
+ "reader": "okafor",
+ "news_hook": null,
+ "quiz": {
+  "question": "What penalty faces someone who collects an illegal premium or loan to grant tenancy in Kwara State?",
+  "options": [
+   "A fine of twice the amount received",
+   "One month warning letter",
+   "Forfeiture of the property immediately",
+   "No penalty under the law"
+  ],
+  "correct": 0,
+  "explanation": "Twice the amount received — s.5(4), s.35(5), Rent Control and Recovery of Residential Premises Law 1995.",
+  "fact_id": "kwara:premium:2"
+ },
+ "gates": [
+  "citation",
+  "verification",
+  "lint",
+  "repetition",
+  "shape"
+ ],
+ "note": ""
+}

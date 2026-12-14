@@ -1,0 +1,42 @@
+{
+ "version": 1,
+ "status": "approved",
+ "source": "listening",
+ "kind": "answer_page",
+ "date": "2026-12-14",
+ "theme": "tenant-protections-under-the-tenancy-law-of-abuja-fct",
+ "state": "abuja",
+ "tool": "tenant-rights",
+ "topic": "protections",
+ "post": {
+  "headline": "Tenant Protections Under The Tenancy Law Of Abuja (FCT)",
+  "lines": [
+   "Many tenants in Abuja wake up to sudden threats of lockouts, removed roofs, or quick evictions once rent issues come up. Landlords often act as if they can throw out belongings anytime they want, but the law sets clear boundaries to protect everyone.",
+   "1. A landlord may not resort to self-help, and once the seven days expire the occupier becomes a statutory tenant, removable only by a lawful court order (no section).",
+   "2. The Court may issue a warrant for possession even where a counterclaim is undetermined or unsatisfied (s.20).",
+   "3. A landlord who obtains an order for possession by intentionally providing false information commits an offence, and the Court may order reasonable compensation to the tenant (no section).",
+   "If your landlord threatens to throw you out without going through the judge, keep all your papers together, stay calm, and write, do not pack."
+  ]
+ },
+ "quiz": {
+  "question": "What protections do tenants have under Abuja tenancy law?",
+  "explanation": "In Abuja, a landlord cannot evict you by force without a valid court order (no section)."
+ },
+ "claims": [
+  {
+   "text": "A landlord may not resort to self-help, and once the seven days expire the occupier becomes a statutory tenant, removable only by a lawful court order (no section).",
+   "fact_id": "abuja:protections:1"
+  },
+  {
+   "text": "The Court may issue a warrant for possession even where a counterclaim is undetermined or unsatisfied (s.20).",
+   "fact_id": "abuja:protections:2"
+  },
+  {
+   "text": "A landlord who obtains an order for possession by intentionally providing false information commits an offence, and the Court may order reasonable compensation to the tenant (no section).",
+   "fact_id": "abuja:protections:3"
+  }
+ ],
+ "why": "Abuja residents frequently encounter unlawful self-help evictions and need to understand the statutory safeguards that protect their tenancy.",
+ "asked": "",
+ "url": "https://docoga.com.ng/guides/tenant-protections-under-the-tenancy-law-of-abuja-fct"
+}

@@ -1,0 +1,107 @@
+{
+ "version": 1,
+ "status": "approved",
+ "date": "2026-12-16",
+ "generated_at": "2026-12-14T01:33:53+01:00",
+ "theme": "lagos-advance-rent-limits-sitting-tenant-pidgin",
+ "post_type": "pidgin",
+ "hook_type": "QUESTION",
+ "state": "lagos",
+ "claims": [
+  {
+   "text": "For Lagos State, sitting tenant wey dey pay monthly rent, landlord no fit demand pass six months upfront.",
+   "fact_id": "lagos:advance_rent:2"
+  },
+  {
+   "text": "If you dey pay yearly, landlord no fit demand pass one year upfront.",
+   "fact_id": "lagos:advance_rent:3"
+  },
+  {
+   "text": "Landlord wey force you out by self-help or damage dey face court fine or prison.",
+   "fact_id": "lagos:protections:4"
+  }
+ ],
+ "recalled": [],
+ "post": {
+  "headline": "Your Lagos landlord dey demand two years rent upfront?",
+  "lines": [
+   "Landlord talk say year dey end so make you pay two years sharp sharp?",
+   "For Lagos State, sitting tenant wey dey pay monthly rent, landlord no fit demand pass six months upfront.",
+   "If you dey pay yearly, landlord no fit demand pass one year upfront.",
+   "Landlord wey force you out by self-help or damage dey face court fine or prison.",
+   "Make sure say paper dey back every payment you make."
+  ],
+  "cta": "Send this to the friend renewing rent in Lagos this December.",
+  "hashtags": [
+   "#DocOga",
+   "#LagosTenants",
+   "#NigerianLaw",
+   "#TenancyAgreement"
+  ]
+ },
+ "threads": {
+  "text": "Your Lagos landlord dey demand two years rent upfront before December end? For Lagos State, law set limit for sitting tenant: monthly tenant no fit pay pass six months upfront, and yearly tenant no fit pay pass one year. No let anybody push you out with fear. How many months upfront your landlord ask for?",
+  "hashtags": [
+   "#DocOga",
+   "#LagosRenting"
+  ],
+  "topic": "Tenant Rights Nigeria",
+  "poll": null,
+  "evening": "Lagos law clear on advance rent for sitting tenants. Forcing two years upfront on an existing yearly tenant violates statutory limits. Protect yourself with proper written agreement."
+ },
+ "visual": {
+  "kicker": "oya make we talk",
+  "layout": "poster",
+  "big": "",
+  "plate": "lagos rooftops dusk"
+ },
+ "short": {
+  "title": "Clauses the law overrides",
+  "hook_sub": "Your agreement cannot override law",
+  "hook_say": "You signed a tenancy agreement, but some clauses inside are dead on arrival. The law overrides harsh terms no matter what your landlord wrote.",
+  "tips": [
+   {
+    "text": "Advance rent demands",
+    "sub": "Lagos caps advance rent limits",
+    "say": "In Lagos, a clause forcing a sitting yearly tenant to pay two years upfront is void. The law limits it to one year."
+   },
+   {
+    "text": "Self help eviction clause",
+    "sub": "Forcible lockout is completely unlawful",
+    "say": "Any clause giving your landlord right to remove your roof, cut power, or lock you out without court order is illegal."
+   },
+   {
+    "text": "Short quit notices",
+    "sub": "Statutory notice periods always apply",
+    "say": "A clause claiming two weeks notice for a yearly tenant fails. The law requires six months unless properly waived by valid terms."
+   },
+   {
+    "text": "Repair burden shifts",
+    "sub": "External repairs remain landlord duty",
+    "say": "In Lagos, landlords must maintain roofs and external walls. An agreement pushing major structural repairs onto a tenant cannot override statutory standards."
+   }
+  ],
+  "hook_text": "CLAUSES THE LAW OVERRIDES",
+  "series": {
+   "slug": "tenancy-agreement",
+   "name": "Tenancy agreement",
+   "part": 3,
+   "total": 5,
+   "label": "Clauses the law overrides"
+  }
+ },
+ "why": "Wednesday pidgin explainer for Tunde addressing year-end pressure where Lagos landlords unlawfully demand two years upfront rent for renewals.",
+ "tool": "tenancy-agreement",
+ "tool_routed": false,
+ "reader": "tunde",
+ "news_hook": null,
+ "quiz": null,
+ "gates": [
+  "citation",
+  "verification",
+  "lint",
+  "repetition",
+  "shape"
+ ],
+ "note": ""
+}

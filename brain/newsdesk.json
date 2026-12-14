@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-13T13:44:26+00:00",
+ "fetched": "2026-12-14T00:30:59+00:00",
  "sources": [
   "Punch: 30 stories",
   "Vanguard: 20 stories",
@@ -9,18 +9,5 @@
   "The Guardian Nigeria: unreachable (HTTP Error 403: Forbidden)",
   "Nairametrics: 20 stories"
  ],
- "items": [
-  {
-   "title": "Nigerian university targets international students for admission",
-   "link": "https://www.premiumtimesng.com/regional/ssouth-east/932118-nigerian-university-targets-international-students-for-admission.html",
-   "published": "2026-12-13T11:41:53+00:00",
-   "source": "Premium Times",
-   "score": 4,
-   "matched": [
-    "rent",
-    "rents"
-   ],
-   "summary": "The Chairman of the university Governing Council, Adebayo Shittu, said the ambition is to encourage Nigerian parents to enrol their children in the university rather than spend huge sums sending them "
-  }
- ]
+ "items": []
 }

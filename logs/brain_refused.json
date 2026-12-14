@@ -1,5 +1,15 @@
 [
  {
+  "date": "2026-12-14",
+  "at": "2026-12-14T01:32:39+01:00",
+  "short_day": true,
+  "state": "edo",
+  "problems": [
+   "a cited post names the section number (e.g. s.5) in its copy",
+   "short.tips[3].text: 1-5 words, <= 30 characters"
+  ]
+ },
+ {
   "date": "2026-12-15",
   "at": "2026-12-13T14:47:44+01:00",
   "short_day": true,
@@ -389,16 +399,6 @@
   "state": "edo",
   "problems": [
    "fact id typed into the copy: edo:premium:1 — ids live only in `claims`, never in words a reader sees"
-  ]
- },
- {
-  "date": "2026-11-26",
-  "at": "2026-11-24T11:19:05+01:00",
-  "short_day": true,
-  "state": "edo",
-  "problems": [
-   "short.tips[4].say: no link — the end card carries it",
-   "fact id typed into the copy: edo:rent_control:1, edo:rent_control:2, edo:security_of_tenancy:1 — ids live only in `claims`, never in words a reader sees"
   ]
  }
 ]

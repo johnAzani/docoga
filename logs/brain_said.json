@@ -831,5 +831,45 @@
   "tool": "tenancy-agreement",
   "tool_routed": false,
   "news_hook": null
+ },
+ {
+  "date": "2026-12-15",
+  "theme": "kwara-unlawful-premium-loan-fine-stakes",
+  "headline": "Demand a side premium in Kwara and pay double",
+  "post_type": "state_spotlight",
+  "hook_type": "STAKES",
+  "state": "kwara",
+  "fact_ids": [
+   "kwara:premium:1",
+   "kwara:premium:2",
+   "kwara:contracting_out:1"
+  ],
+  "recalled": 1,
+  "plate": "wooden desk keys documents",
+  "short": true,
+  "reader": "okafor",
+  "tool": "tenancy-agreement",
+  "tool_routed": false,
+  "news_hook": null
+ },
+ {
+  "date": "2026-12-16",
+  "theme": "lagos-advance-rent-limits-sitting-tenant-pidgin",
+  "headline": "Your Lagos landlord dey demand two years rent upfront?",
+  "post_type": "pidgin",
+  "hook_type": "QUESTION",
+  "state": "lagos",
+  "fact_ids": [
+   "lagos:advance_rent:2",
+   "lagos:advance_rent:3",
+   "lagos:protections:4"
+  ],
+  "recalled": 0,
+  "plate": "lagos rooftops dusk",
+  "short": true,
+  "reader": "tunde",
+  "tool": "tenancy-agreement",
+  "tool_routed": false,
+  "news_hook": null
  }
 ]

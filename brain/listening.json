@@ -1,5 +1,5 @@
 {
- "pulled_at": "2026-12-13T13:44:44+00:00",
+ "pulled_at": "2026-12-14T00:31:17+00:00",
  "items": [],
  "answered": [
   {
@@ -61,11 +61,26 @@
    "kind": "answer_page",
    "state_slug": "lagos",
    "topic": "advance_rent"
+  },
+  {
+   "date": "2026-12-14",
+   "url": "https://docoga.com.ng/guides/tenant-protections-under-the-tenancy-law-of-abuja-fct",
+   "title": "Tenant Protections Under The Tenancy Law Of Abuja (FCT)",
+   "kind": "answer_page",
+   "state_slug": "abuja",
+   "topic": "protections"
   }
  ],
  "sources": [
   "Nairaland Properties: 67",
   "Nairaland Family: 63",
-  "Nairaland Politics: 64"
+  "Nairaland Politics: 63"
+ ],
+ "answer_log": [
+  {
+   "at": "2026-12-14T00:34:02+00:00",
+   "outcome": "drafted",
+   "reason": "https://docoga.com.ng/guides/tenant-protections-under-the-tenancy-law-of-abuja-fct"
+  }
  ]
 }
