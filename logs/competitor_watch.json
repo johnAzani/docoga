@@ -1,7 +1,14 @@
 {
- "pulled_at": "2026-12-14T00:30:59+00:00",
+ "pulled_at": "2026-12-14T14:42:51+00:00",
  "days": 14,
  "items": [
+  {
+   "competitor": "NigeriaBuildingCost — tenancy agreement generator",
+   "kind": "tool",
+   "title": "Rent receipt template nigeria",
+   "link": "https://nigeriabuildingcost.ng/sample-downloads/rent-receipt-template-nigeria",
+   "published": "2026-12-14T12:33:05+00:00"
+  },
   {
    "competitor": "NigeriaBuildingCost — tenancy agreement generator",
    "kind": "tool",
@@ -38,13 +45,6 @@
    "published": "2026-12-09T00:00:00+00:00"
   },
   {
-   "competitor": "NigeriaBuildingCost — tenancy agreement generator",
-   "kind": "tool",
-   "title": "Quit notice template nigeria",
-   "link": "https://nigeriabuildingcost.ng/sample-downloads/quit-notice-template-nigeria",
-   "published": "2026-12-08T04:30:41+00:00"
-  },
-  {
    "competitor": "Mushrooms.ng blog",
    "kind": "content",
    "title": "Lagos rent prices 2026",
@@ -60,10 +60,10 @@
   }
  ],
  "sources": [
-  "https://nigeriabuildingcost.ng/sitemap.xml: 106 changed page(s)",
+  "https://nigeriabuildingcost.ng/sitemap.xml: 105 changed page(s)",
   "https://www.wonder.legal/ng/sitemap.xml: 0 changed page(s)",
   "https://diylaw.ng/sitemap.xml: 0 changed page(s)",
-  "https://sabilaw.org/feed/: 2 fresh post(s)",
+  "https://sabilaw.org/feed/: 1 fresh post(s)",
   "https://legalnaija.com/feed/: 0 fresh post(s)",
   "https://rently.ng/sitemap.xml: 0 changed page(s)",
   "https://homz.ng/sitemap.xml: 0 changed page(s)",

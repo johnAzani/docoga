@@ -1,6 +1,15 @@
 [
  {
   "date": "2026-12-14",
+  "at": "2026-12-14T15:45:38+01:00",
+  "short_day": true,
+  "state": "edo",
+  "problems": [
+   "a cited post names the section number (e.g. s.5) in its copy"
+  ]
+ },
+ {
+  "date": "2026-12-14",
   "at": "2026-12-14T01:32:39+01:00",
   "short_day": true,
   "state": "edo",
@@ -389,15 +398,6 @@
    "short.title: 1-64 characters",
    "short.tips[4].say: no link — the end card carries it",
    "short: hook_say + says total 174 words; at most 160 (the Reel must stay under 90 s)",
-   "fact id typed into the copy: edo:premium:1 — ids live only in `claims`, never in words a reader sees"
-  ]
- },
- {
-  "date": "2026-11-26",
-  "at": "2026-11-25T01:34:53+01:00",
-  "short_day": true,
-  "state": "edo",
-  "problems": [
    "fact id typed into the copy: edo:premium:1 — ids live only in `claims`, never in words a reader sees"
   ]
  }

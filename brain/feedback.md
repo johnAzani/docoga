@@ -86,10 +86,10 @@ Threads engagement by posting hour (WAT): 20:00 → 3.0, 13:00 → 1.0, 7:00 →
 - last deep research: 2026-11-16 (28 day(s) ago) — **Dive: the sentinel's false alarm, the FCT bill's true stage, and the week's ⚠️ past 14 days — a new dive is owed
 - field map verified: 2026-11-07 (37 day(s) ago)
 - field pulled 2026-12-14: 8 item(s) from 2 competitor(s); not watchable at ₦0: @legalfriendng — Real Estate Lawyer (TikTok), @talk360law — KING, ESQ. (TikTok), @theonlybusayoadesanya (TikTok)
-- NigeriaBuildingCost — tenancy agreement generator — Joint venture development agreement template; Sample tenancy agreement nigeria; Land purchase receipt template
+- NigeriaBuildingCost — tenancy agreement generator — Rent receipt template nigeria; Joint venture development agreement template; Sample tenancy agreement nigeria
 - Mushrooms.ng blog — Student housing ui ibadan guide; Student housing unilag yaba guide; Lagos rent prices 2026
+- ⚔️ collision: NigeriaBuildingCost — tenancy agreement generator — "Rent receipt template nigeria" (2026-12-14) ↔ /rent-receipt-format-nigeria (ours, published 2026-11-16) → the brain is told to point there
 - ⚔️ collision: NigeriaBuildingCost — tenancy agreement generator — "Sample tenancy agreement nigeria" (2026-12-10) ↔ /tenancy-agreement-sample-nigeria (ours, published 2026-11-03) → the brain is told to point there
-- ⚔️ collision: NigeriaBuildingCost — tenancy agreement generator — "Quit notice template nigeria" (2026-12-08) ↔ /notice-to-quit-nigeria (ours, published 2026-11-16) → the brain is told to point there
 - ◻ uncovered: NigeriaBuildingCost — tenancy agreement generator — "Joint venture development agreement template" (2026-12-12) — no DocOga page answers this title; a Growth candidate, not an order
 - ◻ uncovered: NigeriaBuildingCost — tenancy agreement generator — "Land purchase receipt template" (2026-12-09) — no DocOga page answers this title; a Growth candidate, not an order
 - ◻ uncovered: Mushrooms.ng blog — "Student housing ui ibadan guide" (2026-12-09) — no DocOga page answers this title; a Growth candidate, not an order
