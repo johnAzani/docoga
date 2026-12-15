@@ -901,5 +901,26 @@
     "playlist_item_id": "",
     "planned_at": "2026-12-14T17:15:17+00:00",
     "notes": []
+  },
+  {
+    "video_id": "eX3mqC5181E",
+    "kind": "short",
+    "title": "The five clauses to find",
+    "date": "2026-12-15",
+    "comment_text": "Full episode (free, 9 minutes): Rent Receipts: Lagos's Law vs. Abuja's Practice (Deep-Dive 10) — https://www.youtube.com/watch?v=aRH2fZ3RIgI\nPart 2 of 5 · Tenancy agreement.\nPart 3 tomorrow, 7:00pm.\n\nWhich of these do you already do — and which one have you been skipping? Tell me below 👇\n\nFree receipt, tenancy agreement and notice templates (no sign-up): https://docoga.com.ng/?s=yt",
+    "comment_id": "",
+    "playlist_id": "",
+    "playlist_item_id": "",
+    "planned_at": "2026-12-15T17:11:56+00:00",
+    "notes": [],
+    "series": {
+      "slug": "tenancy-agreement",
+      "name": "Tenancy agreement",
+      "part": 2,
+      "total": 5,
+      "week_start": "2026-12-14"
+    },
+    "series_playlist_id": "",
+    "series_item_id": ""
   }
 ]

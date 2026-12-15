@@ -21,6 +21,69 @@
    "door": "pixabay",
    "lane": ""
   },
+  "pixabay:22349": {
+   "n": 1,
+   "last": "2026-12-15",
+   "query": "contract signature pen nigeria",
+   "door": "pixabay",
+   "lane": ""
+  },
+  "pixabay:35932": {
+   "n": 1,
+   "last": "2026-12-15",
+   "query": "apartment building balcony nigeria",
+   "door": "pixabay",
+   "lane": ""
+  },
+  "pixabay:35933": {
+   "n": 1,
+   "last": "2026-12-15",
+   "query": "apartment building balcony nigeria",
+   "door": "pixabay",
+   "lane": ""
+  },
+  "pixabay:127152": {
+   "n": 1,
+   "last": "2026-12-15",
+   "query": "wall calendar nigeria",
+   "door": "pixabay",
+   "lane": ""
+  },
+  "pixabay:118422": {
+   "n": 3,
+   "last": "2026-12-15",
+   "query": "lagos street nigeria",
+   "door": "pixabay",
+   "lane": ""
+  },
+  "pixabay:13948": {
+   "n": 1,
+   "last": "2026-12-15",
+   "query": "confetti celebration nigeria",
+   "door": "pixabay",
+   "lane": ""
+  },
+  "pixabay:198888": {
+   "n": 1,
+   "last": "2026-12-15",
+   "query": "contract signature pen nigeria",
+   "door": "pixabay",
+   "lane": ""
+  },
+  "pixabay:201012": {
+   "n": 14,
+   "last": "2026-12-15",
+   "query": "naira banknotes nigeria",
+   "door": "pixabay",
+   "lane": ""
+  },
+  "pixabay:201011": {
+   "n": 7,
+   "last": "2026-12-15",
+   "query": "naira banknotes nigeria",
+   "door": "pixabay",
+   "lane": ""
+  },
   "pixabay:6855811": {
    "n": 1,
    "last": "2026-12-14",
@@ -109,13 +172,6 @@
    "n": 1,
    "last": "2026-12-14",
    "query": "paper receipt nigeria",
-   "door": "pixabay",
-   "lane": ""
-  },
-  "pixabay:201011": {
-   "n": 6,
-   "last": "2026-12-14",
-   "query": "naira banknotes nigeria",
    "door": "pixabay",
    "lane": ""
   },
@@ -249,13 +305,6 @@
    "n": 1,
    "last": "2026-12-11",
    "query": "wall calendar nigeria",
-   "door": "pixabay",
-   "lane": ""
-  },
-  "pixabay:201012": {
-   "n": 13,
-   "last": "2026-12-11",
-   "query": "naira banknotes nigeria",
    "door": "pixabay",
    "lane": ""
   },
@@ -1614,13 +1663,6 @@
    "n": 1,
    "last": "2026-11-21",
    "query": "house gate compound nigeria",
-   "door": "pixabay",
-   "lane": ""
-  },
-  "pixabay:118422": {
-   "n": 2,
-   "last": "2026-11-21",
-   "query": "lagos street nigeria",
    "door": "pixabay",
    "lane": ""
   },
