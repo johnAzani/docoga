@@ -1,6 +1,15 @@
 {
- "pulled_at": "2026-12-15T00:32:03+00:00",
- "items": [],
+ "pulled_at": "2026-12-15T19:45:11+00:00",
+ "items": [
+  {
+   "title": "Do You Have Problems With Tenants Not Paying Rents On Time? Talk To OGACARETAKER",
+   "url": "https://www.nairaland.com/7444564/problems-tenants-not-paying-rents",
+   "board": "properties",
+   "source": "Nairaland",
+   "order": 7444564,
+   "score": 7
+  }
+ ],
  "answered": [
   {
    "date": "2026-10-30",
@@ -74,6 +83,6 @@
  "sources": [
   "Nairaland Properties: 65",
   "Nairaland Family: 61",
-  "Nairaland Politics: 61"
+  "Nairaland Politics: 64"
  ]
 }
