@@ -1,35 +1,7 @@
 {
- "pulled_at": "2026-12-14T14:42:51+00:00",
+ "pulled_at": "2026-12-15T00:31:06+00:00",
  "days": 14,
  "items": [
-  {
-   "competitor": "NigeriaBuildingCost — tenancy agreement generator",
-   "kind": "tool",
-   "title": "Rent receipt template nigeria",
-   "link": "https://nigeriabuildingcost.ng/sample-downloads/rent-receipt-template-nigeria",
-   "published": "2026-12-14T12:33:05+00:00"
-  },
-  {
-   "competitor": "NigeriaBuildingCost — tenancy agreement generator",
-   "kind": "tool",
-   "title": "Joint venture development agreement template",
-   "link": "https://nigeriabuildingcost.ng/sample-downloads/joint-venture-development-agreement-template",
-   "published": "2026-12-12T11:41:59+00:00"
-  },
-  {
-   "competitor": "NigeriaBuildingCost — tenancy agreement generator",
-   "kind": "tool",
-   "title": "Sample tenancy agreement nigeria",
-   "link": "https://nigeriabuildingcost.ng/sample-downloads/sample-tenancy-agreement-nigeria",
-   "published": "2026-12-10T16:18:06+00:00"
-  },
-  {
-   "competitor": "NigeriaBuildingCost — tenancy agreement generator",
-   "kind": "tool",
-   "title": "Land purchase receipt template",
-   "link": "https://nigeriabuildingcost.ng/sample-downloads/land-purchase-receipt-template",
-   "published": "2026-12-09T16:47:59+00:00"
-  },
   {
    "competitor": "Mushrooms.ng blog",
    "kind": "content",
@@ -60,14 +32,14 @@
   }
  ],
  "sources": [
-  "https://nigeriabuildingcost.ng/sitemap.xml: 105 changed page(s)",
+  "https://nigeriabuildingcost.ng/sitemap.xml: unreachable (The read operation timed out)",
   "https://www.wonder.legal/ng/sitemap.xml: 0 changed page(s)",
   "https://diylaw.ng/sitemap.xml: 0 changed page(s)",
   "https://sabilaw.org/feed/: 1 fresh post(s)",
   "https://legalnaija.com/feed/: 0 fresh post(s)",
   "https://rently.ng/sitemap.xml: 0 changed page(s)",
   "https://homz.ng/sitemap.xml: 0 changed page(s)",
-  "https://mushrooms.ng/sitemap.xml: 16 changed page(s)",
+  "https://mushrooms.ng/sitemap.xml: 15 changed page(s)",
   "https://lexpraxisng.com/feed/: 2 fresh post(s)",
   "https://olamideoyetayolegal.com/feed/: 1 fresh post(s)",
   "https://www.youtube.com/feeds/videos.xml?channel_id=UCa158r8OZoEia4z2DhPg2LA: 5 fresh post(s)"
@@ -85,12 +57,10 @@
     "₦4,000",
     "₦500"
    ],
-   "found": [
-    "₦4,000",
-    "₦500"
-   ],
+   "found": [],
    "new": [],
-   "gone": []
+   "gone": [],
+   "error": "The read operation timed out"
   },
   {
    "competitor": "DIYLaw",

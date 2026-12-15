@@ -1,0 +1,103 @@
+{
+ "version": 1,
+ "status": "approved",
+ "date": "2026-12-17",
+ "generated_at": "2026-12-15T01:33:24+01:00",
+ "theme": "anambra-ejection-requires-alternative-accommodation",
+ "post_type": "story",
+ "hook_type": "CLAIM",
+ "state": "anambra",
+ "claims": [
+  {
+   "text": "In Anambra, the court cannot make an ejectment order without proof of suitable alternative accommodation.",
+   "fact_id": "anambra:alternative_accommodation:1"
+  },
+  {
+   "text": "A landlord cannot resort to self-help to recover possession.",
+   "fact_id": "anambra:protections:1"
+  }
+ ],
+ "recalled": [],
+ "post": {
+  "headline": "An Anambra landlord cannot eject a tenant on demand",
+  "lines": [
+   "A landlord in Onitsha wanted his unit empty before the Christmas holidays.",
+   "He locked the gate and ordered the tenant to pack out by weekend.",
+   "In Anambra, the court cannot make an ejectment order without proof of suitable alternative accommodation.",
+   "A landlord cannot resort to self-help to recover possession.",
+   "Do things properly with dated paper before heading to court."
+  ],
+  "cta": "Send this to the property owner preparing a notice in Anambra.",
+  "hashtags": [
+   "#DocOga",
+   "#AnambraLaw",
+   "#TenantRights",
+   "#NigerianLandlord"
+  ]
+ },
+ "threads": {
+  "text": "An Onitsha landlord tried locking his tenant out before Christmas to recover his flat. In Anambra, the court cannot make an ejectment order without proof of suitable alternative accommodation. Self-help is unlawful. Did your landlord serve you written notice?",
+  "hashtags": [
+   "#DocOga",
+   "#Nigeria"
+  ],
+  "topic": "Anambra Rent Rules",
+  "poll": null,
+  "evening": "In Anambra, locking out an owing tenant lands a landlord in damages. Ejectment requires a lawful court order, not self-help."
+ },
+ "visual": {
+  "kicker": "Anambra Tenancy",
+  "layout": "poster",
+  "big": "",
+  "plate": "wooden door padlock"
+ },
+ "short": {
+  "title": "Who keeps the signed copy?",
+  "hook_sub": "Never leave without your own agreement.",
+  "hook_say": "You signed the tenancy agreement, paid the full rent, and the agent took both copies away. That is a dangerous mistake.",
+  "tips": [
+   {
+    "text": "Demand two original copies",
+    "sub": "Both parties sign every single page.",
+    "say": "Always insist on signing two original copies so both tenant and landlord retain an identical, fully executed document."
+   },
+   {
+    "text": "Keep your copy immediately",
+    "sub": "Do not wait for stamping.",
+    "say": "Never hand over both copies for stamping without taking your signed counterpart or a verified copy immediately."
+   },
+   {
+    "text": "Protect your legal proof",
+    "sub": "Your agreement defines your notice.",
+    "say": "Your signed copy proves the exact notice period and covenants agreed upon if an unfair dispute reaches court."
+   },
+   {
+    "text": "Draft clean agreements today",
+    "sub": "Generate standard copies in minutes.",
+    "say": "Generate standard, clear agreements on your phone in two minutes on DocOga without expensive legal fees."
+   }
+  ],
+  "hook_text": "WHO KEEPS THE SIGNED COPY?",
+  "series": {
+   "slug": "tenancy-agreement",
+   "name": "Tenancy agreement",
+   "part": 4,
+   "total": 5,
+   "label": "Who keeps the copy"
+  }
+ },
+ "why": "Thursday scenario addressing Mr Okafor on Anambra tenancy requirements regarding alternative accommodation and unlawful self-help.",
+ "tool": "notice-to-quit",
+ "tool_routed": false,
+ "reader": "okafor",
+ "news_hook": null,
+ "quiz": null,
+ "gates": [
+  "citation",
+  "verification",
+  "lint",
+  "repetition",
+  "shape"
+ ],
+ "note": ""
+}

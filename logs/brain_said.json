@@ -871,5 +871,24 @@
   "tool": "tenancy-agreement",
   "tool_routed": false,
   "news_hook": null
+ },
+ {
+  "date": "2026-12-17",
+  "theme": "anambra-ejection-requires-alternative-accommodation",
+  "headline": "An Anambra landlord cannot eject a tenant on demand",
+  "post_type": "story",
+  "hook_type": "CLAIM",
+  "state": "anambra",
+  "fact_ids": [
+   "anambra:alternative_accommodation:1",
+   "anambra:protections:1"
+  ],
+  "recalled": 0,
+  "plate": "wooden door padlock",
+  "short": true,
+  "reader": "okafor",
+  "tool": "notice-to-quit",
+  "tool_routed": false,
+  "news_hook": null
  }
 ]
