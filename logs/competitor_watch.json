@@ -1,7 +1,14 @@
 {
- "pulled_at": "2026-12-16T00:31:01+00:00",
+ "pulled_at": "2026-12-16T11:51:59+00:00",
  "days": 14,
  "items": [
+  {
+   "competitor": "SabiLaw Solutions",
+   "kind": "tool",
+   "title": "Dire v. Onyejido, INEC & Labour Party (2026) (Court Dismisses Labour Party Primary Suit as Statute Barred)",
+   "link": "https://sabilaw.org/dire-v-onyejido/",
+   "published": "2026-12-16T05:11:03+00:00"
+  },
   {
    "competitor": "NigeriaBuildingCost — tenancy agreement generator",
    "kind": "tool",
@@ -60,15 +67,15 @@
   }
  ],
  "sources": [
-  "https://nigeriabuildingcost.ng/sitemap.xml: 104 changed page(s)",
+  "https://nigeriabuildingcost.ng/sitemap.xml: 63 changed page(s)",
   "https://www.wonder.legal/ng/sitemap.xml: 0 changed page(s)",
   "https://diylaw.ng/sitemap.xml: 0 changed page(s)",
-  "https://sabilaw.org/feed/: 3 fresh post(s)",
+  "https://sabilaw.org/feed/: 4 fresh post(s)",
   "https://legalnaija.com/feed/: 0 fresh post(s)",
   "https://rently.ng/sitemap.xml: 0 changed page(s)",
   "https://homz.ng/sitemap.xml: 0 changed page(s)",
   "https://mushrooms.ng/sitemap.xml: 9 changed page(s)",
-  "https://lexpraxisng.com/feed/: 2 fresh post(s)",
+  "https://lexpraxisng.com/feed/: 3 fresh post(s)",
   "https://olamideoyetayolegal.com/feed/: 1 fresh post(s)",
   "https://www.youtube.com/feeds/videos.xml?channel_id=UCa158r8OZoEia4z2DhPg2LA: 5 fresh post(s)"
  ],

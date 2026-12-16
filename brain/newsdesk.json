@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-16T00:31:01+00:00",
+ "fetched": "2026-12-16T11:51:59+00:00",
  "sources": [
   "Punch: 30 stories",
   "Vanguard: 20 stories",
@@ -9,5 +9,29 @@
   "The Guardian Nigeria: unreachable (HTTP Error 403: Forbidden)",
   "Nairametrics: 20 stories"
  ],
- "items": []
+ "items": [
+  {
+   "title": "Nigeria’s current account surplus falls 44.6% to $4.08 billion in Q3 2026",
+   "link": "https://www.premiumtimesng.com/business/business-news/932877-nigerias-current-account-surplus-falls-44-6-to-4-08-billion-in-q3-2026.html",
+   "published": "2026-12-16T10:24:55+00:00",
+   "source": "Premium Times",
+   "score": 6,
+   "matched": [
+    "rent"
+   ],
+   "summary": "The decline was largely driven by a reduction in non-oil exports, higher crude oil and non-oil imports, and increased net out-payments in the primary income account. The post Nigeria’s current account"
+  },
+  {
+   "title": "UK outlines financial rules for Nigerians seeking student visas",
+   "link": "https://punchng.com/uk-outlines-financial-rules-for-nigerians-seeking-student-visas/?utm_source=rss.punchng.com&utm_medium=web",
+   "published": "2026-12-16T10:12:35+00:00",
+   "source": "Punch",
+   "score": 4,
+   "matched": [
+    "rent",
+    "rents"
+   ],
+   "summary": "UK student visa financial requirements: Nigerians using parents’ funds must show proof of relationship and written consent, says UK in Nigeria. Read More: https://punchng.com/uk-outlines-financial-rul"
+  }
+ ]
 }
