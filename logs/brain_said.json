@@ -890,5 +890,23 @@
   "tool": "notice-to-quit",
   "tool_routed": false,
   "news_hook": null
+ },
+ {
+  "date": "2026-12-18",
+  "theme": "enugu-rent-review-15-percent-cap",
+  "headline": "A rent review in Enugu needs two years and a limit",
+  "post_type": "promo",
+  "hook_type": "STORY",
+  "state": "enugu",
+  "fact_ids": [
+   "enugu:increase_challenge:1"
+  ],
+  "recalled": 0,
+  "plate": "naira notes table",
+  "short": true,
+  "reader": "okafor",
+  "tool": "rent-review",
+  "tool_routed": false,
+  "news_hook": null
  }
 ]

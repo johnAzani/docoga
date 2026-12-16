@@ -1,0 +1,98 @@
+{
+ "version": 1,
+ "status": "approved",
+ "date": "2026-12-18",
+ "generated_at": "2026-12-16T01:31:54+01:00",
+ "theme": "enugu-rent-review-15-percent-cap",
+ "post_type": "promo",
+ "hook_type": "STORY",
+ "state": "enugu",
+ "claims": [
+  {
+   "text": "In Enugu a rent increase may not exceed 15% of the existing rent, and rent may be reviewed only after every second anniversary of the tenancy",
+   "fact_id": "enugu:increase_challenge:1"
+  }
+ ],
+ "recalled": [],
+ "post": {
+  "headline": "A rent review in Enugu needs two years and a limit",
+  "lines": [
+   "Your Enugu landlord wants a steep rent increase before two years? The law says no.",
+   "In Enugu, rent may be reviewed only after every second anniversary of the tenancy.",
+   "The new rent must not exceed 15% of your existing rent under the 2008 amendment.",
+   "Create a proper rent review letter before you pay a single naira more."
+  ],
+  "cta": "Comment LINK and the exact page lands in your inbox.",
+  "hashtags": [
+   "#DocOga",
+   "#EnuguLandlord",
+   "#TenantRights",
+   "#RentReview"
+  ]
+ },
+ "threads": {
+  "text": "Your landlord in Enugu wakes up and demands a massive rent increase after just one year. That letter breaks the rule. Rent can only be reviewed after every second anniversary, and the increase cannot exceed 15% of your current rent. Which state are you renting in?",
+  "hashtags": [
+   "#DocOga",
+   "#EnuguTenants"
+  ],
+  "topic": "Enugu Rent Review",
+  "poll": null,
+  "evening": "An Enugu landlord proposing a fifty percent rent increase is ignoring the 15% ceiling in the 2008 law. Do not pay an unlawful rate without a formal review agreement."
+ },
+ "visual": {
+  "kicker": "Enugu State Law",
+  "layout": "poster",
+  "big": "",
+  "plate": "naira notes table"
+ },
+ "short": {
+  "title": "Renewal without a fight",
+  "hook_sub": "Know your renewal rights",
+  "hook_say": "When your landlord brings a sudden rent increase in Enugu after one year, you do not have to accept it blindly because the law sets clear limits on reviews.",
+  "tips": [
+   {
+    "text": "Check the anniversary",
+    "sub": "Reviews happen after two years",
+    "say": "First, check when your tenancy started. Under the Enugu 2008 amendment, rent reviews can only happen after every second anniversary of the tenancy."
+   },
+   {
+    "text": "Watch the cap",
+    "sub": "Fifteen percent maximum limit",
+    "say": "Second, check the percentage. The difference between the old rent and the new rent must not exceed 15% of your existing rent."
+   },
+   {
+    "text": "Get it written",
+    "sub": "Verbal demands carry no weight",
+    "say": "Third, never accept a verbal increase. Any rent review must be agreed by both parties and recorded in a proper written document."
+   },
+   {
+    "text": "Use the tool",
+    "sub": "Make your review document today",
+    "say": "Fourth, create your formal rent review response on your phone in two minutes using DocOga without lawyer fees."
+   }
+  ],
+  "hook_text": "RENEWAL WITHOUT A FIGHT",
+  "series": {
+   "slug": "tenancy-agreement",
+   "name": "Tenancy agreement",
+   "part": 5,
+   "total": 5,
+   "label": "Renewal without a fight"
+  }
+ },
+ "why": "Today is Friday, the promo day, and the rotation state is Enugu. The hook is STORY as ordered by the scorecard, and the tool points directly to the rent-review page to help landlords and tenants handle renewals properly.",
+ "tool": "rent-review",
+ "tool_routed": false,
+ "reader": "okafor",
+ "news_hook": null,
+ "quiz": null,
+ "gates": [
+  "citation",
+  "verification",
+  "lint",
+  "repetition",
+  "shape"
+ ],
+ "note": ""
+}
