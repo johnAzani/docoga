@@ -922,5 +922,26 @@
     },
     "series_playlist_id": "",
     "series_item_id": ""
+  },
+  {
+    "video_id": "NqMjtjwjias",
+    "kind": "short",
+    "title": "Clauses the law overrides",
+    "date": "2026-12-16",
+    "comment_text": "Full episode (free, 9 minutes): Rent Receipts: Lagos's Law vs. Abuja's Practice (Deep-Dive 10) — https://www.youtube.com/watch?v=aRH2fZ3RIgI\nPart 3 of 5 · Tenancy agreement.\nPart 2: https://youtube.com/shorts/eX3mqC5181E\nPart 4 tomorrow, 7:00pm.\n\nWhich of these do you already do — and which one have you been skipping? Tell me below 👇\n\nFree receipt, tenancy agreement and notice templates (no sign-up): https://docoga.com.ng/?s=yt",
+    "comment_id": "",
+    "playlist_id": "",
+    "playlist_item_id": "",
+    "planned_at": "2026-12-16T17:13:13+00:00",
+    "notes": [],
+    "series": {
+      "slug": "tenancy-agreement",
+      "name": "Tenancy agreement",
+      "part": 3,
+      "total": 5,
+      "week_start": "2026-12-14"
+    },
+    "series_playlist_id": "",
+    "series_item_id": ""
   }
 ]

@@ -1,19 +1,6 @@
 {
   "history": [
     {
-      "date": "2026-11-23",
-      "video_id": "KcDdKXbAPjQ",
-      "title": "Tenancy agreement in Nigeria: sign it unread, live by it anyway #Shorts",
-      "url": "https://docoga-pass.johnazani.workers.dev/m/R56oTB0fDOMxvY5Rb8qjr9Ws7zyX4z9I.mp4",
-      "name": "R56oTB0fDOMxvY5Rb8qjr9Ws7zyX4z9I",
-      "bytes": 44669531,
-      "hosted_at": "2026-11-23T17:17:42+00:00",
-      "expires_at": "2026-11-24T23:17:42+00:00",
-      "run_id": "45222854004",
-      "series": "",
-      "series_topic": ""
-    },
-    {
       "date": "2026-11-24",
       "video_id": "wFThwwcUjdk",
       "title": "Renting through an agent in Nigeria: pay the wrong agent, lose the flat (part 2 of 5) #Shorts",
@@ -181,19 +168,32 @@
       "run_id": "49596697605",
       "series": "Part 2 of 5 · Tenancy agreement",
       "series_topic": "Tenancy agreement"
+    },
+    {
+      "date": "2026-12-16",
+      "video_id": "NqMjtjwjias",
+      "title": "Clauses the law overrides (part 3 of 5) #Shorts",
+      "url": "https://docoga-pass.johnazani.workers.dev/m/_ZLugJQq2ruNckwaFcWGF4hOGWoCaNUZ.mp4",
+      "name": "_ZLugJQq2ruNckwaFcWGF4hOGWoCaNUZ",
+      "bytes": 37362158,
+      "hosted_at": "2026-12-16T17:14:11+00:00",
+      "expires_at": "2026-12-17T23:14:11+00:00",
+      "run_id": "49853389164",
+      "series": "Part 3 of 5 · Tenancy agreement",
+      "series_topic": "Tenancy agreement"
     }
   ],
   "latest": {
-    "date": "2026-12-15",
-    "video_id": "eX3mqC5181E",
-    "title": "The five clauses to find (part 2 of 5) #Shorts",
-    "url": "https://docoga-pass.johnazani.workers.dev/m/dAYxJws9dcQcIwZOk5abQiCHoebdTgXa.mp4",
-    "name": "dAYxJws9dcQcIwZOk5abQiCHoebdTgXa",
-    "bytes": 37810615,
-    "hosted_at": "2026-12-15T17:12:55+00:00",
-    "expires_at": "2026-12-16T23:12:55+00:00",
-    "run_id": "49596697605",
-    "series": "Part 2 of 5 · Tenancy agreement",
+    "date": "2026-12-16",
+    "video_id": "NqMjtjwjias",
+    "title": "Clauses the law overrides (part 3 of 5) #Shorts",
+    "url": "https://docoga-pass.johnazani.workers.dev/m/_ZLugJQq2ruNckwaFcWGF4hOGWoCaNUZ.mp4",
+    "name": "_ZLugJQq2ruNckwaFcWGF4hOGWoCaNUZ",
+    "bytes": 37362158,
+    "hosted_at": "2026-12-16T17:14:11+00:00",
+    "expires_at": "2026-12-17T23:14:11+00:00",
+    "run_id": "49853389164",
+    "series": "Part 3 of 5 · Tenancy agreement",
     "series_topic": "Tenancy agreement"
   }
 }
