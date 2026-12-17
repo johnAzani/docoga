@@ -1,0 +1,524 @@
+{
+ "id": "dd16",
+ "number": 16,
+ "title": "Rent Hike Battles: Enugu's 15% Cap vs. Lagos Court Fight",
+ "kicker": "DOCOGA — DEEP-DIVE · EPISODE 16",
+ "disclaimer": "GENERAL INFORMATION · NOT LEGAL ADVICE · RULES VARY BY STATE AND AGREEMENT",
+ "voice": {
+  "_locked": "LOCKED by the owner 14 Oct 2026 — must equal tools/deepdive.py LOCKED_VOICE_*; the engine refuses anything else",
+  "name": "Orus",
+  "instruction": "Narrate this in a natural Nigerian English accent, like a confident Lagos radio presenter:"
+ },
+ "audio": {
+  "_comment": "Sound plan — synthesized by tools/soundkit.py, cued from the beats (python3 tools/deepdive.py dd2 cues). Bed levels are dB(A) relative to the narrator's speech; SFX are dB below the voice peak. Run #1 (-27 raw) was inaudible on phones — these are broadcast-documentary levels.",
+  "bed": true,
+  "bpm": 72,
+  "seed": 7,
+  "bed_gap_db": -8,
+  "bed_speech_db": -16,
+  "sfx_db": -12,
+  "hit_db": -9,
+  "tick_db": -16,
+  "riser_db": -14,
+  "stinger_db": -9,
+  "tail_fade_s": 4
+ },
+ "youtube": {
+  "title": "Rent Increase Laws: Enugu 15% Cap vs Lagos Unreasonable Challenge (Deep-Dive 16)",
+  "description": "Facing a sudden rent hike? In Enugu, the Landlord and Tenant (Amendment) Law 2008 strictly caps increases at 15% and allows reviews only after the second anniversary. In Lagos, the Tenancy Law 2011 gives sitting tenants Form TL11 to challenge unreasonable increases in court, freezing eviction while pending. Learn your exact rights, how to claim federal rent tax relief, and how to protect your home. Generate standard tenancy agreements, rent receipts, and demand letters in two minutes at https://docoga.com.ng\n\nGeneral information, not legal advice.",
+  "tags": [
+   "DocOga",
+   "rent increase nigeria",
+   "enugu tenancy law",
+   "lagos tenancy law 2011",
+   "form tl11 lagos",
+   "landlord tenant dispute",
+   "quit notice nigeria",
+   "rent relief nigeria tax act",
+   "nigerian legal rights",
+   "lagos rent increase",
+   "tenancy agreement nigeria"
+  ]
+ },
+ "cover": {
+  "img": "court",
+  "kicker": "KNOW YOUR RIGHTS",
+  "line1": "RENT INCREASE",
+  "highlight": "BATTLE",
+  "label": "ENUGU VS LAGOS",
+  "line2": "15% STATUTORY CEILING",
+  "line3": "OR UNREASONABLE CHALLENGE",
+  "sub": "How the law protects your tenancy"
+ },
+ "sections": [
+  {
+   "n": 1,
+   "title": "The Hook"
+  },
+  {
+   "n": 2,
+   "title": "The National Misconception"
+  },
+  {
+   "n": 3,
+   "title": "Enugu's Statutory Shield"
+  },
+  {
+   "n": 4,
+   "title": "The Arithmetic in Enugu"
+  },
+  {
+   "n": 5,
+   "title": "The Lagos Approach: No Cap, Real Remedy"
+  },
+  {
+   "n": 6,
+   "title": "The Lagos Unreasonable Increase Challenge"
+  },
+  {
+   "n": 7,
+   "title": "Exclusions and the Anti-Self-Help Rule"
+  },
+  {
+   "n": 8,
+   "title": "Tax Relief on Rent Paid"
+  },
+  {
+   "n": 9,
+   "title": "The Law, and DocOga"
+  }
+ ],
+ "beats": [
+  {
+   "sec": 1,
+   "trig": null,
+   "head": "UNLAWFUL RENT SHOCK",
+   "sub": "A sudden morning letter demanding double rent.",
+   "img": "letter",
+   "shot": "envelope on doorstep"
+  },
+  {
+   "sec": 1,
+   "trig": [
+    "apartment",
+    "sits",
+    "in"
+   ],
+   "head": "CHALLENGE THE HIKE",
+   "sub": "Freeze arbitrary rent increments with state statutes.",
+   "img": "court",
+   "shot": "magistrate court entrance"
+  },
+  {
+   "sec": 2,
+   "trig": null,
+   "head": "THE NATIONAL MYTH",
+   "sub": "No federal percentage cap exists across Nigeria.",
+   "img": "market",
+   "shot": "crowded open marketplace"
+  },
+  {
+   "sec": 2,
+   "trig": [
+    "representatives",
+    "passed",
+    "a"
+   ],
+   "head": "RESOLUTIONS ARE NOT LAWS",
+   "sub": "House of Reps motions do not bind courts.",
+   "img": "letter",
+   "shot": "printed legislative document"
+  },
+  {
+   "sec": 2,
+   "trig": [
+    "front",
+    "door",
+    "is"
+   ],
+   "head": "LOCAL JURISDICTION",
+   "sub": "Your tenancy rights depend entirely on your state.",
+   "img": "danfo",
+   "shot": "yellow lagos bus"
+  },
+  {
+   "sec": 2,
+   "trig": [
+    "know",
+    "the",
+    "exact"
+   ],
+   "head": "KNOW YOUR STATUTE",
+   "sub": "Rely strictly on statutes written in state law books.",
+   "img": "pen",
+   "shot": "fountain pen on paper"
+  },
+  {
+   "sec": 3,
+   "trig": null,
+   "head": "ENUGU 15% CAP",
+   "sub": "Rent increases are capped at 15% in Enugu.",
+   "img": "letter",
+   "shot": "legal gazette page"
+  },
+  {
+   "sec": 3,
+   "trig": [
+    "and",
+    "may",
+    "be"
+   ],
+   "head": "TWO YEAR LOCK-IN",
+   "sub": "Reviews allowed only after second anniversary.",
+   "img": "calendar",
+   "shot": "wall calendar page"
+  },
+  {
+   "sec": 3,
+   "trig": [
+    "twelve",
+    "months",
+    "of"
+   ],
+   "head": "STATUTORY DEFENSE",
+   "sub": "Enugu 2008 law protects paying sitting tenants.",
+   "img": "artisan",
+   "shot": "artisan workshop tools"
+  },
+  {
+   "sec": 4,
+   "trig": null,
+   "head": "THE MATH BREAKDOWN",
+   "sub": "₦400k rent can only rise by ₦60k after two years.",
+   "img": "naira",
+   "shot": "naira currency notes"
+  },
+  {
+   "sec": 4,
+   "trig": [
+    "three",
+    "conditions",
+    "govern"
+   ],
+   "head": "THREE STRICT RULES",
+   "sub": "Agreement needed, two-year wait, 15% ceiling.",
+   "img": "letter",
+   "shot": "typed formal agreement"
+  },
+  {
+   "sec": 4,
+   "trig": [
+    "distributes",
+    "letters",
+    "demanding"
+   ],
+   "head": "UNLAWFUL INCREMENT",
+   "sub": "Arbitrary unilateral jumps are legally unenforceable.",
+   "img": "court",
+   "shot": "empty courtroom bench"
+  },
+  {
+   "sec": 4,
+   "trig": [
+    "these",
+    "exact",
+    "mathematical"
+   ],
+   "head": "PAPER EVIDENCE WINS",
+   "sub": "Enforce the statutory calculation in negotiations.",
+   "img": "pen",
+   "shot": "hand holding ballpoint pen"
+  },
+  {
+   "sec": 5,
+   "trig": null,
+   "head": "LAGOS TENANCY RULES",
+   "sub": "Lagos has no statutory percentage ceiling on hikes.",
+   "img": "rooftops",
+   "shot": "lagos residential estate"
+  },
+  {
+   "sec": 5,
+   "trig": [
+    "breaching",
+    "a",
+    "fixed"
+   ],
+   "head": "NO NUMERICAL LIMIT",
+   "sub": "No 15% cap exists under Lagos Tenancy Law 2011.",
+   "img": "danfo",
+   "shot": "traffic on highway bridge"
+  },
+  {
+   "sec": 5,
+   "trig": [
+    "court",
+    "on",
+    "form"
+   ],
+   "head": "FORM TL11 REMEDY",
+   "sub": "Apply to court to declare an increase unreasonable.",
+   "img": "court",
+   "shot": "court clerk counter"
+  },
+  {
+   "sec": 5,
+   "trig": [
+    "door",
+    "for",
+    "an"
+   ],
+   "head": "OBJECTIVE SCRUTINY",
+   "sub": "Magistrate compares rent across your neighborhood.",
+   "img": "letter",
+   "shot": "stamped court summons"
+  },
+  {
+   "sec": 6,
+   "trig": null,
+   "head": "FREEZE THE EVICTION",
+   "sub": "Filing Form TL11 stops all eviction moves instantly.",
+   "img": "court",
+   "shot": "law library bookshelves"
+  },
+  {
+   "sec": 6,
+   "trig": [
+    "tl12",
+    "and",
+    "weighs"
+   ],
+   "head": "THREE CRITICAL FACTORS",
+   "sub": "Court checks local rents, evidence, and conditions.",
+   "img": "letter",
+   "shot": "magistrate hearing notice"
+  },
+  {
+   "sec": 6,
+   "trig": [
+    "unlawful",
+    "for",
+    "a"
+   ],
+   "head": "PROTECTED STATUS",
+   "sub": "Illegal to eject tenant while review is pending.",
+   "img": "door",
+   "shot": "closed apartment entrance"
+  },
+  {
+   "sec": 6,
+   "trig": [
+    "form",
+    "tl13",
+    "fixing"
+   ],
+   "head": "FORM TL13 ORDER",
+   "sub": "Court fixes specific binding rent for both parties.",
+   "img": "pen",
+   "shot": "official signed order"
+  },
+  {
+   "sec": 7,
+   "trig": null,
+   "head": "LAGOS EXCLUSIONS",
+   "sub": "Law exempts Apapa, Ikeja GRA, Ikoyi, Victoria Island.",
+   "img": "rooftops",
+   "shot": "modern waterfront buildings"
+  },
+  {
+   "sec": 7,
+   "trig": [
+    "take",
+    "the",
+    "law"
+   ],
+   "head": "SELF-HELP IS ILLEGAL",
+   "sub": "No landlord may evict without formal court process.",
+   "img": "generator",
+   "shot": "diesel soundproof generator"
+  },
+  {
+   "sec": 7,
+   "trig": [
+    "punishable",
+    "by",
+    "a"
+   ],
+   "head": "CRIMINAL OFFENCE",
+   "sub": "Removing roofs or molesting carries prison time.",
+   "img": "court",
+   "shot": "iron courthouse gate"
+  },
+  {
+   "sec": 7,
+   "trig": [
+    "sounds",
+    "in",
+    "damages"
+   ],
+   "head": "DAMAGES IN ENUGU",
+   "sub": "Enugu courts penalize lockouts and disconnections.",
+   "img": "door",
+   "shot": "heavy steel padlock"
+  },
+  {
+   "sec": 8,
+   "trig": null,
+   "head": "FEDERAL RENT RELIEF",
+   "sub": "Claim 20% rent relief up to ₦500,000 on taxable pay.",
+   "img": "naira",
+   "shot": "banknotes stack"
+  },
+  {
+   "sec": 8,
+   "trig": [
+    "directly",
+    "reduces",
+    "your"
+   ],
+   "head": "LOWER YOUR TAXES",
+   "sub": "Relief directly cuts individual chargeable income.",
+   "img": "artisan",
+   "shot": "desk with calculator"
+  },
+  {
+   "sec": 8,
+   "trig": [
+    "must",
+    "provide",
+    "solid"
+   ],
+   "head": "REQUIRED RECEIPTS",
+   "sub": "Need signed agreement, payment proof, and receipt.",
+   "img": "letter",
+   "shot": "stamped payment receipt"
+  },
+  {
+   "sec": 8,
+   "trig": [
+    "proper",
+    "paper",
+    "trail"
+   ],
+   "head": "DOCUMENT EVERYTHING",
+   "sub": "Cash without receipts forfeits federal tax relief.",
+   "img": "pen",
+   "shot": "receipt booklet on desk"
+  },
+  {
+   "sec": 9,
+   "trig": null,
+   "head": "PAPER BEATS MEMORY",
+   "sub": "Oral tenancy claims fail without signed documents.",
+   "img": "letter",
+   "shot": "printed standard agreement"
+  },
+  {
+   "sec": 9,
+   "trig": [
+    "legal",
+    "drafting",
+    "fees"
+   ],
+   "head": "NO ₦50,000 LAWYER FEES",
+   "sub": "Create valid legal documents on your mobile phone.",
+   "img": "phone",
+   "shot": "smartphone on table"
+  },
+  {
+   "sec": 9,
+   "trig": [
+    "free",
+    "to",
+    "start"
+   ],
+   "head": "FREE TO START",
+   "sub": "Generate agreements and notices in two minutes.",
+   "img": "pen",
+   "shot": "signing legal contract"
+  },
+  {
+   "sec": 9,
+   "trig": [
+    "oga",
+    "pass",
+    "for"
+   ],
+   "head": "OGA PASS AT ₦2,000",
+   "sub": "Unlimited clean tenancy paperwork for 30 days.",
+   "img": "celebration",
+   "shot": "house keys in palm"
+  },
+  {
+   "sec": 9,
+   "trig": [
+    "tenancy",
+    "paperwork",
+    "today"
+   ],
+   "head": "DOCOGA",
+   "sub": "docoga.com.ng — link in the description",
+   "img": "celebration",
+   "shot": null,
+   "endcard": true
+  }
+ ],
+ "brain": {
+  "written": "2026-12-17T01:36:09+01:00",
+  "theme": "rent-hike-battles-enugu-lagos",
+  "claims": [
+   {
+    "text": "In Enugu a rent increase may not exceed 15% of the existing rent, and rent may be reviewed only after every second anniversary of the tenancy under the Landlord and Tenant (Amendment) Law 2008.",
+    "fact_id": "enugu:increase_challenge:1"
+   },
+   {
+    "text": "Under the Landlord and Tenant (Amendment) Law 2008, rent chargeable within Enugu State shall be as agreed between the landlord and tenant, and may be reviewed by the parties after every second anniversary of the tenancy, provided that the difference between the new and existing rent shall not exceed 15% of the existing rent.",
+    "fact_id": "enugu:increase_challenge:2"
+   },
+   {
+    "text": "For example, a flat let at ₦400,000 a year from 1 January 2025 cannot be reviewed before 1 January 2027, and the new rent may not exceed ₦460,000.",
+    "fact_id": "enugu:increase_challenge:3"
+   },
+   {
+    "text": "Under Enugu law, three conditions govern rent review: review is by agreement of the parties so a unilateral increase is ineffective, it cannot happen before the second anniversary, and it cannot exceed 15% above the existing rent.",
+    "fact_id": "enugu:increase_challenge:4"
+   },
+   {
+    "text": "A rent increase that ignores the 2008 statutory rules in Enugu by happening before the second anniversary, rising above 15%, or being imposed without agreement is an unlawful increment that a court will not enforce.",
+    "fact_id": "enugu:protections:2"
+   },
+   {
+    "text": "There is no statutory percentage cap on rent increases in Lagos State.",
+    "fact_id": "lagos:increase_challenge:3"
+   },
+   {
+    "text": "Under the Lagos Tenancy Law 2011, a sitting tenant may apply to the Court on Form TL11 for an order declaring a rent increase unreasonable.",
+    "fact_id": "lagos:increase_challenge:1"
+   },
+   {
+    "text": "In Lagos, it is unlawful for a landlord to eject a tenant while an application challenging an unreasonable rent increase is pending before the court.",
+    "fact_id": "lagos:increase_challenge:2"
+   },
+   {
+    "text": "The Lagos Tenancy Law 2011 does not apply in Apapa, Ikeja GRA, Ikoyi, and Victoria Island.",
+    "fact_id": "lagos:excluded_areas:1"
+   },
+   {
+    "text": "In Lagos, demolishing, altering, or modifying a building to eject a tenant without court approval, forcibly ejecting, or threatening and molesting a tenant is an offence punishable by a ₦250,000 fine or six months imprisonment.",
+    "fact_id": "lagos:protections:4"
+   },
+   {
+    "text": "There is no federal percentage cap on rent increases across Nigeria.",
+    "fact_id": "nigeria:increase_motion:1"
+   },
+   {
+    "text": "In Enugu, a landlord may not resort to self-help like lockouts, removing roofs or goods, or disconnecting utilities, because unlawful eviction sounds in damages.",
+    "fact_id": "enugu:protections:1"
+   },
+   {
+    "text": "Under the Nigeria Tax Act 2025, in computing taxable income, an individual can claim a rent relief of 20% of annual rent paid up to a maximum of ₦500,000.",
+    "fact_id": "nigeria:rent_relief:1"
+   }
+  ]
+ }
+}

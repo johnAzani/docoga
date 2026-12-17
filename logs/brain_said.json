@@ -908,5 +908,27 @@
   "tool": "rent-review",
   "tool_routed": false,
   "news_hook": null
+ },
+ {
+  "date": "2026-12-19",
+  "theme": "rivers-quit-notice-checklist-stat",
+  "headline": "Six months notice for yearly tenants in Rivers State",
+  "post_type": "checklist",
+  "hook_type": "STAT",
+  "state": "rivers",
+  "fact_ids": [
+   "rivers:notice_ladder:1",
+   "rivers:anniversary_rule:1",
+   "rivers:notice_extras:3",
+   "rivers:protections:2",
+   "rivers:anniversary_rule:2"
+  ],
+  "recalled": 1,
+  "plate": "wooden desk documents keys",
+  "short": false,
+  "reader": "okafor",
+  "tool": "rent-review",
+  "tool_routed": true,
+  "news_hook": null
  }
 ]

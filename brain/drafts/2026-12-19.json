@@ -1,0 +1,83 @@
+{
+ "version": 1,
+ "status": "approved",
+ "date": "2026-12-19",
+ "generated_at": "2026-12-17T01:33:17+01:00",
+ "theme": "rivers-quit-notice-checklist-stat",
+ "post_type": "checklist",
+ "hook_type": "STAT",
+ "state": "rivers",
+ "claims": [
+  {
+   "text": "In Rivers State, a yearly tenant is entitled to six months of notice to quit.",
+   "fact_id": "rivers:notice_ladder:1"
+  },
+  {
+   "text": "A valid notice to quit in Rivers State must terminate on the eve of the anniversary of the term.",
+   "fact_id": "rivers:anniversary_rule:1"
+  },
+  {
+   "text": "After the quit notice expires, the landlord must serve a seven days notice of intention to apply to court.",
+   "fact_id": "rivers:notice_extras:3"
+  },
+  {
+   "text": "A defect in the issue, content, or service of the notice vitiates the entire court proceeding.",
+   "fact_id": "rivers:protections:2"
+  },
+  {
+   "text": "If the dates do not match the exact start date, the notice fails in court.",
+   "fact_id": "rivers:anniversary_rule:2",
+   "recalled": true
+  }
+ ],
+ "recalled": [
+  "rivers:anniversary_rule:2"
+ ],
+ "post": {
+  "headline": "Six months notice for yearly tenants in Rivers State",
+  "lines": [
+   "In Rivers State, a yearly tenant is entitled to six months of notice to quit.",
+   "A valid notice to quit in Rivers State must terminate on the eve of the anniversary of the term.",
+   "After the quit notice expires, the landlord must serve a seven days notice of intention to apply to court.",
+   "A defect in the issue, content, or service of the notice vitiates the entire court proceeding."
+  ],
+  "cta": "Send this to a Rivers landlord or tenant sorting end of year property matters.",
+  "hashtags": [
+   "#DocOga",
+   "#RiversState",
+   "#PortHarcourt",
+   "#TenancyLaw"
+  ]
+ },
+ "threads": {
+  "text": "In Rivers State, a yearly tenant gets 6 months notice, and it must end on the eve of the anniversary of the tenancy. If the dates do not match the exact start date, the notice fails in court. Are your rental dates written down?",
+  "hashtags": [
+   "#DocOga",
+   "#RiversState"
+  ],
+  "topic": "Tenant Rights Nigeria",
+  "poll": null,
+  "evening": "A quit notice in Rivers State must end on the exact eve of your tenancy anniversary. One wrong date spoils the entire court process."
+ },
+ "visual": {
+  "kicker": "rivers notice rules",
+  "layout": "checklist",
+  "big": "6 MONTHS",
+  "plate": "wooden desk documents keys"
+ },
+ "short": null,
+ "why": "Follows the Saturday checklist schedule, obeys the STAT hook order, focuses on Rivers State eve-of-anniversary rule for Mr Okafor, and addresses year-end notice pressures.",
+ "tool": "rent-review",
+ "tool_routed": true,
+ "reader": "okafor",
+ "news_hook": null,
+ "quiz": null,
+ "gates": [
+  "citation",
+  "verification",
+  "lint",
+  "repetition",
+  "shape"
+ ],
+ "note": ""
+}

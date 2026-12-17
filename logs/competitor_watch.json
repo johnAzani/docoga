@@ -1,5 +1,5 @@
 {
- "pulled_at": "2026-12-16T11:51:59+00:00",
+ "pulled_at": "2026-12-17T00:31:04+00:00",
  "days": 14,
  "items": [
   {
@@ -71,12 +71,12 @@
   "https://www.wonder.legal/ng/sitemap.xml: 0 changed page(s)",
   "https://diylaw.ng/sitemap.xml: 0 changed page(s)",
   "https://sabilaw.org/feed/: 4 fresh post(s)",
-  "https://legalnaija.com/feed/: 0 fresh post(s)",
-  "https://rently.ng/sitemap.xml: 0 changed page(s)",
+  "https://legalnaija.com/feed/: unreachable (HTTP Error 415: Unsupported Media Type)",
+  "https://rently.ng/sitemap.xml: unreachable (<urlopen error [Errno 101] Network is unreachable>)",
   "https://homz.ng/sitemap.xml: 0 changed page(s)",
   "https://mushrooms.ng/sitemap.xml: 9 changed page(s)",
   "https://lexpraxisng.com/feed/: 3 fresh post(s)",
-  "https://olamideoyetayolegal.com/feed/: 1 fresh post(s)",
+  "https://olamideoyetayolegal.com/feed/: unreachable (HTTP Error 415: Unsupported Media Type)",
   "https://www.youtube.com/feeds/videos.xml?channel_id=UCa158r8OZoEia4z2DhPg2LA: 5 fresh post(s)"
  ],
  "unwatchable": [

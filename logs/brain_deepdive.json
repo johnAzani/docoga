@@ -1,58 +1,6 @@
 {
  "attempts": [
   {
-   "at": "2026-10-23T01:39:42+01:00",
-   "episode": "dd4",
-   "attempt": 1,
-   "outcome": "refused",
-   "title": "Advance Rent: How Much Can Your Landlord Really Demand?",
-   "problems": [
-    "no emoji or markdown in narration"
-   ],
-   "healed": [
-    "beat 7 shot 'person holding phone' dropped",
-    "beat 8 shot 'legal document text' dropped",
-    "beat 9 dropped: trigger 'section 46 of the' not spoken in section 3 after word 0",
-    "beat 10 dropped: trigger 'section 356 of the' not spoken in section 3 after word 0",
-    "beat 15 dropped: trigger 'new or wouldbe tenant' not spoken in section 4 after word 61",
-    "beat 18 dropped: trigger 'section 45 makes both' not spoken in section 5 after word 41",
-    "beat 19 dropped: trigger 'fine of 100000 or' not spoken in section 5 after word 41",
-    "beat 21 dropped: trigger 'kwara section 54 makes' not spoken in section 6 after word 0",
-    "beat 29 dropped: trigger 'kwara section 321 mandates' not spoken in section 8 after word 0",
-    "beat 31 dropped: trigger 'lagos section 51 of' not spoken in section 8 after word 61",
-    "beat 38 dropped: trigger '2000 for 30 days' not spoken in section 9 after word 98"
-   ],
-   "run_id": "39878533915"
-  },
-  {
-   "at": "2026-10-23T01:42:17+01:00",
-   "episode": "dd4",
-   "attempt": 2,
-   "outcome": "refused",
-   "title": "Advance Rent: How Much is Too Much? Kwara vs. Lagos Law",
-   "problems": [
-    "36-48 beats (got 21)",
-    "section 6 needs at least two beats",
-    "section 8 needs at least two beats",
-    "no emoji or markdown in narration"
-   ],
-   "healed": [
-    "beat 2 dropped: trigger 'paid more advance rent' not spoken in section 1 after word 0",
-    "beat 4 dropped: trigger 'conflicting interpretations' not spoken in section 1 after word 58",
-    "beat 7 dropped: trigger 'two years from commercial' not spoken in section 2 after word 48",
-    "beat 8 dropped: trigger 'legislative doublespeak' not spoken in section 2 after word 48",
-    "beat 11 dropped: trig ['twelve', 'months', 'from', 'a', 'commercial'] is not 2-4 words",
-    "beat 12 dropped: trig ['fine', 'equivalent', 'to', 'the', 'excess'] is not 2-4 words",
-    "beat 14 dropped: trig ['sitting', 'tenant', 'who', 'pays', 'monthly'] is not 2-4 words",
-    "beat 16 dropped: trigger 'brandnew tenant' not spoken in section 4 after word 76",
-    "beat 22 dropped: trig ['huge', 'chunk', 'of', 'your', 'capital'] is not 2-4 words",
-    "beat 23 dropped: trig ['knowing', 'these', 'laws', 'empowers', 'you'] is not 2-4 words",
-    "beat 24 dropped: trig ['negotiate', 'from', 'a', 'position', 'of', 'strength'] is not 2-4 words",
-    "beat 26 dropped: trig ['unlawful', 'for', 'anyone', 'to', 'require'] is not 2-4 words"
-   ],
-   "run_id": "39878533915"
-  },
-  {
    "at": "2026-10-23T01:44:01+01:00",
    "episode": "dd4",
    "attempt": 3,
@@ -1346,6 +1294,43 @@
     "beat 23 dropped: trigger 'cannot issue this sevenday' not spoken in section 6 after word 64"
    ],
    "run_id": "49046016142"
+  },
+  {
+   "at": "2026-12-17T01:34:51+01:00",
+   "episode": "dd16",
+   "attempt": 1,
+   "outcome": "refused",
+   "title": "Rent Increase Rules: Enugu vs Lagos",
+   "problems": [
+    "section 3: 85 words; need 120-200",
+    "section 4: 84 words; need 120-200",
+    "section 5: 84 words; need 120-200",
+    "section 6: 77 words; need 120-200",
+    "section 7: 80 words; need 120-200",
+    "section 8: 81 words; need 120-200",
+    "section 9: 89 words; need 120-200",
+    "total narration 766 words; need 1,100-1,800",
+    "36-48 beats (got 18)",
+    "youtube.description 250-900 characters and must contain docoga.com.ng"
+   ],
+   "healed": [
+    "beat 9 plate 'padlock' → letter"
+   ],
+   "run_id": "49941954033"
+  },
+  {
+   "at": "2026-12-17T01:36:09+01:00",
+   "episode": "dd16",
+   "attempt": 2,
+   "outcome": "written",
+   "title": "Rent Hike Battles: Enugu's 15% Cap vs. Lagos Court Fight",
+   "problems": [],
+   "healed": [
+    "beat 2 dropped: trigger 'ripping it open' not spoken in section 1 after word 0",
+    "beat 3 dropped: trigger 'boundaries around what' not spoken in section 1 after word 0",
+    "beat 11 dropped: trigger 'puts a statutory' not spoken in section 3 after word 90"
+   ],
+   "run_id": "49941954033"
   }
  ]
 }
