@@ -1,7 +1,7 @@
 {
- "pulled_at": "2026-12-17T10:15:59+00:00",
+ "pulled_at": "2026-12-17T16:30:16+00:00",
  "days": 14,
- "alerts": 9,
+ "alerts": 10,
  "bills": [
   {
    "slug": "anambra",
@@ -20,23 +20,31 @@
    "verified": "2026-11-03",
    "stage": "executive bill announced 26 October 2026; four-week pledge",
    "signal": "passed",
-   "alerts": 2,
+   "alerts": 3,
    "items": [
     {
      "title": "Rent bill: Analysts warn Enugu govt of legal overreach, housing crunch",
      "source": "Bing News",
-     "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b23b661e06149a89469a78c1689be84&url=https%3a%2f%2fwww.msn.com%2fen-xl%2fafrica%2fnigeria%2frent-bill-analysts-warn-enugu-govt-of-legal-overreach-housing-crunch%2far-AA2jBcXV&c=5862032303218624234&mkt=en-us",
+     "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b240e1aba0f43f498081fdb92887708&url=https%3a%2f%2fwww.msn.com%2fen-xl%2fafrica%2fnigeria%2frent-bill-analysts-warn-enugu-govt-of-legal-overreach-housing-crunch%2far-AA2jBcXV&c=5862032303218624234&mkt=en-us",
      "published": "2026-12-15T04:01:57+00:00",
      "signal": "passed",
-     "first_seen": "2026-12-17T10:15:59+00:00"
+     "first_seen": "2026-12-17T16:30:16+00:00"
     },
     {
      "title": "Rent bill: Analysts warn Enugu govt of legal overreach, housing crunch",
      "source": "Bing News",
-     "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b23b661badb4d098de091abdffb85fd&url=https%3a%2f%2fwww.msn.com%2fen-xl%2fafrica%2fnigeria%2frent-bill-analysts-warn-enugu-govt-of-legal-overreach-housing-crunch%2far-AA2jBcXV&c=5862032303218624234&mkt=en-us",
+     "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b240e1a68db45b69d2d2e1df711e445&url=https%3a%2f%2fwww.msn.com%2fen-xl%2fafrica%2fnigeria%2frent-bill-analysts-warn-enugu-govt-of-legal-overreach-housing-crunch%2far-AA2jBcXV&c=5862032303218624234&mkt=en-us",
      "published": "2026-12-15T04:01:57+00:00",
      "signal": "passed",
-     "first_seen": "2026-12-17T10:15:59+00:00"
+     "first_seen": "2026-12-17T16:30:16+00:00"
+    },
+    {
+     "title": "LEADS Foundation Urges Enugu Governor Mbah to Sign Amended Landlord and Tenancy Bill",
+     "source": "The Trumpet Newspaper",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYVZPSE04SW9fVnpHTkI1XzB1a3FFNVFTSUcydHpXODZzbzBLalhCdEFIcFZLSm5XM3VjUTM1ZHZOemN3RVRLR2ZqOEx0RWQwQTdZQmxIeElGenM3a0c1Q29NTzhGbFdoV2VvZVV1YjNhMFppRW9OM0UxaVhBdi1MNmNIajVQbDFyOWtHdzhYZVhROUFlRjBCb0RycGhvLVB2bVppbUYyMFh3OFk?oc=5",
+     "published": "2026-12-11T09:32:27+00:00",
+     "signal": "passed",
+     "first_seen": "2026-12-17T16:30:16+00:00"
     },
     {
      "title": "Enugu Rent Bill: Experts Caution Against Four-Year Rent Freeze",
@@ -45,6 +53,14 @@
      "published": "2026-12-16T09:22:56+00:00",
      "signal": "mention",
      "first_seen": "2026-12-17T10:15:59+00:00"
+    },
+    {
+     "title": "Rent bill: Analysts warn Enugu govt of legal overreach, housing crunch",
+     "source": "Tribune Online",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRnh1QXNNZFpqMV9GRjN2eWxYTXByYk8yOFExMFRnS1YtcDUwY2paeVRjQllvOGRZQkhERnM2Vi1KVXhQa20zTk5XSTJCcURiWlhrX3NFZk5fYjl6cUQyb2VaZndqbGlwNjBITmZtU1VZeFE5MFdlTldFYXNKbDdzNnN5a2hqRnowLUl0RVJ4WXVLRnFZcXRKVkhfelBUdw?oc=5",
+     "published": "2026-12-15T08:23:34+00:00",
+     "signal": "mention",
+     "first_seen": "2026-12-17T16:30:16+00:00"
     }
    ]
   },
@@ -60,18 +76,18 @@
     {
      "title": "Rental crisis: Mixed reactions as Sanwo-Olu prepares to sign tenancy bill",
      "source": "Bing News",
-     "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b23b662ca1b49d6a7b60c62d167e571&url=https%3a%2f%2fwww.vanguardngr.com%2f2026%2f12%2frental-crisis-mixed-reactions-as-sanwo-olu-prepares-to-sign-tenancy-bill%2f&c=10637687657373520447&mkt=en-us",
+     "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b240e1b959f43b4a931cab6b4305b45&url=https%3a%2f%2fwww.vanguardngr.com%2f2026%2f12%2frental-crisis-mixed-reactions-as-sanwo-olu-prepares-to-sign-tenancy-bill%2f&c=10637687657373520447&mkt=en-us",
      "published": "2026-12-07T11:00:00+00:00",
      "signal": "passed",
-     "first_seen": "2026-12-17T10:15:59+00:00"
+     "first_seen": "2026-12-17T16:30:16+00:00"
     },
     {
      "title": "Rental crisis: Mixed reactions as Sanwo-Olu prepares to sign tenancy bill",
      "source": "Bing News",
-     "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b23b663e7c440ad857ac808feeb5d75&url=https%3a%2f%2fwww.vanguardngr.com%2f2026%2f12%2frental-crisis-mixed-reactions-as-sanwo-olu-prepares-to-sign-tenancy-bill%2f&c=10637687657373520447&mkt=en-us",
+     "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b240e1c26fd44bdb8fb78c2d70d0f56&url=https%3a%2f%2fwww.vanguardngr.com%2f2026%2f12%2frental-crisis-mixed-reactions-as-sanwo-olu-prepares-to-sign-tenancy-bill%2f&c=10637687657373520447&mkt=en-us",
      "published": "2026-12-07T11:00:00+00:00",
      "signal": "passed",
-     "first_seen": "2026-12-17T10:15:59+00:00"
+     "first_seen": "2026-12-17T16:30:16+00:00"
     },
     {
      "title": "Lagos passes new Tenancy Bill: How it affects tenants, landlords, agents",
@@ -100,26 +116,26 @@
     {
      "title": "Tenants, landlords: What Lagos' new tenancy bill means for you",
      "source": "Bing News",
-     "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b23b662ca1b49d6a7b60c62d167e571&url=https%3a%2f%2fwww.msn.com%2fen-xl%2fafrica%2fnigeria%2ftenants-landlords-what-lagos-new-tenancy-bill-means-for-you%2far-AA2iUTS8&c=13856203585084614076&mkt=en-us",
+     "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b240e1b959f43b4a931cab6b4305b45&url=https%3a%2f%2fwww.msn.com%2fen-xl%2fafrica%2fnigeria%2ftenants-landlords-what-lagos-new-tenancy-bill-means-for-you%2far-AA2iUTS8&c=13856203585084614076&mkt=en-us",
      "published": "2026-12-05T00:41:55+00:00",
      "signal": "passed",
-     "first_seen": "2026-12-17T10:15:59+00:00"
+     "first_seen": "2026-12-17T16:30:16+00:00"
     },
     {
      "title": "Tenants, landlords: What Lagos' new tenancy bill means for you",
      "source": "Bing News",
-     "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b23b663e7c440ad857ac808feeb5d75&url=https%3a%2f%2fwww.msn.com%2fen-xl%2fafrica%2fnigeria%2ftenants-landlords-what-lagos-new-tenancy-bill-means-for-you%2far-AA2iUTS8&c=13856203585084614076&mkt=en-us",
+     "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b240e1c26fd44bdb8fb78c2d70d0f56&url=https%3a%2f%2fwww.msn.com%2fen-xl%2fafrica%2fnigeria%2ftenants-landlords-what-lagos-new-tenancy-bill-means-for-you%2far-AA2iUTS8&c=13856203585084614076&mkt=en-us",
      "published": "2026-12-05T00:41:55+00:00",
      "signal": "passed",
-     "first_seen": "2026-12-17T10:15:59+00:00"
+     "first_seen": "2026-12-17T16:30:16+00:00"
     },
     {
-     "title": "New Lagos tenancy bill: What the law says about tenants, landlords and agents",
-     "source": "Bing News",
-     "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b23b662ca1b49d6a7b60c62d167e571&url=https%3a%2f%2fwww.msn.com%2fen-xl%2fafrica%2fnigeria%2fnew-lagos-tenancy-bill-what-the-law-says-about-tenants-landlords-and-agents%2far-AA2iXjwm&c=18256707599263428453&mkt=en-us",
-     "published": "2026-12-06T01:45:27+00:00",
+     "title": "183% Lagos rent rise is Ikate only, report shows",
+     "source": "TheRadar",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPOVlRRFZIb1hPZXlaNHNnSG56VFF5V3pHN1I2Y3FJczVQUjI2Y3k0SDJhMjd1LUVlenlHcVk5Qzg4RzNvUDhhNWs5aVBMa1U2S2llei0xSXVSVjZ1cWpXdzBQYTZ2QXlpWFJhYWlXdTZ3TjVPLVlRZU5QUWczVURSMmdBM21rTkktcmpRRFlBc1FTSWlDaTBzSDFtUUFIdk9PV0dsNDlkNlM3SkhHREFLbFR5Q0M2eTlvXzhPV0ExTGI?oc=5",
+     "published": "2026-12-14T16:05:11+00:00",
      "signal": "mention",
-     "first_seen": "2026-12-17T10:15:59+00:00"
+     "first_seen": "2026-12-17T16:30:16+00:00"
     }
    ]
   },
@@ -275,21 +291,31 @@
     "lagos": "passed",
     "abuja": "quiet"
    }
+  },
+  {
+   "recorded_at": "2026-12-17T16:30:16+00:00",
+   "alerts": 10,
+   "signals": {
+    "anambra": "quiet",
+    "enugu": "passed",
+    "lagos": "passed",
+    "abuja": "quiet"
+   }
   }
  ],
  "sources": [
   "anambra/Anambra rent and tenancy law S: Google News: 8 item(s), 0 in window",
-  "anambra/Anambra rent and tenancy law S: Bing News: 2 item(s), 0 in window",
-  "anambra/Anambra House of Assembly tena: Google News: unreachable (HTTPError)",
+  "anambra/Anambra rent and tenancy law S: Bing News: 1 item(s), 0 in window",
+  "anambra/Anambra House of Assembly tena: Google News: 38 item(s), 1 in window",
   "anambra/Anambra House of Assembly tena: Bing News: 0 item(s), 0 in window",
-  "enugu/Enugu landlord and tenant amen: Google News: unreachable (HTTPError)",
+  "enugu/Enugu landlord and tenant amen: Google News: 38 item(s), 2 in window",
   "enugu/Enugu landlord and tenant amen: Bing News: 4 item(s), 1 in window",
-  "enugu/Enugu House of Assembly tenanc: Google News: 21 item(s), 1 in window",
+  "enugu/Enugu House of Assembly tenanc: Google News: 22 item(s), 2 in window",
   "enugu/Enugu House of Assembly tenanc: Bing News: 4 item(s), 1 in window",
-  "lagos/Lagos Tenancy and Recovery of : Google News: 46 item(s), 4 in window",
+  "lagos/Lagos Tenancy and Recovery of : Google News: 47 item(s), 4 in window",
   "lagos/Lagos Tenancy and Recovery of : Bing News: 6 item(s), 3 in window",
-  "lagos/Lagos tenancy bill House of As: Google News: unreachable (HTTPError)",
-  "lagos/Lagos tenancy bill House of As: Bing News: 3 item(s), 3 in window",
+  "lagos/Lagos tenancy bill House of As: Google News: 56 item(s), 6 in window",
+  "lagos/Lagos tenancy bill House of As: Bing News: 4 item(s), 4 in window",
   "abuja/HB.2839 advance rent bill FCT: Google News: 10 item(s), 0 in window",
   "abuja/HB.2839 advance rent bill FCT: Bing News: 3 item(s), 0 in window",
   "abuja/Abuja advance rent bill House : Google News: 24 item(s), 0 in window",
