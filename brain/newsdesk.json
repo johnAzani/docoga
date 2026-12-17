@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-17T00:31:04+00:00",
+ "fetched": "2026-12-17T06:22:06+00:00",
  "sources": [
   "Punch: 30 stories",
   "Vanguard: 20 stories",
@@ -9,5 +9,17 @@
   "The Guardian Nigeria: unreachable (HTTP Error 403: Forbidden)",
   "Nairametrics: 20 stories"
  ],
- "items": []
+ "items": [
+  {
+   "title": "Nigeria’s current account surplus falls 44% to $4.1bn",
+   "link": "https://www.vanguardngr.com/2026/12/nigerias-current-account-surplus-falls-44-to-4-1bn/",
+   "published": "2026-12-17T05:35:23+00:00",
+   "source": "Vanguard",
+   "score": 6,
+   "matched": [
+    "rent"
+   ],
+   "summary": "Nigeria recorded a sharp decline in its current account surplus in the third quarter of 2026 (Q3’26) at $4.08bn, down 44% from $7.36bn in second quarter The post Nigeria’s current account surplus fall"
+  }
+ ]
 }
