@@ -1,0 +1,73 @@
+{
+ "version": 1,
+ "status": "approved",
+ "date": "2026-12-20",
+ "generated_at": "2026-12-18T01:32:53+01:00",
+ "theme": "kano-no-rent-control-agreement-governs",
+ "post_type": "engagement",
+ "hook_type": "CLAIM",
+ "state": "kano",
+ "claims": [
+  {
+   "text": "In Kano State, there is no rent-control statute and no statutory cap on advance rent.",
+   "fact_id": "kano:advance_rent:1"
+  },
+  {
+   "text": "With no statutory rent tribunal in Kano, the tenancy agreement governs your tenancy.",
+   "fact_id": "kano:verified_negative:3"
+  }
+ ],
+ "recalled": [],
+ "post": {
+  "headline": "No statute caps your rent in Kano State",
+  "lines": [
+   "In Kano State, there is no rent-control statute and no statutory cap on advance rent.",
+   "With no statutory rent tribunal in Kano, the tenancy agreement governs your tenancy.",
+   "Whatever terms you do not write down and sign do not exist in law.",
+   "Do you sign a formal tenancy agreement for your property in Kano?"
+  ],
+  "cta": "Tell us below: do you have a signed agreement?",
+  "hashtags": [
+   "#DocOga",
+   "#KanoRent",
+   "#NigerianLandlords",
+   "#PropertyNigeria"
+  ]
+ },
+ "threads": {
+  "text": "In Kano State, there is no statutory rent control or cap on advance rent. Without a rent tribunal, your tenancy agreement is your only protection. Did you sign a written agreement this year?",
+  "hashtags": [
+   "#DocOga",
+   "#Kano"
+  ],
+  "topic": "Tenant Rights Nigeria",
+  "poll": {
+   "option_a": "Yes, fully signed",
+   "option_b": "No agreement at all",
+   "option_c": "Only verbal terms",
+   "option_d": "Agent form only"
+  },
+  "evening": "In Kano, no statute caps advance rent or sets rent tribunals. Your written agreement is your only shield."
+ },
+ "visual": {
+  "kicker": "Kano property rules",
+  "layout": "poster",
+  "big": "",
+  "plate": "keys wooden door"
+ },
+ "short": null,
+ "why": "Sunday engagement post targeting landlord Okafor in Kano, applying the required CLAIM hook archetype to highlight that the tenancy agreement governs entirely in the absence of a Kano rent-control statute.",
+ "tool": "tenancy-agreement",
+ "tool_routed": false,
+ "reader": "okafor",
+ "news_hook": null,
+ "quiz": null,
+ "gates": [
+  "citation",
+  "verification",
+  "lint",
+  "repetition",
+  "shape"
+ ],
+ "note": ""
+}

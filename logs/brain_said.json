@@ -930,5 +930,24 @@
   "tool": "rent-review",
   "tool_routed": true,
   "news_hook": null
+ },
+ {
+  "date": "2026-12-20",
+  "theme": "kano-no-rent-control-agreement-governs",
+  "headline": "No statute caps your rent in Kano State",
+  "post_type": "engagement",
+  "hook_type": "CLAIM",
+  "state": "kano",
+  "fact_ids": [
+   "kano:advance_rent:1",
+   "kano:verified_negative:3"
+  ],
+  "recalled": 0,
+  "plate": "keys wooden door",
+  "short": false,
+  "reader": "okafor",
+  "tool": "tenancy-agreement",
+  "tool_routed": false,
+  "news_hook": null
  }
 ]

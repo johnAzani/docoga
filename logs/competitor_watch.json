@@ -1,20 +1,27 @@
 {
- "pulled_at": "2026-12-17T06:22:06+00:00",
+ "pulled_at": "2026-12-18T00:31:02+00:00",
  "days": 14,
  "items": [
+  {
+   "competitor": "NigeriaBuildingCost — tenancy agreement generator",
+   "kind": "tool",
+   "title": "Rent receipt template nigeria",
+   "link": "https://nigeriabuildingcost.ng/sample-downloads/rent-receipt-template-nigeria",
+   "published": "2026-12-17T11:14:48+00:00"
+  },
+  {
+   "competitor": "NigeriaBuildingCost — tenancy agreement generator",
+   "kind": "tool",
+   "title": "Land purchase receipt template",
+   "link": "https://nigeriabuildingcost.ng/sample-downloads/land-purchase-receipt-template",
+   "published": "2026-12-17T09:32:36+00:00"
+  },
   {
    "competitor": "SabiLaw Solutions",
    "kind": "tool",
    "title": "Dire v. Onyejido, INEC & Labour Party (2026) (Court Dismisses Labour Party Primary Suit as Statute Barred)",
    "link": "https://sabilaw.org/dire-v-onyejido/",
    "published": "2026-12-16T05:11:03+00:00"
-  },
-  {
-   "competitor": "NigeriaBuildingCost — tenancy agreement generator",
-   "kind": "tool",
-   "title": "Rent receipt template nigeria",
-   "link": "https://nigeriabuildingcost.ng/sample-downloads/rent-receipt-template-nigeria",
-   "published": "2026-12-14T12:33:05+00:00"
   },
   {
    "competitor": "Mushrooms.ng blog",
@@ -36,13 +43,6 @@
    "title": "Sample tenancy agreement nigeria",
    "link": "https://nigeriabuildingcost.ng/sample-downloads/sample-tenancy-agreement-nigeria",
    "published": "2026-12-10T16:18:06+00:00"
-  },
-  {
-   "competitor": "NigeriaBuildingCost — tenancy agreement generator",
-   "kind": "tool",
-   "title": "Land purchase receipt template",
-   "link": "https://nigeriabuildingcost.ng/sample-downloads/land-purchase-receipt-template",
-   "published": "2026-12-09T16:47:59+00:00"
   },
   {
    "competitor": "Mushrooms.ng blog",
@@ -67,7 +67,7 @@
   }
  ],
  "sources": [
-  "https://nigeriabuildingcost.ng/sitemap.xml: 63 changed page(s)",
+  "https://nigeriabuildingcost.ng/sitemap.xml: 61 changed page(s)",
   "https://www.wonder.legal/ng/sitemap.xml: 0 changed page(s)",
   "https://diylaw.ng/sitemap.xml: 0 changed page(s)",
   "https://sabilaw.org/feed/: 4 fresh post(s)",
@@ -75,9 +75,9 @@
   "https://rently.ng/sitemap.xml: 0 changed page(s)",
   "https://homz.ng/sitemap.xml: 0 changed page(s)",
   "https://mushrooms.ng/sitemap.xml: 9 changed page(s)",
-  "https://lexpraxisng.com/feed/: 3 fresh post(s)",
+  "https://lexpraxisng.com/feed/: 2 fresh post(s)",
   "https://olamideoyetayolegal.com/feed/: 1 fresh post(s)",
-  "https://www.youtube.com/feeds/videos.xml?channel_id=UCa158r8OZoEia4z2DhPg2LA: unreachable (HTTP Error 503: Service Unavailable)"
+  "https://www.youtube.com/feeds/videos.xml?channel_id=UCa158r8OZoEia4z2DhPg2LA: 5 fresh post(s)"
  ],
  "unwatchable": [
   "@legalfriendng — Real Estate Lawyer (TikTok)",
