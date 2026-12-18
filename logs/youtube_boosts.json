@@ -943,5 +943,26 @@
     },
     "series_playlist_id": "",
     "series_item_id": ""
+  },
+  {
+    "video_id": "o5tYJNu5cec",
+    "kind": "short",
+    "title": "Renewal without a fight",
+    "date": "2026-12-18",
+    "comment_text": "Full episode (free, 9 minutes): Rent Receipts: Lagos's Law vs. Abuja's Practice (Deep-Dive 10) — https://www.youtube.com/watch?v=aRH2fZ3RIgI\nPart 5 of 5 · Tenancy agreement.\nPart 2: https://youtube.com/shorts/eX3mqC5181E\nPart 3: https://youtube.com/shorts/NqMjtjwjias\n\nWhich of these do you already do — and which one have you been skipping? Tell me below 👇\n\nFree receipt, tenancy agreement and notice templates (no sign-up): https://docoga.com.ng/?s=yt",
+    "comment_id": "",
+    "playlist_id": "",
+    "playlist_item_id": "",
+    "planned_at": "2026-12-18T17:15:52+00:00",
+    "notes": [],
+    "series": {
+      "slug": "tenancy-agreement",
+      "name": "Tenancy agreement",
+      "part": 5,
+      "total": 5,
+      "week_start": "2026-12-14"
+    },
+    "series_playlist_id": "",
+    "series_item_id": ""
   }
 ]

@@ -1,19 +1,6 @@
 {
   "history": [
     {
-      "date": "2026-11-24",
-      "video_id": "wFThwwcUjdk",
-      "title": "Renting through an agent in Nigeria: pay the wrong agent, lose the flat (part 2 of 5) #Shorts",
-      "url": "https://docoga-pass.johnazani.workers.dev/m/sbNYJZcwWFN6oHC4qtc44rVXlA9H9zVg.mp4",
-      "name": "sbNYJZcwWFN6oHC4qtc44rVXlA9H9zVg",
-      "bytes": 45501700,
-      "hosted_at": "2026-11-24T17:17:12+00:00",
-      "expires_at": "2026-11-25T23:17:12+00:00",
-      "run_id": "45443678216",
-      "series": "Part 2 of 5 · Agent and landlord",
-      "series_topic": "Agent and landlord"
-    },
-    {
       "date": "2026-11-25",
       "video_id": "VHIFvOE0bHk",
       "title": "Pay three months advance rent. Not two years (part 3 of 5) #Shorts",
@@ -181,19 +168,32 @@
       "run_id": "49853389164",
       "series": "Part 3 of 5 · Tenancy agreement",
       "series_topic": "Tenancy agreement"
+    },
+    {
+      "date": "2026-12-18",
+      "video_id": "o5tYJNu5cec",
+      "title": "Renewal without a fight (part 5 of 5) #Shorts",
+      "url": "https://docoga-pass.johnazani.workers.dev/m/p9wzlq3ik0Yc3wpQAeLJyz32layEwyQ8.mp4",
+      "name": "p9wzlq3ik0Yc3wpQAeLJyz32layEwyQ8",
+      "bytes": 47841564,
+      "hosted_at": "2026-12-18T17:16:55+00:00",
+      "expires_at": "2026-12-19T23:16:55+00:00",
+      "run_id": "50344397578",
+      "series": "Part 5 of 5 · Tenancy agreement",
+      "series_topic": "Tenancy agreement"
     }
   ],
   "latest": {
-    "date": "2026-12-16",
-    "video_id": "NqMjtjwjias",
-    "title": "Clauses the law overrides (part 3 of 5) #Shorts",
-    "url": "https://docoga-pass.johnazani.workers.dev/m/_ZLugJQq2ruNckwaFcWGF4hOGWoCaNUZ.mp4",
-    "name": "_ZLugJQq2ruNckwaFcWGF4hOGWoCaNUZ",
-    "bytes": 37362158,
-    "hosted_at": "2026-12-16T17:14:11+00:00",
-    "expires_at": "2026-12-17T23:14:11+00:00",
-    "run_id": "49853389164",
-    "series": "Part 3 of 5 · Tenancy agreement",
+    "date": "2026-12-18",
+    "video_id": "o5tYJNu5cec",
+    "title": "Renewal without a fight (part 5 of 5) #Shorts",
+    "url": "https://docoga-pass.johnazani.workers.dev/m/p9wzlq3ik0Yc3wpQAeLJyz32layEwyQ8.mp4",
+    "name": "p9wzlq3ik0Yc3wpQAeLJyz32layEwyQ8",
+    "bytes": 47841564,
+    "hosted_at": "2026-12-18T17:16:55+00:00",
+    "expires_at": "2026-12-19T23:16:55+00:00",
+    "run_id": "50344397578",
+    "series": "Part 5 of 5 · Tenancy agreement",
     "series_topic": "Tenancy agreement"
   }
 }
