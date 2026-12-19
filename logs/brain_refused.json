@@ -1,6 +1,15 @@
 [
  {
   "date": "2026-12-21",
+  "at": "2026-12-19T06:36:50+01:00",
+  "short_day": true,
+  "state": "abuja",
+  "problems": [
+   "a cited post names the section number (e.g. s.5) in its copy"
+  ]
+ },
+ {
+  "date": "2026-12-21",
   "at": "2026-12-19T01:33:21+01:00",
   "short_day": true,
   "state": "abuja",
@@ -383,15 +392,6 @@
  {
   "date": "2026-11-26",
   "at": "2026-11-26T09:47:52+01:00",
-  "short_day": true,
-  "state": "edo",
-  "problems": [
-   "fact id typed into the copy: edo:premium:1 — ids live only in `claims`, never in words a reader sees"
-  ]
- },
- {
-  "date": "2026-11-26",
-  "at": "2026-11-26T01:32:28+01:00",
   "short_day": true,
   "state": "edo",
   "problems": [
