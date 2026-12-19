@@ -1,5 +1,14 @@
 [
  {
+  "date": "2026-12-21",
+  "at": "2026-12-19T01:33:21+01:00",
+  "short_day": true,
+  "state": "abuja",
+  "problems": [
+   "short.tips[3].text: 1-5 words, <= 30 characters"
+  ]
+ },
+ {
   "date": "2026-12-14",
   "at": "2026-12-14T15:45:38+01:00",
   "short_day": true,
@@ -386,18 +395,6 @@
   "short_day": true,
   "state": "edo",
   "problems": [
-   "fact id typed into the copy: edo:premium:1 — ids live only in `claims`, never in words a reader sees"
-  ]
- },
- {
-  "date": "2026-11-26",
-  "at": "2026-11-25T09:59:18+01:00",
-  "short_day": true,
-  "state": "edo",
-  "problems": [
-   "short.title: 1-64 characters",
-   "short.tips[4].say: no link — the end card carries it",
-   "short: hook_say + says total 174 words; at most 160 (the Reel must stay under 90 s)",
    "fact id typed into the copy: edo:premium:1 — ids live only in `claims`, never in words a reader sees"
   ]
  }

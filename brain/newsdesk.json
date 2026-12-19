@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-18T05:44:47+00:00",
+ "fetched": "2026-12-19T00:31:06+00:00",
  "sources": [
   "Punch: 30 stories",
   "Vanguard: 20 stories",
@@ -9,18 +9,5 @@
   "The Guardian Nigeria: unreachable (HTTP Error 403: Forbidden)",
   "Nairametrics: 20 stories"
  ],
- "items": [
-  {
-   "title": "Indigenous languages fading as parents favour English, stakeholders warn",
-   "link": "https://punchng.com/indigenous-languages-fading-as-parents-favour-english-stakeholders-warn/?utm_source=rss.punchng.com&utm_medium=web",
-   "published": "2026-12-18T03:14:04+00:00",
-   "source": "Punch",
-   "score": 12,
-   "matched": [
-    "rent",
-    "rents"
-   ],
-   "summary": "Stakeholders warn indigenous languages are fading as Nigerian parents favour English, urging curriculum reforms, teacher investment and use of mother tongu Read More: https://punchng.com/indigenous-la"
-  }
- ]
+ "items": []
 }
