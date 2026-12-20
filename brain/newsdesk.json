@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-19T05:35:42+00:00",
+ "fetched": "2026-12-20T00:30:57+00:00",
  "sources": [
   "Punch: 30 stories",
   "Vanguard: 20 stories",
@@ -9,18 +9,5 @@
   "The Guardian Nigeria: unreachable (HTTP Error 403: Forbidden)",
   "Nairametrics: 20 stories"
  ],
- "items": [
-  {
-   "title": "Newborn nearly dies after parents reject vitamin K injection over influencer’s claims",
-   "link": "https://punchng.com/newborn-nearly-dies-after-parents-reject-vitamin-k-injection-over-influencers-claims/?utm_source=rss.punchng.com&utm_medium=web",
-   "published": "2026-12-19T06:18:38+00:00",
-   "source": "Punch",
-   "score": 12,
-   "matched": [
-    "rent",
-    "rents"
-   ],
-   "summary": "A US newborn suffered brain bleeding after his parents declined the routine vitamin K injection following an influencer’s post, ProPublica reports. Read More: https://punchng.com/newborn-nearly-dies-a"
-  }
- ]
+ "items": []
 }
