@@ -1,5 +1,5 @@
 {
- "pulled_at": "2026-12-20T05:29:20+00:00",
+ "pulled_at": "2026-12-21T00:31:48+00:00",
  "items": [],
  "answered": [
   {
@@ -69,11 +69,22 @@
    "kind": "answer_page",
    "state_slug": "abuja",
    "topic": "protections"
+  },
+  {
+   "date": "2026-12-21",
+   "url": "https://docoga.com.ng/guides/tenant-protections-under-the-tenancy-law-of-cross-river",
+   "title": "Tenant Protections Under The Tenancy Law Of Cross River",
+   "kind": "answer_page",
+   "state_slug": "cross-river",
+   "topic": "protections"
   }
  ],
- "sources": [
-  "Nairaland Properties: 66",
-  "Nairaland Family: 61",
-  "Nairaland Politics: 59"
+ "sources": [],
+ "answer_log": [
+  {
+   "at": "2026-12-21T00:35:40+00:00",
+   "outcome": "drafted",
+   "reason": "https://docoga.com.ng/guides/tenant-protections-under-the-tenancy-law-of-cross-river"
+  }
  ]
 }

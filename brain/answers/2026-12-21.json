@@ -1,0 +1,52 @@
+{
+ "version": 1,
+ "status": "approved",
+ "source": "listening",
+ "kind": "answer_page",
+ "date": "2026-12-21",
+ "theme": "tenant-protections-under-the-tenancy-law-of-cross-river",
+ "state": "cross-river",
+ "tool": "tenant-rights",
+ "topic": "protections",
+ "post": {
+  "headline": "Tenant Protections Under The Tenancy Law Of Cross River",
+  "lines": [
+   "Landlord and tenant matters can sometimes bring plenty stress, especially when you are not sure of your rights under the law in Cross River. Knowing what the law says helps you stand your ground and keeps everyone playing by the rules.",
+   "1. If a tenant applies to the court, any quit notice served afterwards is of no effect, and no notice may be given before the court makes a decision [s.21].",
+   "2. The law voids any agreements that try to stop a tenant from exercising their legal rights [s.22].",
+   "3. There are specific offences and penalties stated in the law, including punishments for unlawful eviction [s.43].",
+   "4. Judgment in court must be delivered not later than two months from the date of service of the hearing notices, which is a very fast statutory deadline [s.52].",
+   "5. Schedule 2 of the law remains subject to periodic review [s.53].",
+   "Keep your rent receipts safe and write down dates when issues come up."
+  ]
+ },
+ "quiz": {
+  "question": "What are my rights and protections as a tenant under the Cross River tenancy law?",
+  "explanation": "Cross River tenants enjoy legal safeguards against unlawful eviction, restricted contract terms, and court delays [s.21]."
+ },
+ "claims": [
+  {
+   "text": "If a tenant applies to the court, any quit notice served afterwards is of no effect, and no notice may be given before the court makes a decision [s.21].",
+   "fact_id": "cross-river:protections:1"
+  },
+  {
+   "text": "The law voids any agreements that try to stop a tenant from exercising their legal rights [s.22].",
+   "fact_id": "cross-river:protections:2"
+  },
+  {
+   "text": "There are specific offences and penalties stated in the law, including punishments for unlawful eviction [s.43].",
+   "fact_id": "cross-river:protections:3"
+  },
+  {
+   "text": "Judgment in court must be delivered not later than two months from the date of service of the hearing notices, which is a very fast statutory deadline [s.52].",
+   "fact_id": "cross-river:protections:4"
+  },
+  {
+   "text": "Schedule 2 of the law remains subject to periodic review [s.53].",
+   "fact_id": "cross-river:protections:5"
+  }
+ ],
+ "why": "Tenants in Cross River need to know their exact legal protections to prevent landlord abuse.",
+ "asked": "",
+ "url": "https://docoga.com.ng/guides/tenant-protections-under-the-tenancy-law-of-cross-river"
+}

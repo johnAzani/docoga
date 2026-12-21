@@ -1,4 +1,4 @@
-# What the numbers said — written 2026-12-15 by tools/brain.py feedback
+# What the numbers said — written 2026-12-21 by tools/brain.py feedback
 
 ## Scorecard 2026-W51 (taken 2026-12-14 23:21)
 
@@ -84,19 +84,20 @@ Threads engagement by posting hour (WAT): 20:00 → 3.0, 13:00 → 0.6, 7:00 →
 - last brain improvement: 2026-11-12 (32 day(s) ago) — **The brief names the right page, or none.** Read back: the first page brief (the — ⚠️ past 14 days: the brain is owed an improvement
 
 ### Competitor watch — the field this week (🔒 docs/DOMINANCE.md)
-- last deep research: 2026-11-16 (28 day(s) ago) — **Dive: the sentinel's false alarm, the FCT bill's true stage, and the week's ⚠️ past 14 days — a new dive is owed
-- field map verified: 2026-11-07 (37 day(s) ago)
-- field pulled 2026-12-14: 8 item(s) from 2 competitor(s); not watchable at ₦0: @legalfriendng — Real Estate Lawyer (TikTok), @talk360law — KING, ESQ. (TikTok), @theonlybusayoadesanya (TikTok)
-- NigeriaBuildingCost — tenancy agreement generator — Rent receipt template nigeria; Joint venture development agreement template; Sample tenancy agreement nigeria
-- Mushrooms.ng blog — Student housing ui ibadan guide; Student housing unilag yaba guide; Lagos rent prices 2026
-- ⚔️ collision: NigeriaBuildingCost — tenancy agreement generator — "Rent receipt template nigeria" (2026-12-14) ↔ /rent-receipt-format-nigeria (ours, published 2026-11-16) → the brain is told to point there
+- last deep research: 2026-11-16 (35 day(s) ago) — **Dive: the sentinel's false alarm, the FCT bill's true stage, and the week's ⚠️ past 14 days — a new dive is owed
+- field map verified: 2026-11-07 (44 day(s) ago)
+- field pulled 2026-12-21: 8 item(s) from 3 competitor(s); not watchable at ₦0: @legalfriendng — Real Estate Lawyer (TikTok), @talk360law — KING, ESQ. (TikTok), @theonlybusayoadesanya (TikTok)
+- NigeriaBuildingCost — tenancy agreement generator — Rent receipt template nigeria; Land purchase receipt template; Joint venture development agreement template
+- Mushrooms.ng blog — Lagos tenancy bill 2026 explained; Student housing ui ibadan guide; Student housing unilag yaba guide
+- SabiLaw Solutions — Dire v. Onyejido, INEC & Labour Party (2026) (Court Dismisses Labour P
+- ⚔️ collision: NigeriaBuildingCost — tenancy agreement generator — "Rent receipt template nigeria" (2026-12-17) ↔ /rent-receipt-format-nigeria (ours, published 2026-11-16) → the brain is told to point there
 - ⚔️ collision: NigeriaBuildingCost — tenancy agreement generator — "Sample tenancy agreement nigeria" (2026-12-10) ↔ /tenancy-agreement-sample-nigeria (ours, published 2026-11-03) → the brain is told to point there
+- ◻ uncovered: NigeriaBuildingCost — tenancy agreement generator — "Land purchase receipt template" (2026-12-17) — no DocOga page answers this title; a Growth candidate, not an order
+- ◻ uncovered: SabiLaw Solutions — "Dire v. Onyejido, INEC & Labour Party (2026) (Court Dismisses Labour P" (2026-12-16) — no DocOga page answers this title; a Growth candidate, not an order
+- ◻ uncovered: Mushrooms.ng blog — "Lagos tenancy bill 2026 explained" (2026-12-14) — no DocOga page answers this title; a Growth candidate, not an order
 - ◻ uncovered: NigeriaBuildingCost — tenancy agreement generator — "Joint venture development agreement template" (2026-12-12) — no DocOga page answers this title; a Growth candidate, not an order
-- ◻ uncovered: NigeriaBuildingCost — tenancy agreement generator — "Land purchase receipt template" (2026-12-09) — no DocOga page answers this title; a Growth candidate, not an order
 - ◻ uncovered: Mushrooms.ng blog — "Student housing ui ibadan guide" (2026-12-09) — no DocOga page answers this title; a Growth candidate, not an order
 - ◻ uncovered: Mushrooms.ng blog — "Student housing unilag yaba guide" (2026-12-09) — no DocOga page answers this title; a Growth candidate, not an order
-- ◻ uncovered: Mushrooms.ng blog — "Lagos rent prices 2026" (2026-12-07) — no DocOga page answers this title; a Growth candidate, not an order
-- ◻ uncovered: Mushrooms.ng blog — "Rent financing nigeria 2026" (2026-12-05) — no DocOga page answers this title; a Growth candidate, not an order
 - rival prices: NigeriaBuildingCost — tenancy agreement generator — ₦4,000, ₦500, as mapped
 - rival prices: DIYLaw — ₦5,000, ₦2,000, ₦3,500, as mapped
 - rival prices: SabiLaw Solutions — ₦3,200, as mapped
@@ -130,17 +131,18 @@ Threads engagement by posting hour (WAT): 20:00 → 3.0, 13:00 → 0.6, 7:00 →
 - watching: "Rent financing nigeria 2026" — seen 1× (brief at 2)
 - watching: "Rent loans nigeria banks vs fintechs" — seen 1× (brief at 2)
 - watching: "Lagos rent prices 2026" — seen 1× (brief at 2)
+- watching: "Dire v. Onyejido, INEC & Labour Party (2026) (Court Dismisses Labour P" — seen 1× (brief at 2)
 - declined: "House for rent captions nigeria"; "House for rent captions nigeria"; "Land purchase documents nigeria agreement receipt "
 
 ### Law watch — are the bills on our pages still bills
-- pulled 2026-12-11: 4 bill(s) watched, 8 passage alert(s)
+- pulled 2026-12-17: 4 bill(s) watched, 10 passage alert(s)
 - Anambra — quiet; stage verified 2026-11-03 (announced by the Assembly 26 March 2026 and the Governor 21 June 2026;)
-- Enugu — 🔴 PASSAGE REPORTED — re-verify and rewrite the page; stage verified 2026-11-03 (executive bill announced 26 October 2026; four-week pledge); newest: GBV Prevention: LEAD Foundation Urges Gov. Mbah To Assent To Amended Landlord, T
+- Enugu — 🔴 PASSAGE REPORTED — re-verify and rewrite the page; stage verified 2026-11-03 (executive bill announced 26 October 2026; four-week pledge); newest: Rent bill: Analysts warn Enugu govt of legal overreach, housing crunch
 - Lagos — 🔴 PASSAGE REPORTED — re-verify and rewrite the page; stage verified 2026-11-03 (second reading 10 July 2025; with the House Committee on Housing as at); newest: Rental crisis: Mixed reactions as Sanwo-Olu prepares to sign tenancy bill
-- Abuja (FCT) — quiet; stage verified 2026-11-05 (second reading, House of Representatives, 4 November 2026; next: commi); newest: Rent regulation and housing reality
+- Abuja (FCT) — quiet; stage verified 2026-11-05 (second reading, House of Representatives, 4 November 2026; next: commi)
 
 ### Growth — where the next naira is (🔒 docs/GROWTH.md)
-- ⚠️ the last growth dive is 28 days old (limit 7) — research first, then build
+- ⚠️ the last growth dive is 35 days old (limit 7) — research first, then build
 - money-page share of Google impressions (2026-11-13 → 2026-12-11): 100% (6 of 6) — target 40% ✅
 - zero-click top spots: none in the pull
 - this week's order: no leak in the pull — grow the footprint: a new intent page from the shelf.
@@ -178,8 +180,8 @@ In Lagos, a landl' (3); 'In Cross River, individual tenants cannot lawfully be a
 - Top longform: 'Caution Fee: The Refund War' 6 views; 'The Rent Receipt: The ₦50 Paper That Wins Cases' 5 views; 'Quit Notice in Rivers and Lagos: The Anniversary Trap' 3 views
 
 ## Last 28 days of the brain's own output
-- post types: pidgin ×5, promo ×4, checklist ×4, engagement ×4, state_spotlight ×3, story ×3
-- hooks: QUESTION ×5, STAT ×4, STAKES ×4, STORY ×3, CURIOSITY ×3, HOWTO ×2, CLAIM ×2
-- states: kwara ×4, lagos ×3, rivers ×3, cross-river ×3, edo ×2, anambra ×2, enugu ×2, kano ×2, abuja ×2
+- post types: pidgin ×4, promo ×4, checklist ×4, engagement ×4, story ×3, state_spotlight ×2
+- hooks: STORY ×4, CLAIM ×4, CURIOSITY ×3, STAT ×3, QUESTION ×3, HOWTO ×2, STAKES ×2
+- states: cross-river ×3, kwara ×3, kano ×3, rivers ×3, lagos ×2, anambra ×2, abuja ×2, enugu ×2, edo ×1
 
 Rotate away from the most-used type and hook above; the least-used state is overdue.
