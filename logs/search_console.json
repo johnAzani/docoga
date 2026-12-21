@@ -1,13 +1,13 @@
 {
- "taken_at": "2026-12-14T21:53:31+00:00",
+ "taken_at": "2026-12-21T05:00:52+00:00",
  "site": "https://docoga.com.ng/",
  "window": {
-  "start": "2026-11-13",
-  "end": "2026-12-11",
+  "start": "2026-11-20",
+  "end": "2026-12-18",
   "days": 28
  },
  "clicks": 0,
- "impressions": 6,
+ "impressions": 5,
  "ctr": 0.0,
  "nigeria_clicks": 0,
  "top_queries": [],
@@ -16,8 +16,8 @@
   {
    "page": "https://docoga.com.ng/",
    "clicks": 0,
-   "impressions": 6,
-   "position": 51.3
+   "impressions": 5,
+   "position": 69.4
   }
  ]
 }
