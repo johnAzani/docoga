@@ -1,17 +1,17 @@
 # What the numbers said — written 2026-12-21 by tools/brain.py feedback
 
-## Scorecard 2026-W52 (taken 2026-12-21 05:40)
+## Scorecard 2026-W52 (taken 2026-12-21 13:29)
 
 **Money:** 0 passes / ₦0 this week · 0 passes / ₦0 in 28 days
-**Traffic:** 68 visits to the site this week (Nigeria 27.9%) — facebook 46, direct 19, search 2, x 1
+**Traffic:** 67 visits to the site this week (Nigeria 0.0%) — no referrers yet
 **Sold by channel (28 days):** none tagged yet · checkout taps: direct 2
 **Google (28 days, pulled 2026-12-21):** 0 clicks / 5 impressions, CTR 0.0% — no queries yet
 
 | Channel | Followers | 7-day views | Signal |
 |---|---|---|---|
 | Facebook | 1 | 5 | shares/post 0.0% · comments/post 1.0 · clicks/post 0.0% |
-| Instagram | 12 | 37 | sends+saves per reach 0.0% · per post 0.0% |
-| Threads | 0 | 60 | replies/post 40.0% · reposts/post 0.0% |
+| Instagram | 12 | 35 | sends+saves per reach 0.0% · per post 0.0% |
+| Threads | 0 | 54 | replies/post 40.0% · reposts/post 0.0% |
 | Telegram | 2 | — | members only (Bot API has no views) |
 | YouTube | 49 | 999 total | top Short: Skip the photos. Pay for old damage. |
 
@@ -38,7 +38,7 @@
 | Telegram 1,000 members — channel ads/stars eligibility | 2 | 998 | 0.0% | 54.2 | — | 🔻 behind pace (due 2027-04-30) |
 
 ### Instagram diagnosis — is anyone seeing it?
-- Strangers who saw us this week: 3 (followers: 4) — 42.9% of all reach was recommendation.
+- Strangers who saw us this week: 1 (followers: 4) — 20.0% of all reach was recommendation.
 - Posts shown to nobody (reach 0) this fortnight: 1 of 15.
 - Reels reach 2.4 people per post; text cards and carousels 0.9 — Instagram says it shows majority-text posts less (Ranking Explained, 31 May 2023).
 - Reels hold a viewer 2.0 s on average; 71.0% leave inside 3 seconds — the first 3 seconds decide the second wave.
@@ -46,7 +46,7 @@
 - Profile visits from posts: 0; follows from posts: 0; website taps this week: 0.
 Facebook engagement by posting hour (WAT): 0:00 → 2.0, 1:00 → 2.0, 2:00 → 2.0
 Instagram engagement by posting hour (WAT): 18:00 → 2.0, 19:00 → 2.0, 20:00 → 2.0
-Threads engagement by posting hour (WAT): 20:00 → 3.0, 13:00 → 0.5, 7:00 → 0.0
+Threads engagement by posting hour (WAT): 20:00 → 3.0, 13:00 → 0.86, 7:00 → 0.0
 
 ### What the brain's choices earned (avg engagement score, posts)
 | Dimension | Choice | Avg | n |
@@ -79,7 +79,7 @@ Threads engagement by posting hour (WAT): 20:00 → 3.0, 13:00 → 0.5, 7:00 →
 - answer page this week: yes
 - law shelf: 319 facts across 9 states
 - shelf recall: 2 legal sentence(s) matched to an uncited fact instead of refused (last week 1)
-- lessons it is carrying into every prompt: section_in_copy ×30, short_shape ×18, beats ×9, unknown_fact ×9, not_on_shelf ×5, price ×3
+- lessons it is carrying into every prompt: section_in_copy ×29, short_shape ×17, beats ×9, unknown_fact ×9, not_on_shelf ×7, price ×3
 - shelf gaps (60 days): 8 pair(s) blocked; research targets: abuja:repairs ×3
 - last brain improvement: 2026-11-12 (39 day(s) ago) — **The brief names the right page, or none.** Read back: the first page brief (the — ⚠️ past 14 days: the brain is owed an improvement
 
@@ -151,7 +151,7 @@ Threads engagement by posting hour (WAT): 20:00 → 3.0, 13:00 → 0.5, 7:00 →
 
 ### Orders for the coming week
 - Sends are below 1.5% of reach: lead with STAKES and STAT hooks, put one named-person send line in every post ('send this to the friend renewing in January'), and use the checklist layout twice this week.
-- Instagram reached 7 accounts this week and nobody forwarded a post: the Reel is the only format strangers see — open it on the scene, not the title, and end on the one line a tenant sends to a friend; the text card's first line becomes the hook, the search phrase moves to line two.
+- Instagram reached 5 accounts this week and nobody forwarded a post: the Reel is the only format strangers see — open it on the scene, not the title, and end on the one line a tenant sends to a friend; the text card's first line becomes the hook, the search phrase moves to line two.
 - Threads replies are under 3 per post: every Threads post ends with a question answerable in five words ('which state are you renting in?'); one opinion post this week.
 - Facebook comments are under 2 per post: ask for the reader's state or a yes/no in the last line; a Thursday scenario people will argue with.
 - YouTube subscribers are behind: change the Short hook archetype for two weeks and put a number in the first line; the title must name the loss.
@@ -165,18 +165,19 @@ Threads engagement by posting hour (WAT): 20:00 → 3.0, 13:00 → 0.5, 7:00 →
 - YouTube fan funding is behind pace: 451 to go, 0 a week now, 31.9 a week needed by 2027-03-31 — this week every Youtube post ends with the follow line ('follow for the next rule') and the Reel/Short names the Page by hand.
 - Instagram gifts is behind pace: 988 to go, -30.0% a week now, 53.6 a week needed by 2027-04-30 — this week every Instagram post ends with the follow line ('follow for the next rule') and the Reel/Short names the Page by hand.
 - Telegram Stars is behind pace: 998 to go, 0 a week now, 54.2 a week needed by 2027-04-30 — this week every Telegram post ends with the follow line ('follow for the next rule') and the Reel/Short names the Page by hand.
-- Readers reach the site from Facebook most (46 visits); keep the mix
-- Facebook best this fortnight: '🎬 Deep-Dive 11 (9 minutes): Advance Rent in Lagos and Cross ' (2); '🎬 Deep-Dive 11 (9 minutes): Advance Rent in Lagos and Cross ' (2) — write the next facebook post in that register, on a different theme.
+- Facebook best this fortnight: 'Stop paying ₦50,000 for one agreement.
+
+A lawyer drafts one ' (2); '🎬 Deep-Dive 11 (9 minutes): Advance Rent in Lagos and Cross ' (2) — write the next facebook post in that register, on a different theme.
 - Instagram best this fortnight: 'In Kano State, there is no statutory rent control or cap on ' (2); 'In Rivers State, a yearly tenant gets 6 months notice, and i' (2) — write the next instagram post in that register, on a different theme.
-- Threads best this fortnight: 'In Kano, no statute caps advance rent or sets rent tribunals' (3); 'In Kano State, there is no statutory rent control or cap on ' (3) — write the next threads post in that register, on a different theme.
+- Threads best this fortnight: 'In case you missed it: Advance Rent in Lagos and Cross River' (3); 'In Kano, no statute caps advance rent or sets rent tribunals' (3) — write the next threads post in that register, on a different theme.
 
 ## YouTube (snapshot 2026-12-21): 49 subscribers, 999 views, 60 videos
-- Top short: 'Skip the photos. Pay for old damage.' 212 views; 'Skip the photos. Pay for old damage.' 93 views; 'Sign without asking. Fund the repaint.' 88 views
+- Top short: 'Skip the photos. Pay for old damage.' 213 views; 'Skip the photos. Pay for old damage.' 93 views; 'Sign without asking. Fund the repaint.' 88 views
 - Top longform: 'Caution Fee: The Refund War' 6 views; 'The Rent Receipt: The ₦50 Paper That Wins Cases' 5 views; 'Quit Notice in Rivers and Lagos: The Anniversary Trap' 3 views
 
 ## Last 28 days of the brain's own output
-- post types: pidgin ×4, promo ×4, checklist ×4, engagement ×4, story ×3, state_spotlight ×2
-- hooks: STORY ×4, CLAIM ×4, CURIOSITY ×3, STAT ×3, QUESTION ×3, HOWTO ×2, STAKES ×2
-- states: cross-river ×3, kwara ×3, kano ×3, rivers ×3, lagos ×2, anambra ×2, abuja ×2, enugu ×2, edo ×1
+- post types: pidgin ×5, promo ×4, checklist ×4, engagement ×4, story ×3, state_spotlight ×2
+- hooks: STORY ×4, CLAIM ×4, HOWTO ×3, CURIOSITY ×3, STAT ×3, QUESTION ×3, STAKES ×2
+- states: cross-river ×3, kwara ×3, kano ×3, rivers ×3, lagos ×2, anambra ×2, abuja ×2, edo ×2, enugu ×2
 
 Rotate away from the most-used type and hook above; the least-used state is overdue.
