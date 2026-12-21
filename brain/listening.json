@@ -1,5 +1,5 @@
 {
- "pulled_at": "2026-12-21T00:31:48+00:00",
+ "pulled_at": "2026-12-21T06:02:26+00:00",
  "items": [],
  "answered": [
   {
@@ -79,12 +79,9 @@
    "topic": "protections"
   }
  ],
- "sources": [],
- "answer_log": [
-  {
-   "at": "2026-12-21T00:35:40+00:00",
-   "outcome": "drafted",
-   "reason": "https://docoga.com.ng/guides/tenant-protections-under-the-tenancy-law-of-cross-river"
-  }
+ "sources": [
+  "Nairaland Properties: 64",
+  "Nairaland Family: 60",
+  "Nairaland Politics: 61"
  ]
 }

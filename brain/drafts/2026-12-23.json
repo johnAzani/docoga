@@ -1,0 +1,103 @@
+{
+ "version": 1,
+ "status": "approved",
+ "date": "2026-12-23",
+ "generated_at": "2026-12-21T07:09:06+01:00",
+ "theme": "edo-tribunal-dispute-stops-notice-pidgin",
+ "post_type": "pidgin",
+ "hook_type": "HOWTO",
+ "state": "edo",
+ "claims": [
+  {
+   "text": "For Edo State, once tenant carry genuine dispute go rent tribunal, any quit notice wey landlord serve after dat time no get power.",
+   "fact_id": "edo:security_of_tenancy:1"
+  },
+  {
+   "text": "The law say landlord no fit give another notice reach until tribunal give final decision.",
+   "fact_id": "edo:security_of_tenancy:1"
+  }
+ ],
+ "recalled": [],
+ "post": {
+  "headline": "How to handle landlord quit notice for Edo State",
+  "lines": [
+   "Landlord say make you pack out before Christmas because una get small argument?",
+   "For Edo State, once tenant carry genuine dispute go rent tribunal,",
+   "any quit notice wey landlord serve after dat time no get power.",
+   "The law say landlord no fit give another notice reach until tribunal give final decision.",
+   "December rush no dey cancel your legal right to fair hearing."
+  ],
+  "cta": "Send this to the friend renewing rent in Edo State this December.",
+  "hashtags": [
+   "#DocOga",
+   "#EdoState",
+   "#TenantRights",
+   "#BeninCity"
+  ]
+ },
+ "threads": {
+  "text": "Landlord wan rush push you comot house before Christmas for Edo State? The law protect you once genuine dispute dey rent tribunal. Any quit notice served after you file matter no get ground until tribunal judge am. Which state you dey rent?",
+  "hashtags": [
+   "#DocOga",
+   "#TenantRights"
+  ],
+  "topic": "Tenant Rights Nigeria",
+  "poll": null,
+  "evening": "For Edo State, tribunal dispute dey hold quit notice. Landlord no fit serve valid notice once matter dey bench."
+ },
+ "visual": {
+  "kicker": "edo tenant rights",
+  "layout": "poster",
+  "big": "",
+  "plate": "wooden gavel bench"
+ },
+ "short": {
+  "title": "After the notice expires",
+  "hook_sub": "The next statutory step",
+  "hook_say": "Your quit notice has expired this December. Many landlords think they can act immediately, but the statutory process in Edo requires another formal document first.",
+  "tips": [
+   {
+    "text": "Notice period ends first",
+    "sub": "Tenancy formally comes to end",
+    "say": "The tenancy determination date must pass completely before any owner can take the next legal recovery step in Edo State."
+   },
+   {
+    "text": "Seven clear days notice",
+    "sub": "Owner serves statutory Form E",
+    "say": "Under Edo law, the owner must serve a written notice of intention to apply for recovery, giving seven clear days."
+   },
+   {
+    "text": "Tribunal summons must follow",
+    "sub": "Landlord files formal claim",
+    "say": "If possession is not given up after seven clear days, the landlord must file a summons at the Rent Tribunal."
+   },
+   {
+    "text": "Warrant completes recovery",
+    "sub": "Tribunal issues formal order",
+    "say": "Possession is only recovered through a tribunal warrant after judgment, not through self help or verbal threats during December."
+   }
+  ],
+  "hook_text": "AFTER THE NOTICE EXPIRES",
+  "series": {
+   "slug": "notice-to-quit",
+   "name": "Notice to quit",
+   "part": 3,
+   "total": 5,
+   "label": "After the notice expires"
+  }
+ },
+ "why": "Wednesday pidgin explainer on Edo State rent tribunal protection against rushed end-of-year quit notices, matching the notice-to-quit Short series.",
+ "tool": "notice-to-quit",
+ "tool_routed": false,
+ "reader": "ngozi",
+ "news_hook": null,
+ "quiz": null,
+ "gates": [
+  "citation",
+  "verification",
+  "lint",
+  "repetition",
+  "shape"
+ ],
+ "note": ""
+}

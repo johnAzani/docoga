@@ -949,5 +949,24 @@
   "tool": "tenancy-agreement",
   "tool_routed": false,
   "news_hook": null
+ },
+ {
+  "date": "2026-12-23",
+  "theme": "edo-tribunal-dispute-stops-notice-pidgin",
+  "headline": "How to handle landlord quit notice for Edo State",
+  "post_type": "pidgin",
+  "hook_type": "HOWTO",
+  "state": "edo",
+  "fact_ids": [
+   "edo:security_of_tenancy:1",
+   "edo:security_of_tenancy:1"
+  ],
+  "recalled": 0,
+  "plate": "wooden gavel bench",
+  "short": true,
+  "reader": "ngozi",
+  "tool": "notice-to-quit",
+  "tool_routed": false,
+  "news_hook": null
  }
 ]
