@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-22T00:31:01+00:00",
+ "fetched": "2026-12-22T06:55:27+00:00",
  "sources": [
   "Punch: 30 stories",
   "Vanguard: 20 stories",
@@ -9,28 +9,5 @@
   "The Guardian Nigeria: unreachable (HTTP Error 403: Forbidden)",
   "Nairametrics: 20 stories"
  ],
- "items": [
-  {
-   "title": "Plateau monarchs demand justice, eviction of land grabbers after massacre",
-   "link": "https://punchng.com/plateau-monarchs-demand-justice-eviction-of-land-grabbers-after-massacre/?utm_source=rss.punchng.com&utm_medium=web",
-   "published": "2026-12-22T00:22:56+00:00",
-   "source": "Punch",
-   "score": 9,
-   "matched": [
-    "eviction"
-   ],
-   "summary": "Jos Joint Traditional Council demands justice and eviction of land grabbers after over 100 were killed in Barkin Ladi attacks, citing a land-grabbing motiv Read More: https://punchng.com/plateau-monar"
-  },
-  {
-   "title": "2027: The electoral arithmetic that will decide Aso Rock’s next landlord",
-   "link": "https://punchng.com/2027-the-electoral-arithmetic-that-will-decide-aso-rocks-next-landlord/?utm_source=rss.punchng.com&utm_medium=web",
-   "published": "2026-12-22T00:35:31+00:00",
-   "source": "Punch",
-   "score": 9,
-   "matched": [
-    "landlord"
-   ],
-   "summary": "The 2027 presidential election will hinge on the 25 per cent in 25 states rule. See how Tinubu, Atiku, Obi and Makinde stand on cross-regional spread. Read More: https://punchng.com/2027-the-electoral"
-  }
- ]
+ "items": []
 }
