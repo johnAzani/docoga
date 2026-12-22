@@ -1,0 +1,103 @@
+{
+ "version": 1,
+ "status": "approved",
+ "date": "2026-12-24",
+ "generated_at": "2026-12-22T01:33:40+01:00",
+ "theme": "kwara-christmas-lockout-self-help-story",
+ "post_type": "story",
+ "hook_type": "CURIOSITY",
+ "state": "kwara",
+ "claims": [
+  {
+   "text": "In Kwara State, attempting to or forcibly ejecting a tenant, or harassing a tenant to force them out, carries a penalty of ₦5,000 or 6 months imprisonment.",
+   "fact_id": "kwara:penalties:2"
+  },
+  {
+   "text": "A landlord in Kwara cannot seize a tenant's belongings without execution of a court judgment or a specific tribunal order.",
+   "fact_id": "kwara:distress:1"
+  }
+ ],
+ "recalled": [],
+ "post": {
+  "headline": "The December padlock trap in Ilorin",
+  "lines": [
+   "A landlord told his tenant in Ilorin to pack out before Christmas Day or meet new padlocks.",
+   "In Kwara State, attempting to or forcibly ejecting a tenant, or harassing a tenant to force them out,",
+   "carries a penalty of ₦5,000 or 6 months imprisonment.",
+   "A landlord in Kwara cannot seize a tenant's belongings without execution of a court judgment or a specific",
+   "tribunal order. Self-help eviction before the holidays is unlawful, no matter what verbal warning was given."
+  ],
+  "cta": "Send this to the friend travelling home for Christmas so their flat stays safe.",
+  "hashtags": [
+   "#DocOga",
+   "#KwaraTenants",
+   "#TenantRights",
+   "#NigerianLaw"
+  ]
+ },
+ "threads": {
+  "text": "A landlord in Ilorin threatened to change padlocks before Christmas Day if his tenant did not vacate. In Kwara State, forcible ejection or harassment carries a penalty of up to six months imprisonment. December does not cancel statutory procedure. Has your landlord ever threatened self-help?",
+  "hashtags": [
+   "#DocOga",
+   "#Kwara"
+  ],
+  "topic": "Tenant Rights Nigeria",
+  "poll": null,
+  "evening": "In Kwara State, self-help eviction carries a penalty of ₦5,000 or six months imprisonment. A landlord cannot seize belongings without a court judgment."
+ },
+ "visual": {
+  "kicker": "know your rights",
+  "layout": "poster",
+  "big": "",
+  "plate": "keys wooden door"
+ },
+ "short": {
+  "title": "Locks and self-help",
+  "hook_sub": "Landlords cannot change your locks",
+  "hook_say": "Your landlord wants you out before Christmas, so he threatens to change your locks or remove the door while you travel.",
+  "tips": [
+   {
+    "text": "Self-help is illegal",
+    "sub": "Courts forbid forced lockouts",
+    "say": "A landlord cannot remove your roof, cut your light, or lock you out without a valid court judgment."
+   },
+   {
+    "text": "Harassment brings penalties",
+    "sub": "Kwara punishes illegal ejection",
+    "say": "In Kwara State, forcibly ejecting or harassing a tenant to leave carries a penalty of six months imprisonment."
+   },
+   {
+    "text": "Property seizure forbidden",
+    "sub": "Distress requires court order",
+    "say": "No landlord can seize your household items for unpaid rent without an order of court or rent tribunal."
+   },
+   {
+    "text": "Photograph everything today",
+    "sub": "Keep evidence on phone",
+    "say": "Take clear photos of your locks and entrance before travelling for the holidays, and keep your agreements handy."
+   }
+  ],
+  "hook_text": "LOCKS AND SELF-HELP",
+  "series": {
+   "slug": "notice-to-quit",
+   "name": "Notice to quit",
+   "part": 4,
+   "total": 5,
+   "label": "Locks and self-help"
+  }
+ },
+ "why": "Thursday calls for a story-style scenario built around Christmas Eve self-help lockout threats in Kwara.",
+ "tool": "notice-to-quit",
+ "tool_routed": false,
+ "reader": "ngozi",
+ "news_hook": null,
+ "quiz": null,
+ "gates": [
+  "citation",
+  "verification",
+  "lint",
+  "repetition",
+  "shape"
+ ],
+ "note": ""
+}

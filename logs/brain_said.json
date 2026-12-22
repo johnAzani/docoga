@@ -968,5 +968,24 @@
   "tool": "notice-to-quit",
   "tool_routed": false,
   "news_hook": null
+ },
+ {
+  "date": "2026-12-24",
+  "theme": "kwara-christmas-lockout-self-help-story",
+  "headline": "The December padlock trap in Ilorin",
+  "post_type": "story",
+  "hook_type": "CURIOSITY",
+  "state": "kwara",
+  "fact_ids": [
+   "kwara:penalties:2",
+   "kwara:distress:1"
+  ],
+  "recalled": 0,
+  "plate": "keys wooden door",
+  "short": true,
+  "reader": "ngozi",
+  "tool": "notice-to-quit",
+  "tool_routed": false,
+  "news_hook": null
  }
 ]

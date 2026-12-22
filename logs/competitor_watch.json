@@ -1,7 +1,14 @@
 {
- "pulled_at": "2026-12-21T06:01:31+00:00",
+ "pulled_at": "2026-12-22T00:31:01+00:00",
  "days": 14,
  "items": [
+  {
+   "competitor": "NigeriaBuildingCost — tenancy agreement generator",
+   "kind": "tool",
+   "title": "Land sale agreement template nigeria",
+   "link": "https://nigeriabuildingcost.ng/sample-downloads/land-sale-agreement-template-nigeria",
+   "published": "2026-12-21T17:00:16+00:00"
+  },
   {
    "competitor": "NigeriaBuildingCost — tenancy agreement generator",
    "kind": "tool",
@@ -38,13 +45,6 @@
    "published": "2026-12-12T11:41:59+00:00"
   },
   {
-   "competitor": "NigeriaBuildingCost — tenancy agreement generator",
-   "kind": "tool",
-   "title": "Sample tenancy agreement nigeria",
-   "link": "https://nigeriabuildingcost.ng/sample-downloads/sample-tenancy-agreement-nigeria",
-   "published": "2026-12-10T16:18:06+00:00"
-  },
-  {
    "competitor": "Mushrooms.ng blog",
    "kind": "content",
    "title": "Student housing ui ibadan guide",
@@ -60,7 +60,7 @@
   }
  ],
  "sources": [
-  "https://nigeriabuildingcost.ng/sitemap.xml: 77 changed page(s)",
+  "https://nigeriabuildingcost.ng/sitemap.xml: 69 changed page(s)",
   "https://www.wonder.legal/ng/sitemap.xml: 0 changed page(s)",
   "https://diylaw.ng/sitemap.xml: 0 changed page(s)",
   "https://sabilaw.org/feed/: 4 fresh post(s)",
@@ -69,7 +69,7 @@
   "https://homz.ng/sitemap.xml: 0 changed page(s)",
   "https://mushrooms.ng/sitemap.xml: 4 changed page(s)",
   "https://lexpraxisng.com/feed/: 2 fresh post(s)",
-  "https://olamideoyetayolegal.com/feed/: 1 fresh post(s)",
+  "https://olamideoyetayolegal.com/feed/: 0 fresh post(s)",
   "https://www.youtube.com/feeds/videos.xml?channel_id=UCa158r8OZoEia4z2DhPg2LA: 4 fresh post(s)"
  ],
  "unwatchable": [
