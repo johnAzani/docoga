@@ -1,19 +1,6 @@
 {
   "history": [
     {
-      "date": "2026-11-26",
-      "video_id": "jwkt5eEheH0",
-      "title": "Moving into a rented flat in Nigeria: skip the photos, pay for old damage #Shorts",
-      "url": "https://docoga-pass.johnazani.workers.dev/m/DXz4HAIOpLoPfeWjYImHUOzZLU2s4fPO.mp4",
-      "name": "DXz4HAIOpLoPfeWjYImHUOzZLU2s4fPO",
-      "bytes": 49880705,
-      "hosted_at": "2026-11-26T17:16:15+00:00",
-      "expires_at": "2026-11-27T23:16:15+00:00",
-      "run_id": "45863922444",
-      "series": "",
-      "series_topic": ""
-    },
-    {
       "date": "2026-11-30",
       "video_id": "O3UJ5G9lLVQ",
       "title": "Rent receipt in Nigeria: pay without a receipt, pay twice #Shorts",
@@ -181,18 +168,31 @@
       "run_id": "50852624715",
       "series": "",
       "series_topic": ""
+    },
+    {
+      "date": "2026-12-22",
+      "video_id": "z17tlHIJTDo",
+      "title": "Renting through an agent in Nigeria: pay the wrong agent, lose the flat #Shorts",
+      "url": "https://docoga-pass.johnazani.workers.dev/m/yUIm71lu5l5LTchEZq1-N0Y6uYhOetAv.mp4",
+      "name": "yUIm71lu5l5LTchEZq1-N0Y6uYhOetAv",
+      "bytes": 52822812,
+      "hosted_at": "2026-12-22T17:17:19+00:00",
+      "expires_at": "2026-12-23T23:17:19+00:00",
+      "run_id": "51116952600",
+      "series": "",
+      "series_topic": ""
     }
   ],
   "latest": {
-    "date": "2026-12-21",
-    "video_id": "9xZzxAe9j58",
-    "title": "Tenancy agreement in Nigeria: sign it unread, live by it anyway #Shorts",
-    "url": "https://docoga-pass.johnazani.workers.dev/m/9IWABoMWY2TgRHZjKyRlQzRl44aUJyqv.mp4",
-    "name": "9IWABoMWY2TgRHZjKyRlQzRl44aUJyqv",
-    "bytes": 45082544,
-    "hosted_at": "2026-12-21T17:13:06+00:00",
-    "expires_at": "2026-12-22T23:13:06+00:00",
-    "run_id": "50852624715",
+    "date": "2026-12-22",
+    "video_id": "z17tlHIJTDo",
+    "title": "Renting through an agent in Nigeria: pay the wrong agent, lose the flat #Shorts",
+    "url": "https://docoga-pass.johnazani.workers.dev/m/yUIm71lu5l5LTchEZq1-N0Y6uYhOetAv.mp4",
+    "name": "yUIm71lu5l5LTchEZq1-N0Y6uYhOetAv",
+    "bytes": 52822812,
+    "hosted_at": "2026-12-22T17:17:19+00:00",
+    "expires_at": "2026-12-23T23:17:19+00:00",
+    "run_id": "51116952600",
     "series": "",
     "series_topic": ""
   }
