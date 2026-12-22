@@ -1,5 +1,19 @@
 {
  "used": {
+  "pixabay:4628418": {
+   "n": 55,
+   "last": "2026-12-22",
+   "query": "naira banknotes nigeria",
+   "door": "pixabay",
+   "lane": ""
+  },
+  "pixabay:383317": {
+   "n": 1,
+   "last": "2026-12-22",
+   "query": "lagos street nigeria",
+   "door": "pixabay",
+   "lane": ""
+  },
   "pixabay:7874883": {
    "n": 1,
    "last": "2026-12-21",
@@ -660,13 +674,6 @@
   },
   "pixabay:1332013": {
    "n": 1,
-   "last": "2026-12-14",
-   "query": "paper receipt nigeria",
-   "door": "pixabay",
-   "lane": ""
-  },
-  "pixabay:4628418": {
-   "n": 54,
    "last": "2026-12-14",
    "query": "paper receipt nigeria",
    "door": "pixabay",
