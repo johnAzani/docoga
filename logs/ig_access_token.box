@@ -2,8 +2,8 @@
   "v": 1,
   "alg": "A256GCM",
   "name": "IG_ACCESS_TOKEN",
-  "nonce": "J2bUF8sh06ggZSY0",
-  "ciphertext": "MWY1672JrYFnjyBVNmo8ZG6aF9nZnG+QXQTEOqPS9Y6P6gX0jm4KaRd1CghjjH75bk0l0VI8nfwpdcTv5ICeckSmKmMf8UdWdxZNyK2BZIoZudks9In2PhjIXYMNJ2ocXRyhoyezy+K3bJN5GuV9agadY9DiCvaXKwMtHiSO6gqJhQ+S9b8rtNmcES5qbIhTsUNTE9bOCrq9KcHJKnCz3d/F8LtMxqP+oRIxf4LFb8d8",
-  "minted_at": "2026-12-22T18:13:33+00:00",
-  "expires_at": "2027-02-20T18:13:33+00:00"
+  "nonce": "Y6C0tjk5AZoTej8m",
+  "ciphertext": "cXZxR7Fvk464OinISlwIMwt1RHDdwZ1adNo+dYSMnIlFGBILz+gR4oGi0itrnYlT909L3RNqJ6BoiurYVbmuH2EUbA8nk4mMAlQieybZvLLo6uOLqXVKTw/tv+ut3E5vU6nASxyAH/uSAfSEVWVkoZ9P7+ccfy0sS+B+B1k8QsErVEaYgLc2GUvvAC3vn2DNiWnQYkMBu2oFnxnvl+PtiJU8vpVfQuVS50k5hBZdwGRKrg==",
+  "minted_at": "2026-12-23T18:15:41+00:00",
+  "expires_at": "2027-02-21T18:15:41+00:00"
 }
