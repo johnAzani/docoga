@@ -992,5 +992,26 @@
     "playlist_item_id": "",
     "planned_at": "2026-12-22T17:16:04+00:00",
     "notes": []
+  },
+  {
+    "video_id": "ZNBT69ojE-4",
+    "kind": "short",
+    "title": "After the notice expires",
+    "date": "2026-12-23",
+    "comment_text": "Full episode (free, 9 minutes): Advance Rent in Lagos and Cross River: What the Law Forbids (Deep-Dive 11) — https://www.youtube.com/watch?v=m2acMvVoCWE\nPart 3 of 5 · Notice to quit.\nPart 4 tomorrow, 7:00pm.\n\nWhich of these do you already do — and which one have you been skipping? Tell me below 👇\n\nFree receipt, tenancy agreement and notice templates (no sign-up): https://docoga.com.ng/?s=yt",
+    "comment_id": "",
+    "playlist_id": "",
+    "playlist_item_id": "",
+    "planned_at": "2026-12-23T17:15:18+00:00",
+    "notes": [],
+    "series": {
+      "slug": "notice-to-quit",
+      "name": "Notice to quit",
+      "part": 3,
+      "total": 5,
+      "week_start": "2026-12-21"
+    },
+    "series_playlist_id": "",
+    "series_item_id": ""
   }
 ]
