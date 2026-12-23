@@ -987,5 +987,24 @@
   "tool": "notice-to-quit",
   "tool_routed": false,
   "news_hook": null
+ },
+ {
+  "date": "2026-12-25",
+  "theme": "lagos-december-quit-notice-statutory-months",
+  "headline": "Six months is the statutory notice for Lagos yearly tenants",
+  "post_type": "promo",
+  "hook_type": "STAT",
+  "state": "lagos",
+  "fact_ids": [
+   "lagos:notice_ladder:5",
+   "lagos:protections:4"
+  ],
+  "recalled": 0,
+  "plate": "keys wooden door",
+  "short": true,
+  "reader": "ngozi",
+  "tool": "notice-to-quit",
+  "tool_routed": false,
+  "news_hook": null
  }
 ]

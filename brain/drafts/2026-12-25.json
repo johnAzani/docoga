@@ -1,0 +1,103 @@
+{
+ "version": 1,
+ "status": "approved",
+ "date": "2026-12-25",
+ "generated_at": "2026-12-23T01:35:30+01:00",
+ "theme": "lagos-december-quit-notice-statutory-months",
+ "post_type": "promo",
+ "hook_type": "STAT",
+ "state": "lagos",
+ "claims": [
+  {
+   "text": "In Lagos State, a yearly tenant is entitled to six months of notice to quit.",
+   "fact_id": "lagos:notice_ladder:5"
+  },
+  {
+   "text": "Demolishing or altering premises or attempting to forcibly eject a tenant carries a fine of ₦250,000 or six months imprisonment.",
+   "fact_id": "lagos:protections:4"
+  }
+ ],
+ "recalled": [],
+ "post": {
+  "headline": "Six months is the statutory notice for Lagos yearly tenants",
+  "lines": [
+   "Merry Christmas. A verbal order to pack out before the holidays is not a lawful notice.",
+   "In Lagos State, a yearly tenant is entitled to six months of notice to quit.",
+   "Demolishing or altering premises or attempting to forcibly eject a tenant carries a fine of ₦250,000 or six",
+   "months imprisonment.",
+   "Generate a valid written notice or reply on your phone in two minutes, free to start."
+  ],
+  "cta": "Send this to the friend whose landlord told them to pack out this December.",
+  "hashtags": [
+   "#DocOga",
+   "#LagosTenants",
+   "#NigerianLaw",
+   "#TenancyAgreement"
+  ]
+ },
+ "threads": {
+  "text": "Merry Christmas. A landlord telling you to pack out before the new year without proper paperwork is not following the rule. In Lagos State, a yearly tenant gets six months of notice to quit. December holidays do not shorten statutory notice periods. Did your landlord serve you written notice this month?",
+  "hashtags": [
+   "#DocOga",
+   "#LagosTenants"
+  ],
+  "topic": "Tenant Rights Nigeria",
+  "poll": null,
+  "evening": "A verbal demand to leave before Christmas has no legal standing in Lagos. Every valid notice must be in writing and count full statutory months."
+ },
+ "visual": {
+  "kicker": "KNOW YOUR RIGHTS",
+  "layout": "stat",
+  "big": "6 MONTHS",
+  "plate": "keys wooden door"
+ },
+ "short": {
+  "title": "Answering a notice. Know your rights.",
+  "hook_sub": "December does not shorten statutory notice.",
+  "hook_say": "Your landlord wants you out before the new year. Do not panic, pack, or abandon your rights. How you answer a notice in writing matters.",
+  "tips": [
+   {
+    "text": "Check the period",
+    "sub": "Lagos yearly tenants get six months notice",
+    "say": "In Lagos, a yearly tenant is entitled to six months written notice. A short verbal threat before Christmas carries no statutory legal weight."
+   },
+   {
+    "text": "Reply in writing",
+    "sub": "State your tenancy dates and rights",
+    "say": "Always respond with a dated letter pointing out the statutory notice length. Keep stamped or recorded proof of delivery on your phone."
+   },
+   {
+    "text": "Pay rent properly",
+    "sub": "Do not stop lawful rent payments",
+    "say": "Never withhold rent out of anger when answering a notice. Unpaid arrears weaken your standing if the matter ever reaches the courtroom."
+   },
+   {
+    "text": "Wait for court",
+    "sub": "Only magistrates can order eviction",
+    "say": "A landlord cannot lock you out or seize personal property. Demanding possession requires lawful court summons after notice expires."
+   }
+  ],
+  "hook_text": "ANSWERING A NOTICE.\nKNOW YOUR RIGHTS.",
+  "series": {
+   "slug": "notice-to-quit",
+   "name": "Notice to quit",
+   "part": 5,
+   "total": 5,
+   "label": "Answering a notice"
+  }
+ },
+ "why": "It is Christmas Day and payday window in Lagos, addressing the common December pack-out threat using the mandated STAT hook and notice-to-quit tool.",
+ "tool": "notice-to-quit",
+ "tool_routed": false,
+ "reader": "ngozi",
+ "news_hook": null,
+ "quiz": null,
+ "gates": [
+  "citation",
+  "verification",
+  "lint",
+  "repetition",
+  "shape"
+ ],
+ "note": ""
+}

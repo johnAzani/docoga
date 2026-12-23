@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-22T06:55:27+00:00",
+ "fetched": "2026-12-23T00:30:59+00:00",
  "sources": [
   "Punch: 30 stories",
   "Vanguard: 20 stories",
@@ -9,5 +9,18 @@
   "The Guardian Nigeria: unreachable (HTTP Error 403: Forbidden)",
   "Nairametrics: 20 stories"
  ],
- "items": []
+ "items": [
+  {
+   "title": "Vietnamese woman travels to Nigeria to wed boyfriend without telling parents",
+   "link": "https://www.vanguardngr.com/2026/12/vietnamese-woman-travels-to-nigeria-to-wed-boyfriend-without-telling-parents/",
+   "published": "2026-12-22T21:15:29+00:00",
+   "source": "Vanguard",
+   "score": 12,
+   "matched": [
+    "rent",
+    "rents"
+   ],
+   "summary": "A 34-year-old Vietnamese woman, Kieu Trang, has travelled alone to Nigeria to meet her boyfriend's family and held a traditional wedding ceremony with him without informing her parents beforehand. The"
+  }
+ ]
 }

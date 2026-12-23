@@ -1,5 +1,5 @@
 {
- "pulled_at": "2026-12-22T06:55:27+00:00",
+ "pulled_at": "2026-12-23T00:30:59+00:00",
  "days": 14,
  "items": [
   {
@@ -43,20 +43,6 @@
    "title": "Joint venture development agreement template",
    "link": "https://nigeriabuildingcost.ng/sample-downloads/joint-venture-development-agreement-template",
    "published": "2026-12-12T11:41:59+00:00"
-  },
-  {
-   "competitor": "Mushrooms.ng blog",
-   "kind": "content",
-   "title": "Student housing ui ibadan guide",
-   "link": "https://mushrooms.ng/blog/student-housing-ui-ibadan-guide",
-   "published": "2026-12-09T00:00:00+00:00"
-  },
-  {
-   "competitor": "Mushrooms.ng blog",
-   "kind": "content",
-   "title": "Student housing unilag yaba guide",
-   "link": "https://mushrooms.ng/blog/student-housing-unilag-yaba-guide",
-   "published": "2026-12-09T00:00:00+00:00"
   }
  ],
  "sources": [
@@ -65,12 +51,12 @@
   "https://diylaw.ng/sitemap.xml: 0 changed page(s)",
   "https://sabilaw.org/feed/: 4 fresh post(s)",
   "https://legalnaija.com/feed/: 1 fresh post(s)",
-  "https://rently.ng/sitemap.xml: 0 changed page(s)",
+  "https://rently.ng/sitemap.xml: unreachable (<urlopen error [Errno 101] Network is unreachable>)",
   "https://homz.ng/sitemap.xml: 0 changed page(s)",
-  "https://mushrooms.ng/sitemap.xml: 4 changed page(s)",
+  "https://mushrooms.ng/sitemap.xml: 1 changed page(s)",
   "https://lexpraxisng.com/feed/: 2 fresh post(s)",
   "https://olamideoyetayolegal.com/feed/: 0 fresh post(s)",
-  "https://www.youtube.com/feeds/videos.xml?channel_id=UCa158r8OZoEia4z2DhPg2LA: unreachable (HTTP Error 503: Service Unavailable)"
+  "https://www.youtube.com/feeds/videos.xml?channel_id=UCa158r8OZoEia4z2DhPg2LA: 4 fresh post(s)"
  ],
  "unwatchable": [
   "@legalfriendng — Real Estate Lawyer (TikTok)",
