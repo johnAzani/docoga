@@ -2,8 +2,8 @@
   "v": 1,
   "alg": "A256GCM",
   "name": "THREADS_TOKEN",
-  "nonce": "P3kx+GZtYWTiVpVY",
-  "ciphertext": "dmAoP7dWiz9+4eUkhvG0MrJDmb4qf0Tuopy/5XSZrbmEGLwOrGbYyeF15sZGmjOYXobw9YLi6vXSnH3fg01lxGqJ5/AnjNseodEuG3sRpR6mk9+txLEXpr7bvAap+cAMw0iCxrUYWCmjE6g5q/BptDLO+gF61tfinpurkrB8PyZiDLo3SE0qAuVcjYx1g8p9GO6PX+rPRinaExDMsMCL8+6ZZQdC8Kg2Jg5yLd3kSmUfmN9UmQgqXClARZY+DChJ2o+Jyc5XdRo/wg==",
-  "minted_at": "2026-12-24T06:22:46+00:00",
+  "nonce": "FdnyVr1Y8rPrz7/m",
+  "ciphertext": "NgK5c4VR79jN9+J21o7z6G3aEeyKeiaT9RCy3BmbMEyHwgAH0RBynF13x6B/Znu7VPISV2jpGYomzoCvKpzaP86jaHAuQHbr+N93ftaX7/lzfZANTh+fgxk2mHZTViupu+pM6VSR3weNk43Nvlio4xDkIirpVsGvWQjKPlv+EiVdVjIOtrSPFJoNFXMu1P0GNACzHiFJIhtnVYR/sJF11qkPQ9YN9pQqr/Xauxs1LZU5ngrB9/nsq/thgiMCdmikoZaptrvZR2NvFA==",
+  "minted_at": "2026-12-24T12:12:24+00:00",
   "expires_at": "2027-02-21T19:13:01+00:00"
 }
