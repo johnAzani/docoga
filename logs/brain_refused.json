@@ -1,5 +1,14 @@
 [
  {
+  "date": "2026-12-26",
+  "at": "2026-12-24T01:31:20+01:00",
+  "short_day": false,
+  "state": "anambra",
+  "problems": [
+   "banned phrase: 'unlock'"
+  ]
+ },
+ {
   "date": "2026-12-22",
   "at": "2026-12-22T07:57:39+01:00",
   "short_day": true,
@@ -376,15 +385,6 @@
    "verifier: legal statement not on the shelf — 'Obtain at least two professional quotes for the repair. This proves the work is necessary and the cost is reasonable, pr'",
    "verifier: legal statement not on the shelf — \"After notification, give your landlord a reasonable time to carry out the repairs themselves. What's 'reasonable' depend\"",
    "verifier: legal statement not on the shelf — 'If all steps are followed, you may repair and deduct the cost from your next rent payment. Keep all receipts and documen'"
-  ]
- },
- {
-  "date": "2026-12-01",
-  "at": "2026-12-01T01:31:45+01:00",
-  "short_day": true,
-  "state": "rivers",
-  "problems": [
-   "quiz.explanation must carry the section of its fact (Landlord and Tenant Law, Cap. 75, s.75(1))"
   ]
  }
 ]

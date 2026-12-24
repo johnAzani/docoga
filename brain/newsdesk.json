@@ -1,13 +1,37 @@
 {
- "fetched": "2026-12-23T06:23:48+00:00",
+ "fetched": "2026-12-24T00:30:51+00:00",
  "sources": [
   "Punch: 30 stories",
   "Vanguard: 20 stories",
   "BusinessDay: 5 stories",
   "TheCable: unreachable (HTTP Error 403: Forbidden)",
-  "Premium Times: 0 stories",
+  "Premium Times: 15 stories",
   "The Guardian Nigeria: unreachable (HTTP Error 403: Forbidden)",
   "Nairametrics: 20 stories"
  ],
- "items": []
+ "items": [
+  {
+   "title": "The aid sector needs a different kind of leadership, By Wale Osofisan",
+   "link": "https://www.premiumtimesng.com/opinion/934485-the-aid-sector-needs-a-different-kind-of-leadership-by-wale-osofisan.html",
+   "published": "2026-12-23T23:08:04+00:00",
+   "source": "Premium Times",
+   "score": 6,
+   "matched": [
+    "rent"
+   ],
+   "summary": "Aid organisations are fighting to survive. The harder question is what they are surviving to do. Over more than two decades in international development and humanitarian work, I have seen organisation"
+  },
+  {
+   "title": "FHFL Advances Student Housing Delivery With Commissioning in Akwa Ibom and Delta",
+   "link": "https://nairametrics.com/2026/12/23/fhfl-advances-student-housing-delivery-with-commissioning-in-akwa-ibom-and-delta/",
+   "published": "2026-12-23T19:47:52+00:00",
+   "source": "Nairametrics",
+   "score": 4,
+   "matched": [
+    "housing",
+    "accommodation"
+   ],
+   "summary": "For many Nigerian students, securing admission into a tertiary institution is followed by the challenge of finding accommodation they can afford and access conveniently. The availability of suitable h"
+  }
+ ]
 }
