@@ -1,19 +1,6 @@
 {
   "history": [
     {
-      "date": "2026-12-02",
-      "video_id": "I6E2Obotum0",
-      "title": "Kano caution fee? Get it in writing (part 3 of 5) #Shorts",
-      "url": "https://docoga-pass.johnazani.workers.dev/m/6WEYvcVJRw5pIsOqSbaBySyNiHcNCfK6.mp4",
-      "name": "6WEYvcVJRw5pIsOqSbaBySyNiHcNCfK6",
-      "bytes": 35659133,
-      "hosted_at": "2026-12-02T17:15:20+00:00",
-      "expires_at": "2026-12-03T23:15:20+00:00",
-      "run_id": "46930598981",
-      "series": "Part 3 of 5 · Repairs and moving in",
-      "series_topic": "Repairs and moving in"
-    },
-    {
       "date": "2026-12-03",
       "video_id": "ThMs6NKhJU8",
       "title": "When the landlord demands two years rent (part 4 of 5) #Shorts",
@@ -181,19 +168,32 @@
       "run_id": "51388688987",
       "series": "Part 3 of 5 · Notice to quit",
       "series_topic": "Notice to quit"
+    },
+    {
+      "date": "2026-12-24",
+      "video_id": "pMYk6VVNZPE",
+      "title": "Locks and self-help (part 4 of 5) #Shorts",
+      "url": "https://docoga-pass.johnazani.workers.dev/m/kKUkEj5yAarqC7Vx9ENr6O6s7xhoDd0t.mp4",
+      "name": "kKUkEj5yAarqC7Vx9ENr6O6s7xhoDd0t",
+      "bytes": 43943335,
+      "hosted_at": "2026-12-24T17:11:27+00:00",
+      "expires_at": "2026-12-25T23:11:27+00:00",
+      "run_id": "51630056156",
+      "series": "Part 4 of 5 · Notice to quit",
+      "series_topic": "Notice to quit"
     }
   ],
   "latest": {
-    "date": "2026-12-23",
-    "video_id": "ZNBT69ojE-4",
-    "title": "After the notice expires (part 3 of 5) #Shorts",
-    "url": "https://docoga-pass.johnazani.workers.dev/m/iue-h_-TxLbX7qdVVQts6w2IkzjjcVq7.mp4",
-    "name": "iue-h_-TxLbX7qdVVQts6w2IkzjjcVq7",
-    "bytes": 36121131,
-    "hosted_at": "2026-12-23T17:16:14+00:00",
-    "expires_at": "2026-12-24T23:16:14+00:00",
-    "run_id": "51388688987",
-    "series": "Part 3 of 5 · Notice to quit",
+    "date": "2026-12-24",
+    "video_id": "pMYk6VVNZPE",
+    "title": "Locks and self-help (part 4 of 5) #Shorts",
+    "url": "https://docoga-pass.johnazani.workers.dev/m/kKUkEj5yAarqC7Vx9ENr6O6s7xhoDd0t.mp4",
+    "name": "kKUkEj5yAarqC7Vx9ENr6O6s7xhoDd0t",
+    "bytes": 43943335,
+    "hosted_at": "2026-12-24T17:11:27+00:00",
+    "expires_at": "2026-12-25T23:11:27+00:00",
+    "run_id": "51630056156",
+    "series": "Part 4 of 5 · Notice to quit",
     "series_topic": "Notice to quit"
   }
 }

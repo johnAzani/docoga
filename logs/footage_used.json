@@ -14,6 +14,41 @@
    "door": "openverse",
    "lane": ""
   },
+  "pixabay:253423": {
+   "n": 1,
+   "last": "2026-12-24",
+   "query": "wooden door nigeria",
+   "door": "pixabay",
+   "lane": ""
+  },
+  "pixabay:10885": {
+   "n": 1,
+   "last": "2026-12-24",
+   "query": "roof rain sheets nigeria",
+   "door": "pixabay",
+   "lane": ""
+  },
+  "pixabay:236714": {
+   "n": 1,
+   "last": "2026-12-24",
+   "query": "wall calendar nigeria",
+   "door": "pixabay",
+   "lane": ""
+  },
+  "pixabay:42184": {
+   "n": 1,
+   "last": "2026-12-24",
+   "query": "courthouse columns nigeria",
+   "door": "pixabay",
+   "lane": ""
+  },
+  "pixabay:198890": {
+   "n": 3,
+   "last": "2026-12-24",
+   "query": "contract signature pen nigeria",
+   "door": "pixabay",
+   "lane": ""
+  },
   "pixabay:144091": {
    "n": 1,
    "last": "2026-12-23",
@@ -1495,13 +1530,6 @@
    "n": 1,
    "last": "2026-12-02",
    "query": "paper documents stack nigeria",
-   "door": "pixabay",
-   "lane": ""
-  },
-  "pixabay:198890": {
-   "n": 2,
-   "last": "2026-12-02",
-   "query": "contract signature pen nigeria",
    "door": "pixabay",
    "lane": ""
   },
