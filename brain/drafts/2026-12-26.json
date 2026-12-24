@@ -1,0 +1,70 @@
+{
+ "version": 1,
+ "status": "approved",
+ "date": "2026-12-26",
+ "generated_at": "2026-12-24T07:33:37+01:00",
+ "theme": "anambra-alternative-accommodation-rule",
+ "post_type": "checklist",
+ "hook_type": "HOWTO",
+ "state": "anambra",
+ "claims": [
+  {
+   "text": "No order for recovery of possession or ejectment may be made unless the court is satisfied that suitable alternative accommodation is available for the tenant.",
+   "fact_id": "anambra:alternative_accommodation:1"
+  },
+  {
+   "text": "The Landlord and Tenant Law governs how you recover your property.",
+   "fact_id": "anambra:correction:2",
+   "recalled": true
+  }
+ ],
+ "recalled": [
+  "anambra:correction:2"
+ ],
+ "post": {
+  "headline": "Checklist before an Anambra court grants ejectment",
+  "lines": [
+   "In Anambra State, no court makes an order for possession without proof.",
+   "Suitable alternative accommodation must be shown to be available.",
+   "The Landlord and Tenant Law governs how you recover your property."
+  ],
+  "cta": "Send this to the friend whose rent is due in January.",
+  "hashtags": [
+   "#DocOga",
+   "#AnambraTenants",
+   "#LandlordRights",
+   "#TenancyLaw"
+  ]
+ },
+ "threads": {
+  "text": "Your Anambra landlord cannot just throw you out because Christmas has passed. The court must first confirm suitable alternative accommodation is ready before any eviction order stands. Which state are you renting in?",
+  "hashtags": [
+   "#DocOga",
+   "#TenancyLaw"
+  ],
+  "topic": "Anambra Tenant Rights",
+  "poll": null,
+  "evening": "An Anambra court needs proof of suitable alternative accommodation before making an ejectment order."
+ },
+ "visual": {
+  "kicker": "know your rights",
+  "layout": "checklist",
+  "big": "",
+  "plate": "keys wooden door"
+ },
+ "short": null,
+ "why": "Today is Boxing Day, renewal notices are arriving, and Anambra landlords need the checklist for proper recovery under Cap. 76.",
+ "tool": "notice-to-quit",
+ "tool_routed": false,
+ "reader": "okafor",
+ "news_hook": null,
+ "quiz": null,
+ "gates": [
+  "citation",
+  "verification",
+  "lint",
+  "repetition",
+  "shape"
+ ],
+ "note": ""
+}

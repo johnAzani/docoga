@@ -1006,5 +1006,24 @@
   "tool": "notice-to-quit",
   "tool_routed": false,
   "news_hook": null
+ },
+ {
+  "date": "2026-12-26",
+  "theme": "anambra-alternative-accommodation-rule",
+  "headline": "Checklist before an Anambra court grants ejectment",
+  "post_type": "checklist",
+  "hook_type": "HOWTO",
+  "state": "anambra",
+  "fact_ids": [
+   "anambra:alternative_accommodation:1",
+   "anambra:correction:2"
+  ],
+  "recalled": 1,
+  "plate": "keys wooden door",
+  "short": false,
+  "reader": "okafor",
+  "tool": "notice-to-quit",
+  "tool_routed": false,
+  "news_hook": null
  }
 ]
