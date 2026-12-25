@@ -2,8 +2,8 @@
   "v": 1,
   "alg": "A256GCM",
   "name": "TIKTOK_REFRESH_TOKEN",
-  "nonce": "E712PYYwE6wazYMj",
-  "ciphertext": "3axYAh0ZSdvRrAS+ILkE3W2AYZSJ4Ta7eSS1jd6pgg3E1is7jKo2TYXWKhMGj5Vy62AkRFPnOkZreTYWjXEyE73BOVIpJ0RxCiJYr89mhfHyIJV54t4IDA==",
-  "minted_at": "2026-12-24T17:10:28+00:00",
+  "nonce": "zmuRQxN6QVpvUvN/",
+  "ciphertext": "M+I06csU+vshcCauCoOu2L6jlAAoe60FdW+dArPtfZM280ySCjjl6jgAivZWlQig3hUhuJ/yxHkxUDSjFbvnoLBo2vBQ37mjGpBE87fohs7d3QvCKgzXUg==",
+  "minted_at": "2026-12-25T17:13:46+00:00",
   "expires_at": "2027-10-21"
 }
