@@ -1,5 +1,5 @@
 {
- "pulled_at": "2026-12-25T00:30:55+00:00",
+ "pulled_at": "2026-12-25T06:43:53+00:00",
  "days": 14,
  "items": [
   {
@@ -46,7 +46,7 @@
   }
  ],
  "sources": [
-  "https://nigeriabuildingcost.ng/sitemap.xml: 61 changed page(s)",
+  "https://nigeriabuildingcost.ng/sitemap.xml: 62 changed page(s)",
   "https://www.wonder.legal/ng/sitemap.xml: 0 changed page(s)",
   "https://diylaw.ng/sitemap.xml: 0 changed page(s)",
   "https://sabilaw.org/feed/: 4 fresh post(s)",
@@ -56,7 +56,7 @@
   "https://mushrooms.ng/sitemap.xml: 1 changed page(s)",
   "https://lexpraxisng.com/feed/: 1 fresh post(s)",
   "https://olamideoyetayolegal.com/feed/: 0 fresh post(s)",
-  "https://www.youtube.com/feeds/videos.xml?channel_id=UCa158r8OZoEia4z2DhPg2LA: 3 fresh post(s)"
+  "https://www.youtube.com/feeds/videos.xml?channel_id=UCa158r8OZoEia4z2DhPg2LA: unreachable (HTTP Error 503: Service Unavailable)"
  ],
  "unwatchable": [
   "@legalfriendng — Real Estate Lawyer (TikTok)",
