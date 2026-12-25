@@ -1,0 +1,80 @@
+{
+ "version": 1,
+ "status": "approved",
+ "date": "2026-12-27",
+ "generated_at": "2026-12-25T01:31:39+01:00",
+ "theme": "enugu-two-year-rent-review-rule",
+ "post_type": "engagement",
+ "hook_type": "CURIOSITY",
+ "state": "enugu",
+ "claims": [
+  {
+   "text": "In Enugu State, rent may be reviewed only after every second anniversary of the tenancy.",
+   "fact_id": "enugu:increase_challenge:1"
+  },
+  {
+   "text": "Under Enugu law, a rent review cannot exceed 15% of the existing rent.",
+   "fact_id": "enugu:increase_challenge:1"
+  },
+  {
+   "text": "Any jump attempted before two years or above that limit is unlawful.",
+   "fact_id": "enugu:protections:2",
+   "recalled": true
+  }
+ ],
+ "recalled": [
+  "enugu:protections:2"
+ ],
+ "post": {
+  "headline": "The rent increase rule most Enugu tenants never hear about",
+  "lines": [
+   "Most tenants assume a landlord can raise rent every twelve months.",
+   "In Enugu State, rent may be reviewed only after every second anniversary of the tenancy.",
+   "Under Enugu law, a rent review cannot exceed 15% of the existing rent.",
+   "Any jump attempted before two years or above that limit is unlawful."
+  ],
+  "cta": "Did your landlord wait two years before increasing rent? Tell us below.",
+  "hashtags": [
+   "#DocOga",
+   "#EnuguTenants",
+   "#RentIncrease",
+   "#NigerianLaw"
+  ]
+ },
+ "threads": {
+  "text": "Most people assume a landlord can hike rent every single December. But in Enugu State, rent can only be reviewed after every second anniversary, and never by more than 15%. Did your landlord wait two full years?",
+  "hashtags": [
+   "#DocOga",
+   "#Enugu"
+  ],
+  "topic": "Tenant Rights Nigeria",
+  "poll": {
+   "option_a": "Waited 2+ years",
+   "option_b": "Increased every year",
+   "option_c": "Never increased",
+   "option_d": "Not renting in Enugu"
+  },
+  "evening": "In Enugu, raising rent every single year breaks the law. A review must wait for the second anniversary and stay within 15%."
+ },
+ "visual": {
+  "kicker": "did you know",
+  "layout": "stat",
+  "big": "2 YEARS",
+  "plate": "enugu street quiet morning"
+ },
+ "short": null,
+ "why": "Sunday engagement post targeting Ngozi with the mandatory CURIOSITY hook, addressing the standing rent-increase mood using Enugu's unique two-year and 15% statutory cap.",
+ "tool": "rent-review",
+ "tool_routed": false,
+ "reader": "ngozi",
+ "news_hook": null,
+ "quiz": null,
+ "gates": [
+  "citation",
+  "verification",
+  "lint",
+  "repetition",
+  "shape"
+ ],
+ "note": ""
+}

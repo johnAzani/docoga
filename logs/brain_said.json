@@ -1025,5 +1025,25 @@
   "tool": "notice-to-quit",
   "tool_routed": false,
   "news_hook": null
+ },
+ {
+  "date": "2026-12-27",
+  "theme": "enugu-two-year-rent-review-rule",
+  "headline": "The rent increase rule most Enugu tenants never hear about",
+  "post_type": "engagement",
+  "hook_type": "CURIOSITY",
+  "state": "enugu",
+  "fact_ids": [
+   "enugu:increase_challenge:1",
+   "enugu:increase_challenge:1",
+   "enugu:protections:2"
+  ],
+  "recalled": 1,
+  "plate": "enugu street quiet morning",
+  "short": false,
+  "reader": "ngozi",
+  "tool": "rent-review",
+  "tool_routed": false,
+  "news_hook": null
  }
 ]

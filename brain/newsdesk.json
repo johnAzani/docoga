@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-24T06:33:05+00:00",
+ "fetched": "2026-12-25T00:30:55+00:00",
  "sources": [
   "Punch: 30 stories",
   "Vanguard: 20 stories",
@@ -9,52 +9,5 @@
   "The Guardian Nigeria: unreachable (HTTP Error 403: Forbidden)",
   "Nairametrics: 20 stories"
  ],
- "items": [
-  {
-   "title": "The aid sector needs a different kind of leadership, By Wale Osofisan",
-   "link": "https://www.premiumtimesng.com/opinion/934485-the-aid-sector-needs-a-different-kind-of-leadership-by-wale-osofisan.html",
-   "published": "2026-12-23T23:08:04+00:00",
-   "source": "Premium Times",
-   "score": 6,
-   "matched": [
-    "rent"
-   ],
-   "summary": "Aid organisations are fighting to survive. The harder question is what they are surviving to do. Over more than two decades in international development and humanitarian work, I have seen organisation"
-  },
-  {
-   "title": "December hunger in Nigeria: Rising food prices, diminishing hope and the privilege of power",
-   "link": "https://www.vanguardngr.com/2026/12/december-hunger-in-nigeria-rising-food-prices-diminishing-hope-and-the-privilege-of-power/",
-   "published": "2026-12-24T00:38:40+00:00",
-   "source": "Vanguard",
-   "score": 6,
-   "matched": [
-    "tenant",
-    "tenants"
-   ],
-   "summary": "By MOSHOOD OSHUNFUREWA December in Nigeria has never been merely about Christmas lights and New Year bells. For the traders at Agege, the tenants at Ajeromi-Ifelodun, and millions of households across"
-  },
-  {
-   "title": "Nigerians now borrow to pay rent, fees, hospital bills —Report",
-   "link": "https://www.vanguardngr.com/2026/12/nigerians-now-borrow-to-pay-rent-fees-hospital-bills-report/",
-   "published": "2026-12-24T06:29:35+00:00",
-   "source": "Vanguard",
-   "score": 6,
-   "matched": [
-    "rent"
-   ],
-   "summary": "Inflation, high interest rates and stagnant real wages turned household credit into “a vital, high-frequency socio-economic shock absorber” The post Nigerians now borrow to pay rent, fees, hospital bi"
-  },
-  {
-   "title": "FHFL Advances Student Housing Delivery With Commissioning in Akwa Ibom and Delta",
-   "link": "https://nairametrics.com/2026/12/23/fhfl-advances-student-housing-delivery-with-commissioning-in-akwa-ibom-and-delta/",
-   "published": "2026-12-23T19:47:52+00:00",
-   "source": "Nairametrics",
-   "score": 4,
-   "matched": [
-    "housing",
-    "accommodation"
-   ],
-   "summary": "For many Nigerian students, securing admission into a tertiary institution is followed by the challenge of finding accommodation they can afford and access conveniently. The availability of suitable h"
-  }
- ]
+ "items": []
 }
