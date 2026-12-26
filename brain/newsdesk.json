@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-25T06:43:52+00:00",
+ "fetched": "2026-12-26T00:30:52+00:00",
  "sources": [
   "Punch: 30 stories",
   "Vanguard: 20 stories",
@@ -9,5 +9,53 @@
   "The Guardian Nigeria: unreachable (HTTP Error 403: Forbidden)",
   "Nairametrics: 20 stories"
  ],
- "items": []
+ "items": [
+  {
+   "title": "Chibok girls: ‘Nigeria must not stop looking for our daughters’ — Parents",
+   "link": "https://www.vanguardngr.com/2026/12/chibok-girls-nigeria-must-not-stop-looking-for-our-daughters-parents/",
+   "published": "2026-12-25T21:10:12+00:00",
+   "source": "Vanguard",
+   "score": 12,
+   "matched": [
+    "rent",
+    "rents"
+   ],
+   "summary": "They recalled that 276 schoolgirls were abducted from their school in Chibok on April 14, 2014, with 219 taken into Sambisa Forest, adding that many of the girls were yet to be reunited with their fam"
+  },
+  {
+   "title": "Parents battle to reclaim daughter converted to Islam",
+   "link": "https://punchng.com/parents-battle-to-reclaim-daughter-converted-to-islam/?utm_source=rss.punchng.com&utm_medium=web",
+   "published": "2026-12-26T00:29:30+00:00",
+   "source": "Punch",
+   "score": 12,
+   "matched": [
+    "rent",
+    "rents"
+   ],
+   "summary": "Jos couple Jude and Chibuzor Idumogu fight to recover daughter Favour, who allegedly converted to Islam in Bauchi; police probe conflicting age records. Read More: https://punchng.com/parents-battle-t"
+  },
+  {
+   "title": "Aluko to lead Ipswich against Brentford",
+   "link": "https://punchng.com/aluko-to-lead-ipswich-against-brentford/?utm_source=rss.punchng.com&utm_medium=web",
+   "published": "2026-12-26T00:57:19+00:00",
+   "source": "Punch",
+   "score": 6,
+   "matched": [
+    "rent"
+   ],
+   "summary": "Former Nigeria star Sone Aluko will become the first African to manage a Premier League side as Ipswich’s interim boss against Brentford on Saturday. Read More: https://punchng.com/aluko-to-lead-ipswi"
+  },
+  {
+   "title": "How much it costs to furnish a 2-bedroom apartment in Lagos",
+   "link": "https://nairametrics.com/2026/12/25/how-much-it-costs-to-furnish-a-2-bedroom-apartment-in-lagos/",
+   "published": "2026-12-25T15:38:34+00:00",
+   "source": "Nairametrics",
+   "score": 5,
+   "matched": [
+    "rent",
+    "apartment"
+   ],
+   "summary": "Moving into a new apartment comes with expenses that go beyond paying rent or securing the property. From buying beds, mattresses and sofas to equipping the kitchen with a refrigerator, cooker and oth"
+  }
+ ]
 }

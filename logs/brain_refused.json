@@ -1,5 +1,14 @@
 [
  {
+  "date": "2026-12-28",
+  "at": "2026-12-26T01:34:30+01:00",
+  "short_day": true,
+  "state": "rivers",
+  "problems": [
+   "a cited post names the section number (e.g. s.5) in its copy"
+  ]
+ },
+ {
   "date": "2026-12-26",
   "at": "2026-12-24T01:31:20+01:00",
   "short_day": false,
@@ -372,19 +381,6 @@
    "price ₦200,000 is neither ours nor in a cited fact",
    "price ₦200,000 is neither ours nor in a cited fact",
    "price ₦200,000 is neither ours nor in a cited fact"
-  ]
- },
- {
-  "date": "2026-12-03",
-  "at": "2026-12-01T01:32:18+01:00",
-  "short_day": true,
-  "state": "abuja",
-  "problems": [
-   "verifier: legal statement not on the shelf — \"Your landlord refuses to fix that leaking roof? Don't just suffer in silence. You have rights, but you must follow steps\"",
-   "verifier: legal statement not on the shelf — \"Always notify your landlord in writing about the repair needed. This creates a record and shows you've given them a chan\"",
-   "verifier: legal statement not on the shelf — 'Obtain at least two professional quotes for the repair. This proves the work is necessary and the cost is reasonable, pr'",
-   "verifier: legal statement not on the shelf — \"After notification, give your landlord a reasonable time to carry out the repairs themselves. What's 'reasonable' depend\"",
-   "verifier: legal statement not on the shelf — 'If all steps are followed, you may repair and deduct the cost from your next rent payment. Keep all receipts and documen'"
   ]
  }
 ]
