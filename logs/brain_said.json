@@ -1045,5 +1045,21 @@
   "tool": "rent-review",
   "tool_routed": false,
   "news_hook": null
+ },
+ {
+  "date": "2026-12-28",
+  "theme": "rivers-caution-fee-written-terms",
+  "headline": "One caution fee rule for Rivers tenants",
+  "post_type": "educational",
+  "hook_type": "STAT",
+  "state": "rivers",
+  "fact_ids": [],
+  "recalled": 0,
+  "plate": "naira notes table",
+  "short": true,
+  "reader": "ngozi",
+  "tool": "caution-fee",
+  "tool_routed": false,
+  "news_hook": null
  }
 ]

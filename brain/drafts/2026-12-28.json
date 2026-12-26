@@ -1,0 +1,92 @@
+{
+ "version": 1,
+ "status": "approved",
+ "date": "2026-12-28",
+ "generated_at": "2026-12-26T07:27:11+01:00",
+ "theme": "rivers-caution-fee-written-terms",
+ "post_type": "educational",
+ "hook_type": "STAT",
+ "state": "rivers",
+ "claims": [],
+ "recalled": [],
+ "post": {
+  "headline": "One caution fee rule for Rivers tenants",
+  "lines": [
+   "Your caution fee is not extra rent.",
+   "Record the deposit and its refund terms in writing.",
+   "Protect your money before you move in."
+  ],
+  "cta": "Send this to the friend paying a caution fee in Port Harcourt.",
+  "hashtags": [
+   "#DocOga",
+   "#RiversTenants",
+   "#PortHarcourt",
+   "#CautionFee"
+  ]
+ },
+ "threads": {
+  "text": "Landlords in Rivers State taking caution deposits must put the refund terms in writing. Do not leave your money unprotected with cash transfers. Which state are you renting in?",
+  "hashtags": [
+   "#DocOga",
+   "#TenantRights"
+  ],
+  "topic": "Rivers Tenancy Rules",
+  "poll": null,
+  "evening": "A caution fee is held for damage, not for the landlord's personal bills. Always write the refund terms down."
+ },
+ "visual": {
+  "kicker": "Know your rights",
+  "layout": "stat",
+  "big": "1 RULE",
+  "plate": "naira notes table"
+ },
+ "short": {
+  "title": "What a caution fee is. Never extra rent.",
+  "hook_sub": "Protect your money.",
+  "hook_say": "Moving into a new flat in Port Harcourt and paying a caution fee? Hear this rule before you hand over cash.",
+  "tips": [
+   {
+    "text": "Not extra rent",
+    "sub": "Never pay it as rent.",
+    "say": "A caution fee is strictly for potential damages, not for advancing your monthly rent."
+   },
+   {
+    "text": "Not agent fee",
+    "sub": "Keep it separate.",
+    "say": "Agents cannot swallow your caution deposit inside their inspection or agency charges."
+   },
+   {
+    "text": "Write terms down",
+    "sub": "Agree on refunds.",
+    "say": "In Rivers State, record the deposit and exact refund conditions clearly in writing."
+   },
+   {
+    "text": "Make your paper",
+    "sub": "Use DocOga free.",
+    "say": "Create a clean caution fee receipt on your phone in under two minutes using DocOga."
+   }
+  ],
+  "hook_text": "WHAT A CAUTION FEE IS.\nNEVER EXTRA RENT.",
+  "series": {
+   "slug": "caution-fee",
+   "name": "Caution fee",
+   "part": 1,
+   "total": 5,
+   "label": "What a caution fee is"
+  }
+ },
+ "why": "Today's STAT hook and caution fee short target Rivers tenants setting up deposits correctly.",
+ "tool": "caution-fee",
+ "tool_routed": false,
+ "reader": "ngozi",
+ "news_hook": null,
+ "quiz": null,
+ "gates": [
+  "citation",
+  "no-claims",
+  "lint",
+  "repetition",
+  "shape"
+ ],
+ "note": ""
+}
