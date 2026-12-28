@@ -1059,5 +1059,26 @@
     },
     "series_playlist_id": "",
     "series_item_id": ""
+  },
+  {
+    "video_id": "lHK6fZR9QZU",
+    "kind": "short",
+    "title": "What a caution fee is. Never extra rent.",
+    "date": "2026-12-28",
+    "comment_text": "Full episode (free, 9 minutes): Caution Fee, Commitment Fee: What Landlords Cannot Demand In Edo & Lagos (Deep-Dive 12) — https://www.youtube.com/watch?v=Jqm3IY1rpms\nPart 1 of 5 · Caution fee.\nPart 2 tomorrow, 7:00pm.\n\nWhich of these do you already do — and which one have you been skipping? Tell me below 👇\n\nFree receipt, tenancy agreement and notice templates (no sign-up): https://docoga.com.ng/?s=yt",
+    "comment_id": "",
+    "playlist_id": "",
+    "playlist_item_id": "",
+    "planned_at": "2026-12-28T17:11:31+00:00",
+    "notes": [],
+    "series": {
+      "slug": "caution-fee",
+      "name": "Caution fee",
+      "part": 1,
+      "total": 5,
+      "week_start": "2026-12-28"
+    },
+    "series_playlist_id": "",
+    "series_item_id": ""
   }
 ]

@@ -1,19 +1,6 @@
 {
   "history": [
     {
-      "date": "2026-12-04",
-      "video_id": "8oPbRZt5PLg",
-      "title": "Moving out clean (part 5 of 5) #Shorts",
-      "url": "https://docoga-pass.johnazani.workers.dev/m/6AAiORSylTL-0GoKXKQ7hgZWtTdCQvt6.mp4",
-      "name": "6AAiORSylTL-0GoKXKQ7hgZWtTdCQvt6",
-      "bytes": 30355941,
-      "hosted_at": "2026-12-04T17:11:25+00:00",
-      "expires_at": "2026-12-05T23:11:25+00:00",
-      "run_id": "47382262880",
-      "series": "Part 5 of 5 · Repairs and moving in",
-      "series_topic": "Repairs and moving in"
-    },
-    {
       "date": "2026-12-07",
       "video_id": "2vXDeVfyMNE",
       "title": "Caution fee refund in Nigeria: sign without asking, fund the repaint #Shorts",
@@ -181,19 +168,32 @@
       "run_id": "51818498649",
       "series": "Part 5 of 5 · Notice to quit",
       "series_topic": "Notice to quit"
+    },
+    {
+      "date": "2026-12-28",
+      "video_id": "lHK6fZR9QZU",
+      "title": "What a caution fee is. Never extra rent (part 1 of 5) #Shorts",
+      "url": "https://docoga-pass.johnazani.workers.dev/m/tkcDEAqoWDvGexopK4Z5zpPgKOkZ05Yf.mp4",
+      "name": "tkcDEAqoWDvGexopK4Z5zpPgKOkZ05Yf",
+      "bytes": 27090042,
+      "hosted_at": "2026-12-28T17:12:38+00:00",
+      "expires_at": "2026-12-29T23:12:38+00:00",
+      "run_id": "52342674420",
+      "series": "Part 1 of 5 · Caution fee",
+      "series_topic": "Caution fee"
     }
   ],
   "latest": {
-    "date": "2026-12-25",
-    "video_id": "LyIEc3TwLPg",
-    "title": "Answering a notice. Know your rights (part 5 of 5) #Shorts",
-    "url": "https://docoga-pass.johnazani.workers.dev/m/V50SkJC1W7QabXz3FyrFEAODwn9oQoIJ.mp4",
-    "name": "V50SkJC1W7QabXz3FyrFEAODwn9oQoIJ",
-    "bytes": 40282328,
-    "hosted_at": "2026-12-25T17:14:43+00:00",
-    "expires_at": "2026-12-26T23:14:43+00:00",
-    "run_id": "51818498649",
-    "series": "Part 5 of 5 · Notice to quit",
-    "series_topic": "Notice to quit"
+    "date": "2026-12-28",
+    "video_id": "lHK6fZR9QZU",
+    "title": "What a caution fee is. Never extra rent (part 1 of 5) #Shorts",
+    "url": "https://docoga-pass.johnazani.workers.dev/m/tkcDEAqoWDvGexopK4Z5zpPgKOkZ05Yf.mp4",
+    "name": "tkcDEAqoWDvGexopK4Z5zpPgKOkZ05Yf",
+    "bytes": 27090042,
+    "hosted_at": "2026-12-28T17:12:38+00:00",
+    "expires_at": "2026-12-29T23:12:38+00:00",
+    "run_id": "52342674420",
+    "series": "Part 1 of 5 · Caution fee",
+    "series_topic": "Caution fee"
   }
 }
