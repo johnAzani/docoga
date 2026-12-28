@@ -1,5 +1,5 @@
 {
- "pulled_at": "2026-12-28T00:30:57+00:00",
+ "pulled_at": "2026-12-28T07:12:00+00:00",
  "days": 14,
  "items": [
   {
@@ -42,7 +42,7 @@
   "https://mushrooms.ng/sitemap.xml: 0 changed page(s)",
   "https://lexpraxisng.com/feed/: 1 fresh post(s)",
   "https://olamideoyetayolegal.com/feed/: 0 fresh post(s)",
-  "https://www.youtube.com/feeds/videos.xml?channel_id=UCa158r8OZoEia4z2DhPg2LA: 3 fresh post(s)"
+  "https://www.youtube.com/feeds/videos.xml?channel_id=UCa158r8OZoEia4z2DhPg2LA: unreachable (HTTP Error 503: Service Unavailable)"
  ],
  "unwatchable": [
   "@legalfriendng — Real Estate Lawyer (TikTok)",
