@@ -1,0 +1,52 @@
+{
+ "version": 1,
+ "status": "approved",
+ "source": "listening",
+ "kind": "answer_page",
+ "date": "2026-12-28",
+ "theme": "tenant-protections-under-the-tenancy-law-of-lagos",
+ "state": "lagos",
+ "tool": "tenant-rights",
+ "topic": "protections",
+ "post": {
+  "headline": "Tenant Protections Under The Tenancy Law Of Lagos",
+  "lines": [
+   "Many tenants in Lagos live in fear that a landlord can wake up one morning, remove the roof, or lock the gate. The law gives you clear safeguards so nobody can push you around without proper court process.",
+   "1. You have the right to quiet and peaceable enjoyment of the property, which covers your privacy, freedom from unreasonable disturbance, exclusive possession subject to the landlord's restricted right to inspect, and the use of common areas (s.6).",
+   "2. If you carried out improvements on the building with the landlord's previous written consent, you can claim compensation for those improvements when you are quitting (s.6(2)).",
+   "3. If your landlord refuses to collect rent so they can claim you owe, you can apply to the court to pay that rent directly into the court registry (s.29).",
+   "4. A landlord cannot take laws into their hands: demolishing, altering, or modifying a building to eject a tenant without court approval, forcibly ejecting or attempting to eject, or threatening or molesting a tenant is an offence punishable by a fine of 250,000 Naira or 6 months imprisonment (s.44(1)).",
+   "5. Even when the court issues a warrant for possession, that warrant runs for three months and can only be renewed every three months for at most three renewals (s.41), and nobody can execute that warrant to enter on a Sunday or public holiday (s.42).",
+   "Keep all your receipts, written letters, and approvals safe, and do not pack out out of fear if someone threatens you without a court order."
+  ]
+ },
+ "quiz": {
+  "question": "What rights protect a tenant under Lagos tenancy law?",
+  "explanation": "Lagos law gives you quiet enjoyment of your home, shields you from self-help eviction, and lets you pay rent into court if rejected (s.6, s.29, s.44(1))."
+ },
+ "claims": [
+  {
+   "text": "You have the right to quiet and peaceable enjoyment of the property, which covers your privacy, freedom from unreasonable disturbance, exclusive possession subject to the landlord's restricted right to inspect, and the use of common areas (s.6).",
+   "fact_id": "lagos:protections:1"
+  },
+  {
+   "text": "If you carried out improvements on the building with the landlord's previous written consent, you can claim compensation for those improvements when you are quitting (s.6(2)).",
+   "fact_id": "lagos:protections:2"
+  },
+  {
+   "text": "If your landlord refuses to collect rent so they can claim you owe, you can apply to the court to pay that rent directly into the court registry (s.29).",
+   "fact_id": "lagos:protections:3"
+  },
+  {
+   "text": "A landlord cannot take laws into their hands: demolishing, altering, or modifying a building to eject a tenant without court approval, forcibly ejecting or attempting to eject, or threatening or molesting a tenant is an offence punishable by a fine of 250,000 Naira or 6 months imprisonment (s.44(1)).",
+   "fact_id": "lagos:protections:4"
+  },
+  {
+   "text": "Even when the court issues a warrant for possession, that warrant runs for three months and can only be renewed every three months for at most three renewals (s.41), and nobody can execute that warrant to enter on a Sunday or public holiday (s.42).",
+   "fact_id": "lagos:protections:5"
+  }
+ ],
+ "why": "Tenants facing harassment or sudden ejection threats need to know the specific legal boundaries that protect them in Lagos.",
+ "asked": "",
+ "url": "https://docoga.com.ng/guides/tenant-protections-under-the-tenancy-law-of-lagos"
+}

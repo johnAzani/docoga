@@ -1,7 +1,7 @@
 {
- "fetched": "2026-12-27T06:17:34+00:00",
+ "fetched": "2026-12-28T00:30:57+00:00",
  "sources": [
-  "Punch: 29 stories",
+  "Punch: 30 stories",
   "Vanguard: 20 stories",
   "BusinessDay: 5 stories",
   "TheCable: unreachable (HTTP Error 403: Forbidden)",
@@ -11,27 +11,18 @@
  ],
  "items": [
   {
-   "title": "EPL: Sone Aluko makes history as Ipswich end losing run against Brentford",
-   "link": "https://www.vanguardngr.com/2026/12/epl-sone-aluko-makes-history-as-ipswich-end-losing-run-against-brentford/",
-   "published": "2026-12-26T22:02:26+00:00",
-   "source": "Vanguard",
-   "score": 6,
+   "title": "Abuja residents groan under rising house rents",
+   "link": "https://www.premiumtimesng.com/news/more-news/935175-abuja-residents-groan-under-rising-house-rents.html",
+   "published": "2026-12-27T20:30:36+00:00",
+   "source": "Premium Times",
+   "score": 18,
    "matched": [
-    "rent"
-   ],
-   "summary": "For Aluko, the appointment marks a significant step in his transition from professional football to management. The post EPL: Sone Aluko makes history as Ipswich end losing run against Brentford appea"
-  },
-  {
-   "title": "How much it costs to furnish a 2-bedroom apartment in Lagos",
-   "link": "https://nairametrics.com/2026/12/25/how-much-it-costs-to-furnish-a-2-bedroom-apartment-in-lagos/",
-   "published": "2026-12-25T15:38:34+00:00",
-   "source": "Nairametrics",
-   "score": 5,
-   "matched": [
+    "tenant",
+    "tenants",
     "rent",
-    "apartment"
+    "rents"
    ],
-   "summary": "Moving into a new apartment comes with expenses that go beyond paying rent or securing the property. From buying beds, mattresses and sofas to equipping the kitchen with a refrigerator, cooker and oth"
+   "summary": "The astronomical increase has left many tenants struggling to cope with the financial pressure. The post Abuja residents groan under rising house rents appeared first on Premium Times Nigeria."
   }
  ]
 }

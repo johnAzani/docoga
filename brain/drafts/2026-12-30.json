@@ -1,0 +1,102 @@
+{
+ "version": 1,
+ "status": "approved",
+ "date": "2026-12-30",
+ "generated_at": "2026-12-28T01:37:31+01:00",
+ "theme": "abuja-caution-fee-contract-rules",
+ "post_type": "pidgin",
+ "hook_type": "HOWTO",
+ "state": "abuja",
+ "claims": [
+  {
+   "text": "For Abuja, the Recovery of Premises Act no get any provision to regulate caution fee or agent commission.",
+   "fact_id": "abuja:caution_fee:1"
+  },
+  {
+   "text": "Because statute no cover deposit for FCT, everything na wetin you and landlord write down inside agreement.",
+   "fact_id": "abuja:caution_fee:1"
+  }
+ ],
+ "recalled": [],
+ "post": {
+  "headline": "How to protect your caution fee for Abuja",
+  "lines": [
+   "How to protect your caution fee before you pay for Abuja house.",
+   "For Abuja, the Recovery of Premises Act no get any provision to regulate caution fee or agent commission.",
+   "Because statute no cover deposit for FCT, everything na wetin you and landlord write down inside agreement.",
+   "If you no write down wetin landlord fit deduct and the refund date, you go struggle to collect your balance."
+  ],
+  "cta": "Send this to the friend renting a new flat in Abuja this month.",
+  "hashtags": [
+   "#DocOga",
+   "#AbujaTenants",
+   "#CautionFee",
+   "#NigerianLaw"
+  ]
+ },
+ "threads": {
+  "text": "How to protect your caution fee for Abuja: the law for FCT no get any provision on deposit. No statutory limit or rules exist for the Act. Whatever landlord fit deduct and when dem go pay you back depend purely on wetin dey your tenancy agreement. Make sure say you write down the terms before you pay. Did your current landlord sign caution terms?",
+  "hashtags": [
+   "#DocOga",
+   "#AbujaRent"
+  ],
+  "topic": "Tenant Rights Nigeria",
+  "poll": null,
+  "evening": "In Abuja, the Recovery of Premises Act is silent on caution fees. Any deduction or refund rule is purely a matter of contract. If it is not written into your tenancy agreement, recovering it becomes hard work."
+ },
+ "visual": {
+  "kicker": "oya make we talk",
+  "layout": "poster",
+  "big": "",
+  "plate": "keys wooden door"
+ },
+ "short": {
+  "title": "What may be deducted.",
+  "hook_sub": "Landlords cannot deduct just anything.",
+  "hook_say": "You want your caution fee back, but your landlord brings a long bill for repairs. Here is how deductions actually work under a proper agreement.",
+  "tips": [
+   {
+    "text": "Inspect the property first",
+    "sub": "Record every pre-existing crack today",
+    "say": "Do a thorough walkthrough on day one and list every existing fault. If a defect was already there, you cannot be made to pay for it later."
+   },
+   {
+    "text": "Fair wear is excluded",
+    "sub": "Normal aging is not tenant damage",
+    "say": "Faded walls and normal aging from daily living belong to the property owner. Caution deductions are only meant for actual tenant damage."
+   },
+   {
+    "text": "Demand repair receipts",
+    "sub": "Never accept estimated verbal bills",
+    "say": "If a landlord claims money for fixing a broken fitting, ask for the contractor invoice. Deductions must match real repair costs."
+   },
+   {
+    "text": "Write the refund rules",
+    "sub": "Put the return deadline on paper",
+    "say": "Set a clear written deadline for returning your deposit balance. A standard caution fee receipt locks down the exact refund timeline."
+   }
+  ],
+  "hook_text": "WHAT MAY BE DEDUCTED.",
+  "series": {
+   "slug": "caution-fee",
+   "name": "Caution fee",
+   "part": 3,
+   "total": 5,
+   "label": "What may be deducted"
+  }
+ },
+ "why": "Wednesday pidgin explainer for Tunde on Abuja caution fee deductions during the payday renewal window, strictly following the FCT law shelf and Caution Fee series part 3.",
+ "tool": "caution-fee",
+ "tool_routed": false,
+ "reader": "tunde",
+ "news_hook": null,
+ "quiz": null,
+ "gates": [
+  "citation",
+  "verification",
+  "lint",
+  "repetition",
+  "shape"
+ ],
+ "note": ""
+}

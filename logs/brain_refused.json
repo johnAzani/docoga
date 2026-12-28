@@ -1,6 +1,16 @@
 [
  {
   "date": "2026-12-29",
+  "at": "2026-12-28T01:35:25+01:00",
+  "short_day": true,
+  "state": "kano",
+  "problems": [
+   "quiz.explanation must carry the section of its fact (no provision found)",
+   "a cited post names the section number (e.g. s.5) in its copy"
+  ]
+ },
+ {
+  "date": "2026-12-29",
   "at": "2026-12-27T07:20:10+01:00",
   "short_day": true,
   "state": "kano",
@@ -370,15 +380,6 @@
   "state": "kwara",
   "problems": [
    "post.cta must ask the reader to send, forward, share, tag, reply or answer — not a slogan"
-  ]
- },
- {
-  "date": "2026-12-04",
-  "at": "2026-12-02T01:32:20+01:00",
-  "short_day": true,
-  "state": "cross-river",
-  "problems": [
-   "headline is 73 characters; max 70"
   ]
  }
 ]

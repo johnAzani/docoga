@@ -1,6 +1,15 @@
 {
- "pulled_at": "2026-12-27T06:17:49+00:00",
- "items": [],
+ "pulled_at": "2026-12-28T00:31:15+00:00",
+ "items": [
+  {
+   "title": "Lawyer Explains how Husbands Should act in court over wives feeding claims",
+   "url": "https://www.nairaland.com/8805667/lawyer-explains-how-husbands-should",
+   "board": "family",
+   "source": "Nairaland",
+   "order": 8805667,
+   "score": 8
+  }
+ ],
  "answered": [
   {
    "date": "2026-10-30",
@@ -77,11 +86,26 @@
    "kind": "answer_page",
    "state_slug": "cross-river",
    "topic": "protections"
+  },
+  {
+   "date": "2026-12-28",
+   "url": "https://docoga.com.ng/guides/tenant-protections-under-the-tenancy-law-of-lagos",
+   "title": "Tenant Protections Under The Tenancy Law Of Lagos",
+   "kind": "answer_page",
+   "state_slug": "lagos",
+   "topic": "protections"
   }
  ],
  "sources": [
-  "Nairaland Properties: 65",
-  "Nairaland Family: 60",
-  "Nairaland Politics: 63"
+  "Nairaland Properties: 66",
+  "Nairaland Family: 59",
+  "Nairaland Politics: 62"
+ ],
+ "answer_log": [
+  {
+   "at": "2026-12-28T00:38:04+00:00",
+   "outcome": "drafted",
+   "reason": "https://docoga.com.ng/guides/tenant-protections-under-the-tenancy-law-of-lagos"
+  }
  ]
 }

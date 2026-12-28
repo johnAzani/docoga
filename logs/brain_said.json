@@ -1061,5 +1061,24 @@
   "tool": "caution-fee",
   "tool_routed": false,
   "news_hook": null
+ },
+ {
+  "date": "2026-12-30",
+  "theme": "abuja-caution-fee-contract-rules",
+  "headline": "How to protect your caution fee for Abuja",
+  "post_type": "pidgin",
+  "hook_type": "HOWTO",
+  "state": "abuja",
+  "fact_ids": [
+   "abuja:caution_fee:1",
+   "abuja:caution_fee:1"
+  ],
+  "recalled": 0,
+  "plate": "keys wooden door",
+  "short": true,
+  "reader": "tunde",
+  "tool": "caution-fee",
+  "tool_routed": false,
+  "news_hook": null
  }
 ]
