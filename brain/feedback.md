@@ -1,19 +1,19 @@
 # What the numbers said — written 2026-12-28 by tools/brain.py feedback
 
-## Scorecard 2026-W53 (taken 2026-12-28 05:40)
+## Scorecard 2026-W53 (taken 2026-12-28 14:48)
 
 **Money:** 0 passes / ₦0 this week · 0 passes / ₦0 in 28 days
-**Traffic:** 78 visits to the site this week (Nigeria 16.7%) — facebook 61, direct 15, search 2
+**Traffic:** 79 visits to the site this week (Nigeria 15.2%) — facebook 63, direct 14, search 2
 **Sold by channel (28 days):** none tagged yet · checkout taps: direct 1
 **Google (28 days, pulled 2026-12-28):** 0 clicks / 6 impressions, CTR 0.0% — no queries yet
 
 | Channel | Followers | 7-day views | Signal |
 |---|---|---|---|
-| Facebook | 1 | 0 | shares/post 0.0% · comments/post 1.0 · clicks/post 0.0% |
+| Facebook | 1 | 1 | shares/post 0.0% · comments/post 1.0 · clicks/post 0.0% |
 | Instagram | 12 | 6 | sends+saves per reach 0.0% · per post 0.0% |
-| Threads | 0 | 34 | replies/post 45.0% · reposts/post 0.0% |
+| Threads | 0 | 27 | replies/post 45.0% · reposts/post 0.0% |
 | Telegram | 2 | — | members only (Bot API has no views) |
-| YouTube | 49 | 1,018 total | top Short: Skip the photos. Pay for old damage. |
+| YouTube | 49 | 1,021 total | top Short: Skip the photos. Pay for old damage. |
 
 ### Goals
 | Goal | Actual | Target | Status |
@@ -46,32 +46,33 @@
 - Profile visits from posts: 0; follows from posts: 0; website taps this week: 0.
 Facebook engagement by posting hour (WAT): 4:00 → 2.0, 6:00 → 2.0, 9:00 → 2.0
 Instagram engagement by posting hour (WAT): 18:00 → 2.0, 19:00 → 2.0
-Threads engagement by posting hour (WAT): 20:00 → 3.0, 13:00 → 0.86, 7:00 → 0.0
+Threads engagement by posting hour (WAT): 20:00 → 3.0, 13:00 → 1.12, 7:00 → 0.0
 
 ### What the brain's choices earned (avg engagement score, posts)
 | Dimension | Choice | Avg | n |
 |---|---|---|---|
-| hook_type | CLAIM | 2.2 | 5 |
+| hook_type | CLAIM | 2.0 | 4 |
 | hook_type | STORY | 2.0 | 3 |
 | hook_type | QUESTION | 2.0 | 4 |
 | hook_type | STAKES | 2.0 | 3 |
-| hook_type | STAT | 1.9 | 9 |
+| hook_type | STAT | 1.8 | 12 |
 | hook_type | CURIOSITY | 1.8 | 13 |
-| hook_type | rotation | 1.7 | 12 |
+| hook_type | rotation | 1.8 | 11 |
 | hook_type | HOWTO | 1.5 | 12 |
-| post_type | engagement | 2.1 | 10 |
+| post_type | engagement | 2.0 | 9 |
 | post_type | state_spotlight | 2.0 | 3 |
 | post_type | promo | 1.9 | 9 |
+| post_type | rotation | 1.8 | 11 |
+| post_type | educational | 1.7 | 3 |
 | post_type | pidgin | 1.7 | 11 |
-| post_type | rotation | 1.7 | 12 |
 | post_type | checklist | 1.6 | 8 |
 | post_type | story | 1.6 | 8 |
 | reader | tunde | 2.0 | 4 |
-| reader | okafor | 1.9 | 19 |
-| reader | ngozi | 1.7 | 26 |
-| reader | rotation | 1.7 | 12 |
-| source | brain | 1.8 | 49 |
-| source | rotation | 1.7 | 12 |
+| reader | okafor | 1.8 | 18 |
+| reader | rotation | 1.8 | 11 |
+| reader | ngozi | 1.7 | 29 |
+| source | brain | 1.8 | 51 |
+| source | rotation | 1.8 | 11 |
 
 ### Brain IQ — is the editor getting smarter?
 - packs passed the gates first time: 45% ▼ (last week 67%) — 5 approved, 6 night(s) refused
@@ -79,7 +80,7 @@ Threads engagement by posting hour (WAT): 20:00 → 3.0, 13:00 → 0.86, 7:00 �
 - answer page this week: yes
 - law shelf: 319 facts across 9 states
 - shelf recall: 2 legal sentence(s) matched to an uncited fact instead of refused (last week 2)
-- lessons it is carrying into every prompt: section_in_copy ×34, short_shape ×11, beats ×3, not_on_shelf ×2, repeat ×1, style ×1
+- lessons it is carrying into every prompt: section_in_copy ×35, short_shape ×11, beats ×3, not_on_shelf ×2, repeat ×1, style ×1
 - shelf gaps (60 days): 8 pair(s) blocked; research targets: none — every blocked pair is already on the shelf
 - last brain improvement: 2026-11-12 (46 day(s) ago) — **The brief names the right page, or none.** Read back: the first page brief (the — ⚠️ past 14 days: the brain is owed an improvement
 
@@ -160,12 +161,14 @@ Threads engagement by posting hour (WAT): 20:00 → 3.0, 13:00 → 0.86, 7:00 �
 - YouTube fan funding is behind pace: 451 to go, 0 a week now, 34.3 a week needed by 2027-03-31 — this week every Youtube post ends with the follow line ('follow for the next rule') and the Reel/Short names the Page by hand.
 - Instagram gifts is behind pace: 988 to go, 0 a week now, 56.7 a week needed by 2027-04-30 — this week every Instagram post ends with the follow line ('follow for the next rule') and the Reel/Short names the Page by hand.
 - Telegram Stars is behind pace: 998 to go, 0 a week now, 57.3 a week needed by 2027-04-30 — this week every Telegram post ends with the follow line ('follow for the next rule') and the Reel/Short names the Page by hand.
-- Readers reach the site from Facebook most (61 visits); keep the mix
-- Facebook best this fortnight: '🎬 Deep-Dive 12 (9 minutes): Caution Fee and Premiums: What L' (2); '🎬 Deep-Dive 12 (9 minutes): Caution Fee and Premiums: What L' (2) — write the next facebook post in that register, on a different theme.
-- Instagram best this fortnight: 'Most people assume a landlord can hike rent every single Dec' (2); 'Your Anambra landlord cannot just throw you out because Chri' (2) — write the next instagram post in that register, on a different theme.
-- Threads best this fortnight: 'In Enugu, raising rent every single year breaks the law. A r' (3); 'Most people assume a landlord can hike rent every single Dec' (3) — write the next threads post in that register, on a different theme.
+- Readers reach the site from Facebook most (63 visits); keep the mix
+- Facebook best this fortnight: 'One caution fee rule for Rivers tenants
 
-## YouTube (snapshot 2026-12-28): 49 subscribers, 1018 views, 66 videos
+Your caution fee is' (2); '🎬 Deep-Dive 12 (9 minutes): Caution Fee and Premiums: What L' (2) — write the next facebook post in that register, on a different theme.
+- Instagram best this fortnight: 'Most people assume a landlord can hike rent every single Dec' (2); 'Your Anambra landlord cannot just throw you out because Chri' (2) — write the next instagram post in that register, on a different theme.
+- Threads best this fortnight: 'In case you missed it: Caution Fee, Commitment Fee: What Lan' (3); 'In Enugu, raising rent every single year breaks the law. A r' (3) — write the next threads post in that register, on a different theme.
+
+## YouTube (snapshot 2026-12-28): 49 subscribers, 1021 views, 66 videos
 - Top short: 'Skip the photos. Pay for old damage.' 213 views; 'Skip the photos. Pay for old damage.' 93 views; 'Sign without asking. Fund the repaint.' 88 views
 - Top longform: 'Quit Notice in Rivers and Lagos: The Anniversary Trap' 6 views; 'Caution Fee: The Refund War' 6 views; 'The Rent Receipt: The ₦50 Paper That Wins Cases' 5 views
 
