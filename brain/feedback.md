@@ -1,19 +1,19 @@
 # What the numbers said — written 2026-12-28 by tools/brain.py feedback
 
-## Scorecard 2026-W52 (taken 2026-12-21 13:29)
+## Scorecard 2026-W53 (taken 2026-12-28 05:40)
 
 **Money:** 0 passes / ₦0 this week · 0 passes / ₦0 in 28 days
-**Traffic:** 67 visits to the site this week (Nigeria 0.0%) — no referrers yet
-**Sold by channel (28 days):** none tagged yet · checkout taps: direct 2
-**Google (28 days, pulled 2026-12-21):** 0 clicks / 5 impressions, CTR 0.0% — no queries yet
+**Traffic:** 78 visits to the site this week (Nigeria 16.7%) — facebook 61, direct 15, search 2
+**Sold by channel (28 days):** none tagged yet · checkout taps: direct 1
+**Google (28 days, pulled 2026-12-28):** 0 clicks / 6 impressions, CTR 0.0% — no queries yet
 
 | Channel | Followers | 7-day views | Signal |
 |---|---|---|---|
-| Facebook | 1 | 5 | shares/post 0.0% · comments/post 1.0 · clicks/post 0.0% |
-| Instagram | 12 | 35 | sends+saves per reach 0.0% · per post 0.0% |
-| Threads | 0 | 54 | replies/post 40.0% · reposts/post 0.0% |
+| Facebook | 1 | 0 | shares/post 0.0% · comments/post 1.0 · clicks/post 0.0% |
+| Instagram | 12 | 6 | sends+saves per reach 0.0% · per post 0.0% |
+| Threads | 0 | 34 | replies/post 45.0% · reposts/post 0.0% |
 | Telegram | 2 | — | members only (Bot API has no views) |
-| YouTube | 49 | 999 total | top Short: Skip the photos. Pay for old damage. |
+| YouTube | 49 | 1,018 total | top Short: Skip the photos. Pay for old damage. |
 
 ### Goals
 | Goal | Actual | Target | Status |
@@ -26,62 +26,62 @@
 | YouTube subscribers (+13/week) | 49 | 62.0 | 🔻 |
 | Facebook shares per view (>= 1.5%) | 0.0% | 1.5% | 🔻 |
 | Instagram shares+saves per reach (>= 1.5%) | 0.0% | 1.5% | 🔻 |
-| Threads replies per post (>= 3) | 40.0% | 3.0 | 🔻 |
+| Threads replies per post (>= 3) | 45.0% | 3.0 | 🔻 |
 | Facebook comments per post (>= 2) | 1.0 | 2.0 | 🔻 |
 
 ### Milestones (where the audience becomes income)
 | Milestone | Now | To go | Pace/week | Needed/week | ETA | Status |
 |---|---|---|---|---|---|---|
-| Facebook 500 followers — unlocks Stars (needs 500 for 30 straight days) | 1 | 499 | 0.0% | 87.3 | — | 🔻 behind pace (due 2027-01-31) |
-| YouTube 500 subscribers — fan-funding tier of the Partner Program | 49 | 451 | 0.0% | 31.9 | — | 🔻 behind pace (due 2027-03-31) |
-| Instagram 1,000 followers — subscriptions/gifts eligibility | 12 | 988 | -30.0% | 53.6 | — | 🔻 behind pace (due 2027-04-30) |
-| Telegram 1,000 members — channel ads/stars eligibility | 2 | 998 | 0.0% | 54.2 | — | 🔻 behind pace (due 2027-04-30) |
+| Facebook 500 followers — unlocks Stars (needs 500 for 30 straight days) | 1 | 499 | 0.0% | 105.8 | — | 🔻 behind pace (due 2027-01-31) |
+| YouTube 500 subscribers — fan-funding tier of the Partner Program | 49 | 451 | 0.0% | 34.3 | — | 🔻 behind pace (due 2027-03-31) |
+| Instagram 1,000 followers — subscriptions/gifts eligibility | 12 | 988 | 0.0% | 56.7 | — | 🔻 behind pace (due 2027-04-30) |
+| Telegram 1,000 members — channel ads/stars eligibility | 2 | 998 | 0.0% | 57.3 | — | 🔻 behind pace (due 2027-04-30) |
 
 ### Instagram diagnosis — is anyone seeing it?
-- Strangers who saw us this week: 1 (followers: 4) — 20.0% of all reach was recommendation.
-- Posts shown to nobody (reach 0) this fortnight: 1 of 15.
-- Reels reach 2.4 people per post; text cards and carousels 0.9 — Instagram says it shows majority-text posts less (Ranking Explained, 31 May 2023).
-- Reels hold a viewer 2.0 s on average; 71.0% leave inside 3 seconds — the first 3 seconds decide the second wave.
+- Strangers who saw us this week: 0 (followers: 2) — 0.0% of all reach was recommendation.
+- Posts shown to nobody (reach 0) this fortnight: 9 of 18.
+- Reels reach 1.0 people per post; text cards and carousels 0.4 — Instagram says it shows majority-text posts less (Ranking Explained, 31 May 2023).
+- Reels hold a viewer 1.4 s on average; 46.0% leave inside 3 seconds — the first 3 seconds decide the second wave.
 - Per 100 people reached: 0.0 likes, 0 shares — Mosseri's two rates; sends per reach is the one that buys stranger reach.
 - Profile visits from posts: 0; follows from posts: 0; website taps this week: 0.
-Facebook engagement by posting hour (WAT): 0:00 → 2.0, 1:00 → 2.0, 2:00 → 2.0
-Instagram engagement by posting hour (WAT): 18:00 → 2.0, 19:00 → 2.0, 20:00 → 2.0
+Facebook engagement by posting hour (WAT): 4:00 → 2.0, 6:00 → 2.0, 9:00 → 2.0
+Instagram engagement by posting hour (WAT): 18:00 → 2.0, 19:00 → 2.0
 Threads engagement by posting hour (WAT): 20:00 → 3.0, 13:00 → 0.86, 7:00 → 0.0
 
 ### What the brain's choices earned (avg engagement score, posts)
 | Dimension | Choice | Avg | n |
 |---|---|---|---|
-| hook_type | HOWTO | 2.0 | 1 |
-| hook_type | CURIOSITY | 2.0 | 4 |
-| hook_type | rotation | 1.9 | 8 |
-| hook_type | QUESTION | 1.8 | 14 |
-| hook_type | CLAIM | 1.7 | 10 |
-| hook_type | STAKES | 1.7 | 9 |
-| hook_type | STAT | 1.5 | 6 |
-| hook_type | STORY | 1.5 | 6 |
-| post_type | engagement | 2.0 | 9 |
-| post_type | rotation | 1.9 | 8 |
-| post_type | promo | 1.7 | 9 |
+| hook_type | CLAIM | 2.2 | 5 |
+| hook_type | STORY | 2.0 | 3 |
+| hook_type | QUESTION | 2.0 | 4 |
+| hook_type | STAKES | 2.0 | 3 |
+| hook_type | STAT | 1.9 | 9 |
+| hook_type | CURIOSITY | 1.8 | 13 |
+| hook_type | rotation | 1.7 | 12 |
+| hook_type | HOWTO | 1.5 | 12 |
+| post_type | engagement | 2.1 | 10 |
+| post_type | state_spotlight | 2.0 | 3 |
+| post_type | promo | 1.9 | 9 |
 | post_type | pidgin | 1.7 | 11 |
-| post_type | checklist | 1.6 | 7 |
+| post_type | rotation | 1.7 | 12 |
+| post_type | checklist | 1.6 | 8 |
 | post_type | story | 1.6 | 8 |
-| post_type | state_spotlight | 1.5 | 6 |
-| reader | ngozi | 2.0 | 4 |
-| reader | rotation | 1.9 | 8 |
-| reader | tunde | 1.8 | 18 |
-| reader | okafor | 1.6 | 28 |
-| source | rotation | 1.9 | 8 |
-| source | brain | 1.7 | 50 |
+| reader | tunde | 2.0 | 4 |
+| reader | okafor | 1.9 | 19 |
+| reader | ngozi | 1.7 | 26 |
+| reader | rotation | 1.7 | 12 |
+| source | brain | 1.8 | 49 |
+| source | rotation | 1.7 | 12 |
 
 ### Brain IQ — is the editor getting smarter?
-- packs passed the gates first time: 67% ▲ (last week 56%) — 6 approved, 3 night(s) refused
-- Deep-Dive drafts: 1 written of 2 attempt(s) (last week 2 of 3)
+- packs passed the gates first time: 45% ▼ (last week 67%) — 5 approved, 6 night(s) refused
+- Deep-Dive drafts: 0 written of 0 attempt(s) (last week 1 of 2)
 - answer page this week: yes
 - law shelf: 319 facts across 9 states
-- shelf recall: 2 legal sentence(s) matched to an uncited fact instead of refused (last week 1)
-- lessons it is carrying into every prompt: section_in_copy ×29, short_shape ×17, beats ×9, unknown_fact ×9, not_on_shelf ×7, price ×3
-- shelf gaps (60 days): 8 pair(s) blocked; research targets: abuja:repairs ×3
-- last brain improvement: 2026-11-12 (39 day(s) ago) — **The brief names the right page, or none.** Read back: the first page brief (the — ⚠️ past 14 days: the brain is owed an improvement
+- shelf recall: 2 legal sentence(s) matched to an uncited fact instead of refused (last week 2)
+- lessons it is carrying into every prompt: section_in_copy ×34, short_shape ×11, beats ×3, not_on_shelf ×2, repeat ×1, style ×1
+- shelf gaps (60 days): 8 pair(s) blocked; research targets: none — every blocked pair is already on the shelf
+- last brain improvement: 2026-11-12 (46 day(s) ago) — **The brief names the right page, or none.** Read back: the first page brief (the — ⚠️ past 14 days: the brain is owed an improvement
 
 ### Competitor watch — the field this week (🔒 docs/DOMINANCE.md)
 - last deep research: 2026-11-16 (42 day(s) ago) — **Dive: the sentinel's false alarm, the FCT bill's true stage, and the week's ⚠️ past 14 days — a new dive is owed
@@ -138,7 +138,7 @@ Threads engagement by posting hour (WAT): 20:00 → 3.0, 13:00 → 0.86, 7:00 �
 
 ### Growth — where the next naira is (🔒 docs/GROWTH.md)
 - ⚠️ the last growth dive is 42 days old (limit 7) — research first, then build
-- money-page share of Google impressions (2026-11-20 → 2026-12-18): 100% (5 of 5) — target 40% ✅
+- money-page share of Google impressions (2026-11-27 → 2026-12-25): 100% (6 of 6) — target 40% ✅
 - zero-click top spots: none in the pull
 - this week's order: no leak in the pull — grow the footprint: a new intent page from the shelf.
 - snippets in the rules: yes — every title ≤ 60 chars, every description unique
@@ -146,7 +146,7 @@ Threads engagement by posting hour (WAT): 20:00 → 3.0, 13:00 → 0.86, 7:00 �
 
 ### Orders for the coming week
 - Sends are below 1.5% of reach: lead with STAKES and STAT hooks, put one named-person send line in every post ('send this to the friend renewing in January'), and use the checklist layout twice this week.
-- Instagram reached 5 accounts this week and nobody forwarded a post: the Reel is the only format strangers see — open it on the scene, not the title, and end on the one line a tenant sends to a friend; the text card's first line becomes the hook, the search phrase moves to line two.
+- Instagram reached 2 accounts this week and nobody forwarded a post: the Reel is the only format strangers see — open it on the scene, not the title, and end on the one line a tenant sends to a friend; the text card's first line becomes the hook, the search phrase moves to line two.
 - Threads replies are under 3 per post: every Threads post ends with a question answerable in five words ('which state are you renting in?'); one opinion post this week.
 - Facebook comments are under 2 per post: ask for the reader's state or a yes/no in the last line; a Thursday scenario people will argue with.
 - YouTube subscribers are behind: change the Short hook archetype for two weeks and put a number in the first line; the title must name the loss.
@@ -154,25 +154,24 @@ Threads engagement by posting hour (WAT): 20:00 → 3.0, 13:00 → 0.86, 7:00 �
 - Facebook has been behind two weeks running: the state-spotlight and checklist days this week carry the most-forwarded genre — what a landlord may and may not demand.
 - Instagram has been behind two weeks running: the state-spotlight and checklist days this week carry the most-forwarded genre — what a landlord may and may not demand.
 - Sales are behind: the cited know-your-rights posts carry the send line and the document name; no discounts, no new prices — reach first, then the paper.
-- Readers, by what they earned: Ngozi 2, Tunde 2, Okafor 2 — write to Ngozi again this week on a new theme; do not drop the others.
-- Brain-written days averaged 2 against 2 for rotation days (the hand-written baseline is winning — study its hooks).
-- Facebook Stars is behind pace: 499 to go, 0 a week now, 87.3 a week needed by 2027-01-31 — this week every Facebook post ends with the follow line ('follow for the next rule') and the Reel/Short names the Page by hand.
-- YouTube fan funding is behind pace: 451 to go, 0 a week now, 31.9 a week needed by 2027-03-31 — this week every Youtube post ends with the follow line ('follow for the next rule') and the Reel/Short names the Page by hand.
-- Instagram gifts is behind pace: 988 to go, -30.0% a week now, 53.6 a week needed by 2027-04-30 — this week every Instagram post ends with the follow line ('follow for the next rule') and the Reel/Short names the Page by hand.
-- Telegram Stars is behind pace: 998 to go, 0 a week now, 54.2 a week needed by 2027-04-30 — this week every Telegram post ends with the follow line ('follow for the next rule') and the Reel/Short names the Page by hand.
-- Facebook best this fortnight: 'Stop paying ₦50,000 for one agreement.
+- Readers, by what they earned: Tunde 2, Okafor 2, Ngozi 2 — write to Tunde again this week on a new theme; do not drop the others.
+- Brain-written days averaged 2 against 2 for rotation days (keep going).
+- Facebook Stars is behind pace: 499 to go, 0 a week now, 105.8 a week needed by 2027-01-31 — this week every Facebook post ends with the follow line ('follow for the next rule') and the Reel/Short names the Page by hand.
+- YouTube fan funding is behind pace: 451 to go, 0 a week now, 34.3 a week needed by 2027-03-31 — this week every Youtube post ends with the follow line ('follow for the next rule') and the Reel/Short names the Page by hand.
+- Instagram gifts is behind pace: 988 to go, 0 a week now, 56.7 a week needed by 2027-04-30 — this week every Instagram post ends with the follow line ('follow for the next rule') and the Reel/Short names the Page by hand.
+- Telegram Stars is behind pace: 998 to go, 0 a week now, 57.3 a week needed by 2027-04-30 — this week every Telegram post ends with the follow line ('follow for the next rule') and the Reel/Short names the Page by hand.
+- Readers reach the site from Facebook most (61 visits); keep the mix
+- Facebook best this fortnight: '🎬 Deep-Dive 12 (9 minutes): Caution Fee and Premiums: What L' (2); '🎬 Deep-Dive 12 (9 minutes): Caution Fee and Premiums: What L' (2) — write the next facebook post in that register, on a different theme.
+- Instagram best this fortnight: 'Most people assume a landlord can hike rent every single Dec' (2); 'Your Anambra landlord cannot just throw you out because Chri' (2) — write the next instagram post in that register, on a different theme.
+- Threads best this fortnight: 'In Enugu, raising rent every single year breaks the law. A r' (3); 'Most people assume a landlord can hike rent every single Dec' (3) — write the next threads post in that register, on a different theme.
 
-A lawyer drafts one ' (2); '🎬 Deep-Dive 11 (9 minutes): Advance Rent in Lagos and Cross ' (2) — write the next facebook post in that register, on a different theme.
-- Instagram best this fortnight: 'In Kano State, there is no statutory rent control or cap on ' (2); 'In Rivers State, a yearly tenant gets 6 months notice, and i' (2) — write the next instagram post in that register, on a different theme.
-- Threads best this fortnight: 'In case you missed it: Advance Rent in Lagos and Cross River' (3); 'In Kano, no statute caps advance rent or sets rent tribunals' (3) — write the next threads post in that register, on a different theme.
-
-## YouTube (snapshot 2026-12-21): 49 subscribers, 999 views, 60 videos
+## YouTube (snapshot 2026-12-28): 49 subscribers, 1018 views, 66 videos
 - Top short: 'Skip the photos. Pay for old damage.' 213 views; 'Skip the photos. Pay for old damage.' 93 views; 'Sign without asking. Fund the repaint.' 88 views
-- Top longform: 'Caution Fee: The Refund War' 6 views; 'The Rent Receipt: The ₦50 Paper That Wins Cases' 5 views; 'Quit Notice in Rivers and Lagos: The Anniversary Trap' 3 views
+- Top longform: 'Quit Notice in Rivers and Lagos: The Anniversary Trap' 6 views; 'Caution Fee: The Refund War' 6 views; 'The Rent Receipt: The ₦50 Paper That Wins Cases' 5 views
 
 ## Last 28 days of the brain's own output
-- post types: pidgin ×4, story ×4, promo ×4, checklist ×4, engagement ×4, state_spotlight ×2, educational ×1
-- hooks: CURIOSITY ×5, STAT ×5, CLAIM ×3, QUESTION ×3, HOWTO ×3, STORY ×2, STAKES ×2
-- states: rivers ×4, kano ×3, kwara ×3, enugu ×3, abuja ×2, cross-river ×2, edo ×2, lagos ×2, anambra ×2
+- post types: pidgin ×5, story ×4, promo ×4, checklist ×4, engagement ×4, state_spotlight ×2, educational ×1
+- hooks: CURIOSITY ×5, STAT ×5, HOWTO ×4, CLAIM ×3, QUESTION ×3, STORY ×2, STAKES ×2
+- states: rivers ×4, kano ×3, abuja ×3, kwara ×3, enugu ×3, cross-river ×2, edo ×2, lagos ×2, anambra ×2
 
 Rotate away from the most-used type and hook above; the least-used state is overdue.
