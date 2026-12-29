@@ -1,0 +1,9 @@
+/tmp/short.log:WORDSYNC=vosk
+/tmp/short.log:SHOTS_VIDEO=14
+/tmp/short.log:SHOTS_PHOTO=0
+/tmp/short.log:SHOTS_DOORS=pixabay:on,pexels:nokey,flickr:nokey,unsplash:on,commons:on,openverse:on
+/tmp/short.log:SHOTS_TOTAL=14
+/tmp/short.log:SHOTS_HITS=5/5
+/tmp/short.log:COVER=/home/runner/work/docoga/docoga/assets/videos/docoga_short_20261229.cover.jpg
+/tmp/sheet.log:SHEET_BRIGHTNESS=54.0,45.9,40.8,30.1,37.9,55.5,54.4,22.0
+/tmp/sheet.log:SHEET_PHOTO_FRAMES=6/8
