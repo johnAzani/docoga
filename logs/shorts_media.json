@@ -1,19 +1,6 @@
 {
   "history": [
     {
-      "date": "2026-12-07",
-      "video_id": "2vXDeVfyMNE",
-      "title": "Caution fee refund in Nigeria: sign without asking, fund the repaint #Shorts",
-      "url": "https://docoga-pass.johnazani.workers.dev/m/WEPPFDWjadUI2B34Dpo3bat35hUM6lX8.mp4",
-      "name": "WEPPFDWjadUI2B34Dpo3bat35hUM6lX8",
-      "bytes": 48440943,
-      "hosted_at": "2026-12-07T17:17:07+00:00",
-      "expires_at": "2026-12-08T23:17:07+00:00",
-      "run_id": "47873425817",
-      "series": "",
-      "series_topic": ""
-    },
-    {
       "date": "2026-12-09",
       "video_id": "9oG9-3-ZNKg",
       "title": "Paid, no receipt. Now what (part 3 of 5) #Shorts",
@@ -181,19 +168,32 @@
       "run_id": "52342674420",
       "series": "Part 1 of 5 · Caution fee",
       "series_topic": "Caution fee"
+    },
+    {
+      "date": "2026-12-29",
+      "video_id": "jqr6Sz5XLGA",
+      "title": "Rent receipt in Nigeria: pay without a receipt, pay twice #Shorts",
+      "url": "https://docoga-pass.johnazani.workers.dev/m/IraXULSNpoEl5QJi6vRbKsc2etHPY42L.mp4",
+      "name": "IraXULSNpoEl5QJi6vRbKsc2etHPY42L",
+      "bytes": 45373769,
+      "hosted_at": "2026-12-29T17:22:24+00:00",
+      "expires_at": "2026-12-30T23:22:24+00:00",
+      "run_id": "52569815098",
+      "series": "",
+      "series_topic": ""
     }
   ],
   "latest": {
-    "date": "2026-12-28",
-    "video_id": "lHK6fZR9QZU",
-    "title": "What a caution fee is. Never extra rent (part 1 of 5) #Shorts",
-    "url": "https://docoga-pass.johnazani.workers.dev/m/tkcDEAqoWDvGexopK4Z5zpPgKOkZ05Yf.mp4",
-    "name": "tkcDEAqoWDvGexopK4Z5zpPgKOkZ05Yf",
-    "bytes": 27090042,
-    "hosted_at": "2026-12-28T17:12:38+00:00",
-    "expires_at": "2026-12-29T23:12:38+00:00",
-    "run_id": "52342674420",
-    "series": "Part 1 of 5 · Caution fee",
-    "series_topic": "Caution fee"
+    "date": "2026-12-29",
+    "video_id": "jqr6Sz5XLGA",
+    "title": "Rent receipt in Nigeria: pay without a receipt, pay twice #Shorts",
+    "url": "https://docoga-pass.johnazani.workers.dev/m/IraXULSNpoEl5QJi6vRbKsc2etHPY42L.mp4",
+    "name": "IraXULSNpoEl5QJi6vRbKsc2etHPY42L",
+    "bytes": 45373769,
+    "hosted_at": "2026-12-29T17:22:24+00:00",
+    "expires_at": "2026-12-30T23:22:24+00:00",
+    "run_id": "52569815098",
+    "series": "",
+    "series_topic": ""
   }
 }
