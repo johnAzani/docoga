@@ -1,0 +1,103 @@
+{
+ "version": 1,
+ "status": "approved",
+ "date": "2026-12-31",
+ "generated_at": "2026-12-29T01:32:02+01:00",
+ "theme": "cross-river-advance-rent-three-months-story",
+ "post_type": "story",
+ "hook_type": "STAKES",
+ "state": "cross-river",
+ "claims": [
+  {
+   "text": "In Cross River State, a landlord may demand and receive advance rent for at most three months from an individual tenant.",
+   "fact_id": "cross-river:advance_rent:1"
+  },
+  {
+   "text": "Where a landlord in Cross River receives rent above the legal limit, the tenant may recover the excess.",
+   "fact_id": "cross-river:rent_control:2"
+  }
+ ],
+ "recalled": [],
+ "post": {
+  "headline": "Pay two years upfront in Calabar and lose your statutory protection",
+  "lines": [
+   "Tunde found a two-bedroom flat in Calabar, and the landlord demanded two full years of rent upfront.",
+   "In Cross River State,",
+   "a landlord may demand and receive advance rent for at most three months from an individual tenant.",
+   "Where a landlord in Cross River receives rent above the legal limit, the tenant may recover the excess.",
+   "Never empty your savings on illegal advance demands when the law caps upfront rent for individuals."
+  ],
+  "cta": "Send this to the friend moving to Calabar this January.",
+  "hashtags": [
+   "#DocOga",
+   "#CrossRiverRent",
+   "#CalabarTenants",
+   "#NigerianTenants"
+  ]
+ },
+ "threads": {
+  "text": "A landlord in Calabar asked a new tenant for two years rent upfront before handing over keys. In Cross River State, the law caps advance rent for individual tenants at three months, and any excess paid is recoverable. Did your current landlord demand more than three months upfront?",
+  "hashtags": [
+   "#DocOga",
+   "#TenantRights"
+  ],
+  "topic": "Tenant Rights Nigeria",
+  "poll": null,
+  "evening": "In Cross River, taking more than three months upfront rent from an individual breaks the law. Protect your cash before signing."
+ },
+ "visual": {
+  "kicker": "cross river rule",
+  "layout": "stat",
+  "big": "3 MONTHS",
+  "plate": "calabar street quiet evening"
+ },
+ "short": {
+  "title": "Skip the paper trail. Lose your caution fee.",
+  "hook_sub": "Get your deposit back cleanly.",
+  "hook_say": "You paid a caution fee and now you are moving out. The landlord stops picking your calls.",
+  "tips": [
+   {
+    "text": "Inspect the flat early",
+    "sub": "Walk through with the landlord",
+    "say": "Do a joint inspection weeks before your move. Agree on existing wear versus actual damage."
+   },
+   {
+    "text": "Keep all your receipts",
+    "sub": "Show dated proof of payment",
+    "say": "Gather your original caution deposit receipt. Without dated paper, landlords claim you never paid anything."
+   },
+   {
+    "text": "Write a formal demand",
+    "sub": "Put the refund in writing",
+    "say": "Never rely on phone calls. Deliver a written demand letter stating the exact amount due."
+   },
+   {
+    "text": "Set a clear deadline",
+    "sub": "Give a specific date",
+    "say": "Give seven days to refund. A clear written record leaves no room for excuses."
+   }
+  ],
+  "hook_text": "SKIP THE PAPER TRAIL.\nLOSE YOUR CAUTION FEE.",
+  "series": {
+   "slug": "caution-fee",
+   "name": "Caution fee",
+   "part": 4,
+   "total": 5,
+   "label": "Getting it back"
+  }
+ },
+ "why": "Thursday story-style scenario for Cross River with STAKES hook, covering advance rent limits for Tunde while delivering part 4 of the Caution Fee Short series.",
+ "tool": "caution-fee",
+ "tool_routed": false,
+ "reader": "tunde",
+ "news_hook": null,
+ "quiz": null,
+ "gates": [
+  "citation",
+  "verification",
+  "lint",
+  "repetition",
+  "shape"
+ ],
+ "note": ""
+}

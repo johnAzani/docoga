@@ -1,6 +1,15 @@
 [
  {
   "date": "2026-12-29",
+  "at": "2026-12-29T01:31:51+01:00",
+  "short_day": true,
+  "state": "kano",
+  "problems": [
+   "a cited post names the section number (e.g. s.5) in its copy"
+  ]
+ },
+ {
+  "date": "2026-12-29",
   "at": "2026-12-28T08:12:42+01:00",
   "short_day": true,
   "state": "kano",
@@ -371,16 +380,6 @@
   "state": "lagos",
   "problems": [
    "a cited post names the section number (e.g. s.5) in its copy"
-  ]
- },
- {
-  "date": "2026-12-06",
-  "at": "2026-12-04T02:20:54+01:00",
-  "short_day": false,
-  "state": "kwara",
-  "problems": [
-   "post.cta must ask the reader to send, forward, share, tag, reply or answer — not a slogan",
-   "visual.plate: 2-4 plain words, no people, no signs"
   ]
  }
 ]

@@ -1080,5 +1080,24 @@
   "tool": "caution-fee",
   "tool_routed": false,
   "news_hook": null
+ },
+ {
+  "date": "2026-12-31",
+  "theme": "cross-river-advance-rent-three-months-story",
+  "headline": "Pay two years upfront in Calabar and lose your statutory protection",
+  "post_type": "story",
+  "hook_type": "STAKES",
+  "state": "cross-river",
+  "fact_ids": [
+   "cross-river:advance_rent:1",
+   "cross-river:rent_control:2"
+  ],
+  "recalled": 0,
+  "plate": "calabar street quiet evening",
+  "short": true,
+  "reader": "tunde",
+  "tool": "caution-fee",
+  "tool_routed": false,
+  "news_hook": null
  }
 ]

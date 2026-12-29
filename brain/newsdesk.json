@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-28T07:11:59+00:00",
+ "fetched": "2026-12-29T00:30:55+00:00",
  "sources": [
   "Punch: 30 stories",
   "Vanguard: 20 stories",
@@ -9,43 +9,5 @@
   "The Guardian Nigeria: unreachable (HTTP Error 403: Forbidden)",
   "Nairametrics: 20 stories"
  ],
- "items": [
-  {
-   "title": "Abuja residents groan under rising house rents",
-   "link": "https://www.premiumtimesng.com/news/more-news/935175-abuja-residents-groan-under-rising-house-rents.html",
-   "published": "2026-12-27T20:30:36+00:00",
-   "source": "Premium Times",
-   "score": 18,
-   "matched": [
-    "tenant",
-    "tenants",
-    "rent",
-    "rents"
-   ],
-   "summary": "The astronomical increase has left many tenants struggling to cope with the financial pressure. The post Abuja residents groan under rising house rents appeared first on Premium Times Nigeria."
-  },
-  {
-   "title": "Stampedes: Begging not a product of current hardship – Oshiomhole",
-   "link": "https://punchng.com/stampedes-begging-not-a-product-of-current-hardship-oshiomhole/?utm_source=rss.punchng.com&utm_medium=web",
-   "published": "2026-12-28T07:32:08+00:00",
-   "source": "Punch",
-   "score": 6,
-   "matched": [
-    "rent"
-   ],
-   "summary": "Adams Oshiomhole says begging is as old as Nigeria and not caused by current hardship, after stampedes in Cross River, Bauchi and Ebonyi killed at least 51 Read More: https://punchng.com/stampedes-beg"
-  },
-  {
-   "title": "Moniepoint highlights N1trn MSME",
-   "link": "https://www.vanguardngr.com/2026/12/moniepoint-highlights-n1trn-msme/",
-   "published": "2026-12-28T06:00:00+00:00",
-   "source": "Vanguard",
-   "score": 4,
-   "matched": [
-    "sme",
-    "small business"
-   ],
-   "summary": "lending at NASME summit Moniepoint Microfinance Bank has reaffirmed its commitment to growing Nigerian small businesses, disclosing at the 21st MSME Summit organised by the Nigerian Association of Sma"
-  }
- ]
+ "items": []
 }
