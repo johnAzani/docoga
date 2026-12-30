@@ -1,19 +1,6 @@
 {
   "history": [
     {
-      "date": "2026-12-09",
-      "video_id": "9oG9-3-ZNKg",
-      "title": "Paid, no receipt. Now what (part 3 of 5) #Shorts",
-      "url": "https://docoga-pass.johnazani.workers.dev/m/fYe7f4q5lhoeu1HxoWCf6Z0P-cHagAr2.mp4",
-      "name": "fYe7f4q5lhoeu1HxoWCf6Z0P-cHagAr2",
-      "bytes": 40495204,
-      "hosted_at": "2026-12-09T17:21:28+00:00",
-      "expires_at": "2026-12-10T23:21:28+00:00",
-      "run_id": "48356206974",
-      "series": "Part 3 of 5 · Rent receipt law",
-      "series_topic": "Rent receipt law"
-    },
-    {
       "date": "2026-12-10",
       "video_id": "6mP5sVJ6I7c",
       "title": "Bank transfers and agents in Rivers (part 4 of 5) #Shorts",
@@ -181,19 +168,32 @@
       "run_id": "52569815098",
       "series": "",
       "series_topic": ""
+    },
+    {
+      "date": "2026-12-30",
+      "video_id": "PGiyAhPXP7Y",
+      "title": "What may be deducted (part 3 of 5) #Shorts",
+      "url": "https://docoga-pass.johnazani.workers.dev/m/vqz3f28hM1mh85D9OO4uomB1NmJtlOFI.mp4",
+      "name": "vqz3f28hM1mh85D9OO4uomB1NmJtlOFI",
+      "bytes": 40287718,
+      "hosted_at": "2026-12-30T17:17:12+00:00",
+      "expires_at": "2026-12-31T23:17:12+00:00",
+      "run_id": "52797563298",
+      "series": "Part 3 of 5 · Caution fee",
+      "series_topic": "Caution fee"
     }
   ],
   "latest": {
-    "date": "2026-12-29",
-    "video_id": "jqr6Sz5XLGA",
-    "title": "Rent receipt in Nigeria: pay without a receipt, pay twice #Shorts",
-    "url": "https://docoga-pass.johnazani.workers.dev/m/IraXULSNpoEl5QJi6vRbKsc2etHPY42L.mp4",
-    "name": "IraXULSNpoEl5QJi6vRbKsc2etHPY42L",
-    "bytes": 45373769,
-    "hosted_at": "2026-12-29T17:22:24+00:00",
-    "expires_at": "2026-12-30T23:22:24+00:00",
-    "run_id": "52569815098",
-    "series": "",
-    "series_topic": ""
+    "date": "2026-12-30",
+    "video_id": "PGiyAhPXP7Y",
+    "title": "What may be deducted (part 3 of 5) #Shorts",
+    "url": "https://docoga-pass.johnazani.workers.dev/m/vqz3f28hM1mh85D9OO4uomB1NmJtlOFI.mp4",
+    "name": "vqz3f28hM1mh85D9OO4uomB1NmJtlOFI",
+    "bytes": 40287718,
+    "hosted_at": "2026-12-30T17:17:12+00:00",
+    "expires_at": "2026-12-31T23:17:12+00:00",
+    "run_id": "52797563298",
+    "series": "Part 3 of 5 · Caution fee",
+    "series_topic": "Caution fee"
   }
 }
