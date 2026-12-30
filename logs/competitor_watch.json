@@ -1,14 +1,7 @@
 {
- "pulled_at": "2026-12-30T00:30:56+00:00",
+ "pulled_at": "2026-12-30T06:58:55+00:00",
  "days": 14,
  "items": [
-  {
-   "competitor": "AALAWSNG — Adeola Kolawole (YouTube)",
-   "kind": "creator",
-   "title": "Does a receipt serve as title to land?",
-   "link": "https://www.youtube.com/shorts/r6vWcVg7DrM",
-   "published": "2026-12-29T14:26:36+00:00"
-  },
   {
    "competitor": "NigeriaBuildingCost — tenancy agreement generator",
    "kind": "tool",
@@ -36,27 +29,20 @@
    "title": "Land purchase receipt template",
    "link": "https://nigeriabuildingcost.ng/sample-downloads/land-purchase-receipt-template",
    "published": "2026-12-17T09:32:36+00:00"
-  },
-  {
-   "competitor": "SabiLaw Solutions",
-   "kind": "tool",
-   "title": "Dire v. Onyejido, INEC & Labour Party (2026) (Court Dismisses Labour Party Primary Suit as Statute Barred)",
-   "link": "https://sabilaw.org/dire-v-onyejido/",
-   "published": "2026-12-16T05:11:03+00:00"
   }
  ],
  "sources": [
-  "https://nigeriabuildingcost.ng/sitemap.xml: 110 changed page(s)",
+  "https://nigeriabuildingcost.ng/sitemap.xml: 109 changed page(s)",
   "https://www.wonder.legal/ng/sitemap.xml: 0 changed page(s)",
   "https://diylaw.ng/sitemap.xml: 0 changed page(s)",
-  "https://sabilaw.org/feed/: 2 fresh post(s)",
+  "https://sabilaw.org/feed/: 1 fresh post(s)",
   "https://legalnaija.com/feed/: 1 fresh post(s)",
   "https://rently.ng/sitemap.xml: 0 changed page(s)",
   "https://homz.ng/sitemap.xml: 0 changed page(s)",
   "https://mushrooms.ng/sitemap.xml: 0 changed page(s)",
   "https://lexpraxisng.com/feed/: 1 fresh post(s)",
   "https://olamideoyetayolegal.com/feed/: 0 fresh post(s)",
-  "https://www.youtube.com/feeds/videos.xml?channel_id=UCa158r8OZoEia4z2DhPg2LA: 5 fresh post(s)"
+  "https://www.youtube.com/feeds/videos.xml?channel_id=UCa158r8OZoEia4z2DhPg2LA: unreachable (HTTP Error 503: Service Unavailable)"
  ],
  "unwatchable": [
   "@legalfriendng — Real Estate Lawyer (TikTok)",

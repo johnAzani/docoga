@@ -1099,5 +1099,24 @@
   "tool": "caution-fee",
   "tool_routed": false,
   "news_hook": null
+ },
+ {
+  "date": "2027-01-01",
+  "theme": "edo-caution-fee-refund-letter-demand",
+  "headline": "Getting back your caution fee in Benin",
+  "post_type": "promo",
+  "hook_type": "STORY",
+  "state": "edo",
+  "fact_ids": [
+   "edo:premium:1",
+   "edo:premium:2"
+  ],
+  "recalled": 0,
+  "plate": "naira notes table",
+  "short": true,
+  "reader": "tunde",
+  "tool": "caution-fee",
+  "tool_routed": false,
+  "news_hook": null
  }
 ]

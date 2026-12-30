@@ -1,0 +1,101 @@
+{
+ "version": 1,
+ "status": "approved",
+ "date": "2027-01-01",
+ "generated_at": "2026-12-30T08:01:47+01:00",
+ "theme": "edo-caution-fee-refund-letter-demand",
+ "post_type": "promo",
+ "hook_type": "STORY",
+ "state": "edo",
+ "claims": [
+  {
+   "text": "It is unlawful for anyone, in consideration of the grant, continuance, surrender or giving up of a tenancy, to require or receive any loan or premium.",
+   "fact_id": "edo:premium:1"
+  },
+  {
+   "text": "That is the statutory basis for resisting a caution deposit or commitment fee demanded purely as the price of being granted or continuing the tenancy and it gives the tenant a self-help remedy: deduct it from the next rent.",
+   "fact_id": "edo:premium:2"
+  }
+ ],
+ "recalled": [],
+ "post": {
+  "headline": "Getting back your caution fee in Benin",
+  "lines": [
+   "In Edo State, the law says caution deposits and commitment fees charged for a flat are unlawful.",
+   "When your landlord refuses to refund your money after you move out, you write a formal demand letter.",
+   "Stop chasing agents around town. Make your demand letter on your phone in two minutes, free to start."
+  ],
+  "cta": "Send this to the friend whose caution fee is still with their agent.",
+  "hashtags": [
+   "#DocOga",
+   "#EdoState",
+   "#TenantRights",
+   "#BeninLandlord"
+  ]
+ },
+ "threads": {
+  "text": "Your Benin agent collected caution fee and is now dodging your calls. In Edo State, demanding any premium or deposit outside rent is unlawful under the law. Send a formal demand letter today before you lose your money. Which state are you renting in?",
+  "hashtags": [
+   "#DocOga",
+   "#TenantRights"
+  ],
+  "topic": "Edo Tenancy Law",
+  "poll": null,
+  "evening": "A caution fee in Benin is not a gift for your landlord. The law gives you the right to deduct it from rent or demand it back. Make your demand letter on your phone."
+ },
+ "visual": {
+  "kicker": "know your rights",
+  "layout": "poster",
+  "big": "",
+  "plate": "naira notes table"
+ },
+ "short": {
+  "title": "When your caution fee does not return",
+  "hook_sub": "The refund failed",
+  "hook_say": "Your Benin landlord refuses to return your caution fee after you packed out. In Edo State, taking extra money outside rent breaks the law and you can get it back.",
+  "tips": [
+   {
+    "text": "Write formal letter",
+    "sub": "Put your demand in writing",
+    "say": "Do not rely on phone calls or WhatsApp messages. Write a formal letter of demand that states the exact amount you paid."
+   },
+   {
+    "text": "Cite the edict",
+    "sub": "Name the Edo rule",
+    "say": "Remind your landlord that charging a caution deposit as a condition for tenancy is unlawful under Edo State housing rules."
+   },
+   {
+    "text": "Set a date",
+    "sub": "Give seven days clear",
+    "say": "Give the landlord or agent a clear deadline of seven days to make the refund before you take further steps."
+   },
+   {
+    "text": "Use DocOga",
+    "sub": "Get the free template",
+    "say": "Generate a clean letter of demand on your phone in two minutes without paying heavy lawyer fees today."
+   }
+  ],
+  "hook_text": "WHEN YOUR CAUTION FEE DOES NOT RETURN",
+  "series": {
+   "slug": "caution-fee",
+   "name": "Caution fee",
+   "part": 5,
+   "total": 5,
+   "label": "The demand letter"
+  }
+ },
+ "why": "Today is Friday promo day, focusing on Edo caution fees with a letter of demand template for Tunde and matching the required STAKES story format.",
+ "tool": "caution-fee",
+ "tool_routed": false,
+ "reader": "tunde",
+ "news_hook": null,
+ "quiz": null,
+ "gates": [
+  "citation",
+  "verification",
+  "lint",
+  "repetition",
+  "shape"
+ ],
+ "note": ""
+}
