@@ -1,5 +1,14 @@
 [
  {
+  "date": "2027-01-01",
+  "at": "2026-12-30T01:33:34+01:00",
+  "short_day": true,
+  "state": "edo",
+  "problems": [
+   "name the state (Edo) in the post when a claim is made"
+  ]
+ },
+ {
   "date": "2026-12-29",
   "at": "2026-12-29T08:35:01+01:00",
   "short_day": true,
@@ -367,15 +376,6 @@
  {
   "date": "2026-12-07",
   "at": "2026-12-06T01:31:35+01:00",
-  "short_day": true,
-  "state": "lagos",
-  "problems": [
-   "a cited post names the section number (e.g. s.5) in its copy"
-  ]
- },
- {
-  "date": "2026-12-07",
-  "at": "2026-12-05T09:16:34+01:00",
   "short_day": true,
   "state": "lagos",
   "problems": [

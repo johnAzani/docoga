@@ -167,7 +167,7 @@
    "question": "Land purchase documents nigeria agreement receipt deed",
    "status": "declined",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-30",
    "sightings": [
     {
      "competitor": "NigeriaBuildingCost — tenancy agreement generator",
@@ -198,22 +198,28 @@
      "title": "Joint venture development agreement template",
      "published": "2026-12-12",
      "seen": "2026-12-12"
+    },
+    {
+     "competitor": "AALAWSNG — Adeola Kolawole (YouTube)",
+     "title": "Does a receipt serve as title to land?",
+     "published": "2026-12-29",
+     "seen": "2026-12-30"
     }
    ],
    "brief": {
     "verdict": "decline",
-    "reason": "Outright land purchase, deeds of assignment, and sale agreements fall under property acquisition and real estate conveyance rather than DocOga's exclusive focus on tenancy, rent, landlords, tenants, agents, or workplace documentation.",
-    "working_title": "Documents Needed for Buying Land and Property in Nigeria",
-    "the_question": "Which legal documents must be executed and exchanged when buying land to prove valid title transfer in Nigeria?",
+    "reason": "The requested topic concerns land purchase and sale agreements rather than tenancy, rent, landlords, tenants, agents, or workplace documents.",
+    "working_title": "Is a land purchase receipt enough to claim ownership in Nigeria?",
+    "the_question": "Does a land purchase receipt or sale agreement serve as valid legal title to land in Nigeria?",
     "who_asks": "other",
-    "angle": "Explaining the mandatory transition from a purchase receipt and contract of sale to a deed of assignment with Governor's consent under Nigerian property law.",
+    "angle": "DocOga focuses strictly on tenancy and workplace documents, so real estate acquisition falls outside our statutory mandate.",
     "verify": [
-     "Land Use Act 1978 section 22 requirement for Governor's consent",
-     "Stamp Duties Act provisions on property conveyance documentation",
-     "Registration of Titles Law or applicable state land registration laws regarding registration of deeds",
-     "Legal Practitioners Act section 22 restrictions on drafting instruments of transfer"
+     "Land Use Act",
+     "Stamp Duties Act",
+     "Registration of Titles Law",
+     "Governor's Consent procedures"
     ],
-    "tool": "power-of-attorney",
+    "tool": "tenancy-agreement",
     "extend_page": "",
     "shelf": [
      {
@@ -222,10 +228,11 @@
       "state": "Cross River"
      }
     ],
-    "closest_page": "rent-receipt-format-nigeria"
+    "closest_page": "tenancy-agreement-nigeria"
    },
    "drafted_by": "gemini",
-   "briefed_at": "2026-11-24T00:31:23+00:00"
+   "briefed_at": "2026-12-30T00:31:10+00:00",
+   "reopened": "2026-12-30"
   },
   {
    "id": "joint-venture-agreement-landown",
