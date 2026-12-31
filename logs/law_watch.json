@@ -1,5 +1,5 @@
 {
- "pulled_at": "2026-12-31T10:15:49+00:00",
+ "pulled_at": "2026-12-31T17:52:15+00:00",
  "days": 14,
  "alerts": 0,
  "bills": [
@@ -21,7 +21,16 @@
    "stage": "executive bill announced 26 October 2026; four-week pledge",
    "signal": "quiet",
    "alerts": 0,
-   "items": []
+   "items": [
+    {
+     "title": "NEW ENUGU’S TENANCY BILL",
+     "source": "THISDAYLIVE",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4tVDZvdzRONFRIY0wyOXM3UHh1czRQbThtZHFQUWxGMk00VEwyWG9Obldva09xZTJyVktWYnVLMkN2ZEJHbVpOdkVacmdzX1hCWmRMSWFSM2Y5RDdMYVlMWm03cmtCNkxlMzFfS2F4TmY?oc=5",
+     "published": "2026-12-31T13:35:03+00:00",
+     "signal": "mention",
+     "first_seen": "2026-12-31T17:52:15+00:00"
+    }
+   ]
   },
   {
    "slug": "lagos",
@@ -35,48 +44,56 @@
     {
      "title": "Lagos Rent: 7 Charges Landlords, Agents Cannot Legally Demand From Tenants",
      "source": "Bing News",
-     "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b362b5813d6422a820201edcca0ab25&url=https%3a%2f%2fleadership.ng%2flagos-rent-7-charges-landlords-agents-cannot-legally-demand-from-tenants%2f&c=9376921240379493877&mkt=en-us",
+     "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b369651c9004a06858c2a3b5186381a&url=https%3a%2f%2fleadership.ng%2flagos-rent-7-charges-landlords-agents-cannot-legally-demand-from-tenants%2f&c=9376921240379493877&mkt=en-us",
      "published": "2026-12-30T06:55:00+00:00",
      "signal": "mention",
-     "first_seen": "2026-12-31T10:15:49+00:00"
+     "first_seen": "2026-12-31T17:52:15+00:00"
     },
     {
      "title": "Lagos Rent: 7 Charges Landlords, Agents Cannot Legally Demand From Tenants",
      "source": "Bing News",
-     "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b362b599892469c91066a63b3be65bc&url=https%3a%2f%2fleadership.ng%2flagos-rent-7-charges-landlords-agents-cannot-legally-demand-from-tenants%2f&c=9376921240379493877&mkt=en-us",
+     "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b36965251024b86bd6ca228cb27deca&url=https%3a%2f%2fleadership.ng%2flagos-rent-7-charges-landlords-agents-cannot-legally-demand-from-tenants%2f&c=9376921240379493877&mkt=en-us",
      "published": "2026-12-30T06:55:00+00:00",
      "signal": "mention",
-     "first_seen": "2026-12-31T10:15:49+00:00"
+     "first_seen": "2026-12-31T17:52:15+00:00"
     },
     {
      "title": "How to verify house agents before paying rent in 8 simple steps",
      "source": "Bing News",
-     "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b362b5813d6422a820201edcca0ab25&url=https%3a%2f%2fwww.msn.com%2fen-xl%2fafrica%2fnigeria%2fhow-to-verify-house-agents-before-paying-rent-in-8-simple-steps%2far-AA2kwwtm&c=5750836126740749293&mkt=en-us",
+     "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b369651c9004a06858c2a3b5186381a&url=https%3a%2f%2fwww.msn.com%2fen-xl%2fafrica%2fnigeria%2fhow-to-verify-house-agents-before-paying-rent-in-8-simple-steps%2far-AA2kwwtm&c=5750836126740749293&mkt=en-us",
      "published": "2026-12-29T00:24:00+00:00",
      "signal": "mention",
-     "first_seen": "2026-12-31T10:15:49+00:00"
+     "first_seen": "2026-12-31T17:52:15+00:00"
     },
     {
      "title": "How to verify house agents before paying rent in 8 simple steps",
      "source": "Bing News",
-     "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b362b599892469c91066a63b3be65bc&url=https%3a%2f%2fwww.msn.com%2fen-xl%2fafrica%2fnigeria%2fhow-to-verify-house-agents-before-paying-rent-in-8-simple-steps%2far-AA2kwwtm&c=5750836126740749293&mkt=en-us",
+     "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b36965251024b86bd6ca228cb27deca&url=https%3a%2f%2fwww.msn.com%2fen-xl%2fafrica%2fnigeria%2fhow-to-verify-house-agents-before-paying-rent-in-8-simple-steps%2far-AA2kwwtm&c=5750836126740749293&mkt=en-us",
      "published": "2026-12-29T00:24:00+00:00",
      "signal": "mention",
-     "first_seen": "2026-12-31T10:15:49+00:00"
+     "first_seen": "2026-12-31T17:52:15+00:00"
+    },
+    {
+     "title": "Nigeria - Lagos Tenancy Bill: Is It Law Yet? What Would Change",
+     "source": "Nigerian Bulletin",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONGRBWVFia2lGdktFS1kzNWs5ajNmRDBOdU5sWGpMQ0EwV1BRMURneS1rTFNBak9oX2FOM3Z6ckhLSjczbmNSRU9PTmwyU0JtU0xZeDBzUU9nWWthQUZ1Z05NeVQwYmpWSkFmUGFTR3R4VXVKbTJkcWZnZXFFMGNoUlhGU1VPeGNFVWxqQjF2MC1iZkJ4NEI2UUNDZ3ZGTEZQZ1JvbWFCMmtBNnRNaXQ0WUp1R18tN2s?oc=5",
+     "published": "2026-12-28T17:58:06+00:00",
+     "signal": "mention",
+     "first_seen": "2026-12-31T17:52:15+00:00"
+    },
+    {
+     "title": "Quit Notice In Lagos: How Much Time Are Tenants Entitled To Before Eviction?",
+     "source": "Bing News",
+     "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b36965251024b86bd6ca228cb27deca&url=https%3a%2f%2fleadership.ng%2fquit-notice-in-lagos-how-much-time-are-tenants-entitled-to-before-eviction%2f&c=2321699094106140543&mkt=en-us",
+     "published": "2026-12-28T09:19:00+00:00",
+     "signal": "mention",
+     "first_seen": "2026-12-31T17:52:15+00:00"
     },
     {
      "title": "Lagos Tenancy Bill: 8 Things Every Tenant, Landlord Should Know Before January 2027",
      "source": "LEADERSHIP Newspapers",
      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZWthN0pNYUFyQVpFWm8wQ3d6c05UUmhGSkgzdDNyZjFIWlppS0Nlclo1YTFTbk5DTWdjWXVFaDIxZ3dGXzNrTTl0YmtmM0V4ckpsVXFVWk5IOVNDYXVKQjFCSDkteWt1dTc5MTFxaHVrb0pLNjU5WGJWRVpkaldqa3dJQjBoTDNDbzR2WGFCZWpTcEhyVDgxX3hoMGZnVFl1NnFjREFQZw?oc=5",
-     "published": "2026-12-28T13:49:56+00:00",
-     "signal": "mention",
-     "first_seen": "2026-12-31T10:15:49+00:00"
-    },
-    {
-     "title": "Lagos Tenancy Bill: 8 Things Every Tenant, Landlord Should Know Before January 2027",
-     "source": "Bing News",
-     "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b362b599892469c91066a63b3be65bc&url=https%3a%2f%2fleadership.ng%2flagos-tenancy-bill-8-things-every-tenant-landlord-should-know-before-january-2027%2f&c=11602886014741410339&mkt=en-us",
-     "published": "2026-12-28T05:49:00+00:00",
+     "published": "2026-12-28T02:59:47+00:00",
      "signal": "mention",
      "first_seen": "2026-12-31T10:15:49+00:00"
     },
@@ -85,14 +102,6 @@
      "source": "realpulse.africa",
      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQ2dBY19PWkxNNkV0TjlCWmYzV1JlTUNhbE04MVFxT0lDbWs1LXc1VTRZdWEyeVN2YnkwSHJQN0pERTZ1MXYyTkh2NklwQ3YxV0ZSNEtCczczZjUyNURVOWNFc2t4d2VPVGY1akVhLWQzcld4SHIydkZLelhOMXdyc29SRFFaNkFQTXhvSy04Y1NHdEJpRVlTSzBYQUtCc0RyeTQ5TkV3?oc=5",
      "published": "2026-12-27T13:12:20+00:00",
-     "signal": "mention",
-     "first_seen": "2026-12-31T10:15:49+00:00"
-    },
-    {
-     "title": "Tenants take note: Lagos sets 10% limit on agreement and legal fees",
-     "source": "Legit.ng",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQYUlEOGo1cUp0SmJ5TGtLd1JfbTBEeDB1WXN0R3hndXZBbmlFM0VyeFhETWVlWkZtN3YzbzFzQm9rTEtxeVBnb1ZuRTN5a0xaNHpWMWgwTS1kN0kyVHdNa1FDNDk0b0dWbm45d0lWVXgxMjRHc3VYMExINExTc2FzNDVmUWtUX3NvNkhuamRLR210U3pfYmFHTjZEN0NCd1VoWV9QeWEzdnhmeHlLdmxBM19IZ1NjREczd2oxVk80WTBPZ3FKaGdn?oc=5",
-     "published": "2026-12-26T08:14:32+00:00",
      "signal": "mention",
      "first_seen": "2026-12-31T10:15:49+00:00"
     }
@@ -110,16 +119,6 @@
   }
  ],
  "entries": [
-  {
-   "recorded_at": "2026-11-05T17:59:17+00:00",
-   "alerts": 0,
-   "signals": {
-    "anambra": "quiet",
-    "enugu": "quiet",
-    "lagos": "quiet",
-    "abuja": "moving"
-   }
-  },
   {
    "recorded_at": "2026-11-12T10:15:43+00:00",
    "alerts": 0,
@@ -269,21 +268,31 @@
     "lagos": "quiet",
     "abuja": "quiet"
    }
+  },
+  {
+   "recorded_at": "2026-12-31T17:52:15+00:00",
+   "alerts": 0,
+   "signals": {
+    "anambra": "quiet",
+    "enugu": "quiet",
+    "lagos": "quiet",
+    "abuja": "quiet"
+   }
   }
  ],
  "sources": [
-  "anambra/Anambra rent and tenancy law S: Google News: 10 item(s), 0 in window",
-  "anambra/Anambra rent and tenancy law S: Bing News: 2 item(s), 1 in window",
+  "anambra/Anambra rent and tenancy law S: Google News: 14 item(s), 0 in window",
+  "anambra/Anambra rent and tenancy law S: Bing News: 3 item(s), 1 in window",
   "anambra/Anambra House of Assembly tena: Google News: 28 item(s), 2 in window",
-  "anambra/Anambra House of Assembly tena: Bing News: 3 item(s), 2 in window",
-  "enugu/Enugu landlord and tenant amen: Google News: 32 item(s), 0 in window",
+  "anambra/Anambra House of Assembly tena: Bing News: 3 item(s), 3 in window",
+  "enugu/Enugu landlord and tenant amen: Google News: 32 item(s), 1 in window",
   "enugu/Enugu landlord and tenant amen: Bing News: 5 item(s), 0 in window",
-  "enugu/Enugu House of Assembly tenanc: Google News: 32 item(s), 0 in window",
-  "enugu/Enugu House of Assembly tenanc: Bing News: 4 item(s), 3 in window",
-  "lagos/Lagos Tenancy and Recovery of : Google News: 53 item(s), 4 in window",
+  "enugu/Enugu House of Assembly tenanc: Google News: 33 item(s), 0 in window",
+  "enugu/Enugu House of Assembly tenanc: Bing News: 4 item(s), 0 in window",
+  "lagos/Lagos Tenancy and Recovery of : Google News: 51 item(s), 4 in window",
   "lagos/Lagos Tenancy and Recovery of : Bing News: 8 item(s), 4 in window",
-  "lagos/Lagos tenancy bill House of As: Google News: 55 item(s), 7 in window",
-  "lagos/Lagos tenancy bill House of As: Bing News: 6 item(s), 4 in window",
+  "lagos/Lagos tenancy bill House of As: Google News: 54 item(s), 8 in window",
+  "lagos/Lagos tenancy bill House of As: Bing News: 5 item(s), 4 in window",
   "abuja/HB.2839 advance rent bill FCT: Google News: 10 item(s), 0 in window",
   "abuja/HB.2839 advance rent bill FCT: Bing News: 3 item(s), 0 in window",
   "abuja/Abuja advance rent bill House : Google News: 26 item(s), 0 in window",
