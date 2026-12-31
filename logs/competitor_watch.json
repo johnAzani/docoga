@@ -1,5 +1,5 @@
 {
- "pulled_at": "2026-12-31T00:31:00+00:00",
+ "pulled_at": "2026-12-31T07:03:06+00:00",
  "days": 14,
  "items": [
   {
@@ -15,13 +15,6 @@
    "title": "Lagos tenancy bill 2026 explained",
    "link": "https://mushrooms.ng/blog/lagos-tenancy-bill-2026-explained",
    "published": "2026-12-30T00:00:00+00:00"
-  },
-  {
-   "competitor": "AALAWSNG — Adeola Kolawole (YouTube)",
-   "kind": "creator",
-   "title": "Does a receipt serve as title to land?",
-   "link": "https://www.youtube.com/shorts/r6vWcVg7DrM",
-   "published": "2026-12-29T14:26:36+00:00"
   },
   {
    "competitor": "NigeriaBuildingCost — tenancy agreement generator",
@@ -67,7 +60,7 @@
   }
  ],
  "sources": [
-  "https://nigeriabuildingcost.ng/sitemap.xml: 108 changed page(s)",
+  "https://nigeriabuildingcost.ng/sitemap.xml: 109 changed page(s)",
   "https://www.wonder.legal/ng/sitemap.xml: 0 changed page(s)",
   "https://diylaw.ng/sitemap.xml: 0 changed page(s)",
   "https://sabilaw.org/feed/: 1 fresh post(s)",
@@ -77,7 +70,7 @@
   "https://mushrooms.ng/sitemap.xml: 52 changed page(s)",
   "https://lexpraxisng.com/feed/: 0 fresh post(s)",
   "https://olamideoyetayolegal.com/feed/: 0 fresh post(s)",
-  "https://www.youtube.com/feeds/videos.xml?channel_id=UCa158r8OZoEia4z2DhPg2LA: 5 fresh post(s)"
+  "https://www.youtube.com/feeds/videos.xml?channel_id=UCa158r8OZoEia4z2DhPg2LA: unreachable (HTTP Error 503: Service Unavailable)"
  ],
  "unwatchable": [
   "@legalfriendng — Real Estate Lawyer (TikTok)",

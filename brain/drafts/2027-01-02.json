@@ -1,0 +1,63 @@
+{
+ "version": 1,
+ "status": "approved",
+ "date": "2027-01-02",
+ "generated_at": "2026-12-31T08:03:45+01:00",
+ "theme": "kwara-rent-book-high-density-rule",
+ "post_type": "checklist",
+ "hook_type": "QUESTION",
+ "state": "kwara",
+ "claims": [
+  {
+   "text": "all landlords of premises in the high density areas to which the Law applies shall issue prescribed rent books in addition to receipts",
+   "fact_id": "kwara:rent_book:1"
+  }
+ ],
+ "recalled": [],
+ "post": {
+  "headline": "Does your Kwara rent book carry these entries",
+  "lines": [
+   "In Kwara high density areas, landlords must issue a prescribed rent book.",
+   "The rent book stays in the custody of the tenant at all times.",
+   "Every payment must be entered directly by the landlord when made."
+  ],
+  "cta": "Send this to the landlord or tenant who needs a proper rent book today.",
+  "hashtags": [
+   "#DocOga",
+   "#KwaraRent",
+   "#RentBook",
+   "#TenantRights"
+  ]
+ },
+ "threads": {
+  "text": "In Kwara, if your rented property is in a high-density area, your landlord has a legal duty to provide a separate rent book alongside your receipts. Are you keeping your rent book updated?",
+  "hashtags": [
+   "#DocOga",
+   "#Kwara"
+  ],
+  "topic": "Kwara Rent Book",
+  "poll": null,
+  "evening": "A rent book in Kwara is kept in your custody, not the landlord's shelf. Make sure every payment goes inside."
+ },
+ "visual": {
+  "kicker": "state spotlight: kwara",
+  "layout": "checklist",
+  "big": "",
+  "plate": "naira notes table"
+ },
+ "short": null,
+ "why": "Today is Saturday (checklist day), rotating to Kwara state with a Question hook, focusing on the rent book duty for landlords and tenants.",
+ "tool": "rent-receipt",
+ "tool_routed": false,
+ "reader": "okafor",
+ "news_hook": null,
+ "quiz": null,
+ "gates": [
+  "citation",
+  "verification",
+  "lint",
+  "repetition",
+  "shape"
+ ],
+ "note": ""
+}

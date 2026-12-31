@@ -1,6 +1,23 @@
 {
- "pulled_at": "2026-12-31T00:31:19+00:00",
- "items": [],
+ "pulled_at": "2026-12-31T07:03:24+00:00",
+ "items": [
+  {
+   "title": "Lawyer Explains how Husbands Should act in court over wives feeding claims",
+   "url": "https://www.nairaland.com/8805667/lawyer-explains-how-husbands-should",
+   "board": "family",
+   "source": "Nairaland",
+   "order": 8805667,
+   "score": 8
+  },
+  {
+   "title": "Diaspora: How Did You Check Land Or Rent Was Genuine Before You Paid?",
+   "url": "https://www.nairaland.com/8806385/diaspora-how-did-check-land",
+   "board": "properties",
+   "source": "Nairaland",
+   "order": 8806385,
+   "score": 6
+  }
+ ],
  "answered": [
   {
    "date": "2026-10-30",
@@ -87,5 +104,9 @@
    "topic": "protections"
   }
  ],
- "sources": []
+ "sources": [
+  "Nairaland Properties: 65",
+  "Nairaland Family: 61",
+  "Nairaland Politics: 61"
+ ]
 }

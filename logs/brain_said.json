@@ -1118,5 +1118,23 @@
   "tool": "caution-fee",
   "tool_routed": false,
   "news_hook": null
+ },
+ {
+  "date": "2027-01-02",
+  "theme": "kwara-rent-book-high-density-rule",
+  "headline": "Does your Kwara rent book carry these entries",
+  "post_type": "checklist",
+  "hook_type": "QUESTION",
+  "state": "kwara",
+  "fact_ids": [
+   "kwara:rent_book:1"
+  ],
+  "recalled": 0,
+  "plate": "naira notes table",
+  "short": false,
+  "reader": "okafor",
+  "tool": "rent-receipt",
+  "tool_routed": false,
+  "news_hook": null
  }
 ]
