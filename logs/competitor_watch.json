@@ -1,7 +1,28 @@
 {
- "pulled_at": "2026-12-30T06:58:55+00:00",
+ "pulled_at": "2026-12-31T00:31:00+00:00",
  "days": 14,
  "items": [
+  {
+   "competitor": "Mushrooms.ng blog",
+   "kind": "content",
+   "title": "Escrow for rent nigeria",
+   "link": "https://mushrooms.ng/blog/escrow-for-rent-nigeria",
+   "published": "2026-12-30T00:00:00+00:00"
+  },
+  {
+   "competitor": "Mushrooms.ng blog",
+   "kind": "content",
+   "title": "Lagos tenancy bill 2026 explained",
+   "link": "https://mushrooms.ng/blog/lagos-tenancy-bill-2026-explained",
+   "published": "2026-12-30T00:00:00+00:00"
+  },
+  {
+   "competitor": "AALAWSNG — Adeola Kolawole (YouTube)",
+   "kind": "creator",
+   "title": "Does a receipt serve as title to land?",
+   "link": "https://www.youtube.com/shorts/r6vWcVg7DrM",
+   "published": "2026-12-29T14:26:36+00:00"
+  },
   {
    "competitor": "NigeriaBuildingCost — tenancy agreement generator",
    "kind": "tool",
@@ -15,6 +36,20 @@
    "title": "Land sale agreement template nigeria",
    "link": "https://nigeriabuildingcost.ng/sample-downloads/land-sale-agreement-template-nigeria",
    "published": "2026-12-26T04:04:42+00:00"
+  },
+  {
+   "competitor": "Mushrooms.ng blog",
+   "kind": "content",
+   "title": "Lagos vs abuja cost of living renting",
+   "link": "https://mushrooms.ng/blog/lagos-vs-abuja-cost-of-living-renting",
+   "published": "2026-12-22T00:00:00+00:00"
+  },
+  {
+   "competitor": "Mushrooms.ng blog",
+   "kind": "content",
+   "title": "Quit notice rent increase rights nigeria",
+   "link": "https://mushrooms.ng/blog/quit-notice-rent-increase-rights-nigeria",
+   "published": "2026-12-22T00:00:00+00:00"
   },
   {
    "competitor": "NigeriaBuildingCost — tenancy agreement generator",
@@ -32,17 +67,17 @@
   }
  ],
  "sources": [
-  "https://nigeriabuildingcost.ng/sitemap.xml: 109 changed page(s)",
+  "https://nigeriabuildingcost.ng/sitemap.xml: 108 changed page(s)",
   "https://www.wonder.legal/ng/sitemap.xml: 0 changed page(s)",
   "https://diylaw.ng/sitemap.xml: 0 changed page(s)",
   "https://sabilaw.org/feed/: 1 fresh post(s)",
   "https://legalnaija.com/feed/: 1 fresh post(s)",
   "https://rently.ng/sitemap.xml: 0 changed page(s)",
   "https://homz.ng/sitemap.xml: 0 changed page(s)",
-  "https://mushrooms.ng/sitemap.xml: 0 changed page(s)",
-  "https://lexpraxisng.com/feed/: 1 fresh post(s)",
+  "https://mushrooms.ng/sitemap.xml: 52 changed page(s)",
+  "https://lexpraxisng.com/feed/: 0 fresh post(s)",
   "https://olamideoyetayolegal.com/feed/: 0 fresh post(s)",
-  "https://www.youtube.com/feeds/videos.xml?channel_id=UCa158r8OZoEia4z2DhPg2LA: unreachable (HTTP Error 503: Service Unavailable)"
+  "https://www.youtube.com/feeds/videos.xml?channel_id=UCa158r8OZoEia4z2DhPg2LA: 5 fresh post(s)"
  ],
  "unwatchable": [
   "@legalfriendng — Real Estate Lawyer (TikTok)",

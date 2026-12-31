@@ -710,6 +710,22 @@
     }
    ],
    "brief": null
+  },
+  {
+   "id": "cost-living-rent",
+   "question": "Lagos vs abuja cost of living renting",
+   "status": "watching",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "sightings": [
+    {
+     "competitor": "Mushrooms.ng blog",
+     "title": "Lagos vs abuja cost of living renting",
+     "published": "2026-12-22",
+     "seen": "2026-12-31"
+    }
+   ],
+   "brief": null
   }
  ]
 }

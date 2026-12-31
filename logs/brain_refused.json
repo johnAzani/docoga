@@ -1,5 +1,14 @@
 [
  {
+  "date": "2027-01-02",
+  "at": "2026-12-31T01:34:48+01:00",
+  "short_day": false,
+  "state": "kwara",
+  "problems": [
+   "verifier: legal statement not on the shelf — 'When you rent a flat in Ilorin high density areas, the law requires your landlord to issue a rent book for every payment'"
+  ]
+ },
+ {
   "date": "2027-01-01",
   "at": "2026-12-30T01:33:34+01:00",
   "short_day": true,
@@ -371,15 +380,6 @@
   "problems": [
    "a cited post names the section number (e.g. s.5) in its copy",
    "short.tips[4].text: 1-5 words, <= 30 characters"
-  ]
- },
- {
-  "date": "2026-12-07",
-  "at": "2026-12-06T01:31:35+01:00",
-  "short_day": true,
-  "state": "lagos",
-  "problems": [
-   "a cited post names the section number (e.g. s.5) in its copy"
   ]
  }
 ]
