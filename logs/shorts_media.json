@@ -1,19 +1,6 @@
 {
   "history": [
     {
-      "date": "2026-12-10",
-      "video_id": "6mP5sVJ6I7c",
-      "title": "Bank transfers and agents in Rivers (part 4 of 5) #Shorts",
-      "url": "https://docoga-pass.johnazani.workers.dev/m/WkkjO6SYjEG_l_PrOdxucrbPB4jnAzZj.mp4",
-      "name": "WkkjO6SYjEG_l_PrOdxucrbPB4jnAzZj",
-      "bytes": 32332499,
-      "hosted_at": "2026-12-10T17:08:49+00:00",
-      "expires_at": "2026-12-11T23:08:49+00:00",
-      "run_id": "48599842456",
-      "series": "Part 4 of 5 · Rent receipt law",
-      "series_topic": "Rent receipt law"
-    },
-    {
       "date": "2026-12-11",
       "video_id": "v8Q1warGDf0",
       "title": "Demand your rent receipt in writing (part 5 of 5) #Shorts",
@@ -181,19 +168,32 @@
       "run_id": "52797563298",
       "series": "Part 3 of 5 · Caution fee",
       "series_topic": "Caution fee"
+    },
+    {
+      "date": "2026-12-31",
+      "video_id": "FM6BJ2Iyocc",
+      "title": "Skip the paper trail. Lose your caution fee (part 4 of 5) #Shorts",
+      "url": "https://docoga-pass.johnazani.workers.dev/m/DO3w6ycYMVXhczVeXjZSyowXTj-HmlFp.mp4",
+      "name": "DO3w6ycYMVXhczVeXjZSyowXTj-HmlFp",
+      "bytes": 28144002,
+      "hosted_at": "2026-12-31T17:11:25+00:00",
+      "expires_at": "2027-01-01T23:11:25+00:00",
+      "run_id": "53004364605",
+      "series": "Part 4 of 5 · Caution fee",
+      "series_topic": "Caution fee"
     }
   ],
   "latest": {
-    "date": "2026-12-30",
-    "video_id": "PGiyAhPXP7Y",
-    "title": "What may be deducted (part 3 of 5) #Shorts",
-    "url": "https://docoga-pass.johnazani.workers.dev/m/vqz3f28hM1mh85D9OO4uomB1NmJtlOFI.mp4",
-    "name": "vqz3f28hM1mh85D9OO4uomB1NmJtlOFI",
-    "bytes": 40287718,
-    "hosted_at": "2026-12-30T17:17:12+00:00",
-    "expires_at": "2026-12-31T23:17:12+00:00",
-    "run_id": "52797563298",
-    "series": "Part 3 of 5 · Caution fee",
+    "date": "2026-12-31",
+    "video_id": "FM6BJ2Iyocc",
+    "title": "Skip the paper trail. Lose your caution fee (part 4 of 5) #Shorts",
+    "url": "https://docoga-pass.johnazani.workers.dev/m/DO3w6ycYMVXhczVeXjZSyowXTj-HmlFp.mp4",
+    "name": "DO3w6ycYMVXhczVeXjZSyowXTj-HmlFp",
+    "bytes": 28144002,
+    "hosted_at": "2026-12-31T17:11:25+00:00",
+    "expires_at": "2027-01-01T23:11:25+00:00",
+    "run_id": "53004364605",
+    "series": "Part 4 of 5 · Caution fee",
     "series_topic": "Caution fee"
   }
 }

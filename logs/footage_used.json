@@ -21,6 +21,76 @@
    "door": "pixabay",
    "lane": ""
   },
+  "pixabay:313948": {
+   "n": 16,
+   "last": "2026-12-31",
+   "query": "naira banknotes nigeria",
+   "door": "pixabay",
+   "lane": ""
+  },
+  "pixabay:86343": {
+   "n": 2,
+   "last": "2026-12-31",
+   "query": "house gate compound nigeria",
+   "door": "pixabay",
+   "lane": ""
+  },
+  "pixabay:53902": {
+   "n": 2,
+   "last": "2026-12-31",
+   "query": "lagos street nigeria",
+   "door": "pixabay",
+   "lane": ""
+  },
+  "pixabay:313951": {
+   "n": 21,
+   "last": "2026-12-31",
+   "query": "lagos street nigeria",
+   "door": "pixabay",
+   "lane": ""
+  },
+  "pixabay:275172": {
+   "n": 4,
+   "last": "2026-12-31",
+   "query": "naira banknotes nigeria",
+   "door": "pixabay",
+   "lane": ""
+  },
+  "pixabay:67032": {
+   "n": 2,
+   "last": "2026-12-31",
+   "query": "house gate compound nigeria",
+   "door": "pixabay",
+   "lane": ""
+  },
+  "pixabay:148493": {
+   "n": 1,
+   "last": "2026-12-31",
+   "query": "smartphone hand message nigeria",
+   "door": "pixabay",
+   "lane": ""
+  },
+  "pixabay:277042": {
+   "n": 3,
+   "last": "2026-12-31",
+   "query": "envelope letter paper nigeria",
+   "door": "pixabay",
+   "lane": ""
+  },
+  "pixabay:313345": {
+   "n": 15,
+   "last": "2026-12-31",
+   "query": "naira banknotes nigeria",
+   "door": "pixabay",
+   "lane": ""
+  },
+  "pixabay:126924": {
+   "n": 1,
+   "last": "2026-12-31",
+   "query": "empty room window nigeria",
+   "door": "pixabay",
+   "lane": ""
+  },
   "pixabay:1523106": {
    "n": 14,
    "last": "2026-12-30",
@@ -28,24 +98,10 @@
    "door": "pixabay",
    "lane": ""
   },
-  "pixabay:275172": {
-   "n": 3,
-   "last": "2026-12-30",
-   "query": "naira banknotes nigeria",
-   "door": "pixabay",
-   "lane": ""
-  },
   "pixabay:198901": {
    "n": 1,
    "last": "2026-12-30",
    "query": "contract signature pen nigeria",
-   "door": "pixabay",
-   "lane": ""
-  },
-  "pixabay:313951": {
-   "n": 20,
-   "last": "2026-12-30",
-   "query": "lagos street nigeria",
    "door": "pixabay",
    "lane": ""
   },
@@ -88,13 +144,6 @@
    "n": 2,
    "last": "2026-12-30",
    "query": "wall calendar nigeria",
-   "door": "pixabay",
-   "lane": ""
-  },
-  "pixabay:313948": {
-   "n": 15,
-   "last": "2026-12-30",
-   "query": "naira banknotes nigeria",
    "door": "pixabay",
    "lane": ""
   },
@@ -144,13 +193,6 @@
    "n": 2,
    "last": "2026-12-29",
    "query": "wall calendar nigeria",
-   "door": "pixabay",
-   "lane": ""
-  },
-  "pixabay:313345": {
-   "n": 14,
-   "last": "2026-12-29",
-   "query": "lagos street nigeria",
    "door": "pixabay",
    "lane": ""
   },
@@ -1484,13 +1526,6 @@
    "door": "pixabay",
    "lane": ""
   },
-  "pixabay:53902": {
-   "n": 1,
-   "last": "2026-12-10",
-   "query": "lagos street nigeria",
-   "door": "pixabay",
-   "lane": ""
-  },
   "pixabay:12778": {
    "n": 2,
    "last": "2026-12-10",
@@ -1562,13 +1597,6 @@
    "lane": ""
   },
   "pixabay:174007": {
-   "n": 2,
-   "last": "2026-12-09",
-   "query": "paper receipt nigeria",
-   "door": "pixabay",
-   "lane": ""
-  },
-  "pixabay:277042": {
    "n": 2,
    "last": "2026-12-09",
    "query": "paper receipt nigeria",
@@ -2821,13 +2849,6 @@
    "door": "pixabay",
    "lane": ""
   },
-  "pixabay:86343": {
-   "n": 1,
-   "last": "2026-11-17",
-   "query": "house gate compound nigeria",
-   "door": "pixabay",
-   "lane": ""
-  },
   "pixabay:39930": {
    "n": 1,
    "last": "2026-11-17",
@@ -2860,13 +2881,6 @@
    "n": 1,
    "last": "2026-11-16",
    "query": "roof rain sheets nigeria",
-   "door": "pixabay",
-   "lane": ""
-  },
-  "pixabay:67032": {
-   "n": 1,
-   "last": "2026-11-16",
-   "query": "house gate compound nigeria",
    "door": "pixabay",
    "lane": ""
   },
