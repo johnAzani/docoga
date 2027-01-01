@@ -1,0 +1,72 @@
+{
+ "version": 1,
+ "status": "approved",
+ "date": "2027-01-03",
+ "generated_at": "2027-01-01T01:32:31+01:00",
+ "theme": "lagos-rent-increase-challenge-form-tl11",
+ "post_type": "engagement",
+ "hook_type": "STAKES",
+ "state": "lagos",
+ "claims": [
+  {
+   "text": "Under the Tenancy Law of Lagos State 2011 s.37, a sitting tenant may apply to the Court on Form TL11 to challenge an unreasonable rent increase.",
+   "fact_id": "lagos:increase_challenge:1"
+  },
+  {
+   "text": "It is unlawful for a landlord to eject a tenant while that rent increase application is pending.",
+   "fact_id": "lagos:increase_challenge:2"
+  }
+ ],
+ "recalled": [],
+ "post": {
+  "headline": "Your landlord doubled your Lagos rent for January",
+  "lines": [
+   "You do not have to pack out or pay blind.",
+   "Apply to the Court on Form TL11 to challenge an unreasonable increase.",
+   "No landlord can eject you while your application sits before the Court."
+  ],
+  "cta": "Which state are you renting in? Tell us below.",
+  "hashtags": [
+   "#DocOga",
+   "#LagosTenants",
+   "#RentIncrease",
+   "#KnowYourRights"
+  ]
+ },
+ "threads": {
+  "text": "When your Lagos landlord brings a sudden rent increase for January, remember you have a legal shield. Under s.37 of the Tenancy Law, you can ask the Court to review it using Form TL11, and nobody can throw you out while it is pending. Which state are you renting in?",
+  "hashtags": [
+   "#DocOga",
+   "#TenantRights"
+  ],
+  "topic": "Lagos Rent Increase",
+  "poll": {
+   "option_a": "Lagos",
+   "option_b": "Abuja",
+   "option_c": "Rivers",
+   "option_d": "Other states"
+  },
+  "evening": "A sudden rent hike in January does not mean you must pack out. The court listens when you challenge unreasonable demands."
+ },
+ "visual": {
+  "kicker": "know your rights",
+  "layout": "poster",
+  "big": "",
+  "plate": "naira notes table"
+ },
+ "short": null,
+ "why": "Sunday engagement post addressing Lagos rent increase worries with the specific statutory mechanism and a simple poll question for reply velocity.",
+ "tool": "rent-review",
+ "tool_routed": false,
+ "reader": "ngozi",
+ "news_hook": null,
+ "quiz": null,
+ "gates": [
+  "citation",
+  "verification",
+  "lint",
+  "repetition",
+  "shape"
+ ],
+ "note": ""
+}

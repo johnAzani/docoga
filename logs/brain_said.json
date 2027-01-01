@@ -1136,5 +1136,24 @@
   "tool": "rent-receipt",
   "tool_routed": false,
   "news_hook": null
+ },
+ {
+  "date": "2027-01-03",
+  "theme": "lagos-rent-increase-challenge-form-tl11",
+  "headline": "Your landlord doubled your Lagos rent for January",
+  "post_type": "engagement",
+  "hook_type": "STAKES",
+  "state": "lagos",
+  "fact_ids": [
+   "lagos:increase_challenge:1",
+   "lagos:increase_challenge:2"
+  ],
+  "recalled": 0,
+  "plate": "naira notes table",
+  "short": false,
+  "reader": "ngozi",
+  "tool": "rent-review",
+  "tool_routed": false,
+  "news_hook": null
  }
 ]

@@ -726,6 +726,22 @@
     }
    ],
    "brief": null
+  },
+  {
+   "id": "split-rent-bill-flatmate",
+   "question": "Split rent bills flatmate",
+   "status": "watching",
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01",
+   "sightings": [
+    {
+     "competitor": "Mushrooms.ng blog",
+     "title": "Split rent bills flatmate",
+     "published": "2026-12-31",
+     "seen": "2027-01-01"
+    }
+   ],
+   "brief": null
   }
  ]
 }
