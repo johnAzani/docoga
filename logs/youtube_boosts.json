@@ -1142,5 +1142,26 @@
     },
     "series_playlist_id": "",
     "series_item_id": ""
+  },
+  {
+    "video_id": "WoPSlKzY4Qk",
+    "kind": "short",
+    "title": "When your caution fee does not return",
+    "date": "2027-01-01",
+    "comment_text": "Full episode (free, 9 minutes): Caution Fee, Commitment Fee: What Landlords Cannot Demand In Edo & Lagos (Deep-Dive 12) — https://www.youtube.com/watch?v=Jqm3IY1rpms\nPart 5 of 5 · Caution fee.\nPart 1: https://youtube.com/shorts/lHK6fZR9QZU\nPart 3: https://youtube.com/shorts/PGiyAhPXP7Y\nPart 4: https://youtube.com/shorts/FM6BJ2Iyocc\n\nWhich of these do you already do — and which one have you been skipping? Tell me below 👇\n\nFree receipt, tenancy agreement and notice templates (no sign-up): https://docoga.com.ng/?s=yt",
+    "comment_id": "",
+    "playlist_id": "",
+    "playlist_item_id": "",
+    "planned_at": "2027-01-01T17:12:17+00:00",
+    "notes": [],
+    "series": {
+      "slug": "caution-fee",
+      "name": "Caution fee",
+      "part": 5,
+      "total": 5,
+      "week_start": "2026-12-28"
+    },
+    "series_playlist_id": "",
+    "series_item_id": ""
   }
 ]

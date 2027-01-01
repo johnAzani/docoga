@@ -21,6 +21,55 @@
    "door": "pixabay",
    "lane": ""
   },
+  "pixabay:313345": {
+   "n": 16,
+   "last": "2027-01-01",
+   "query": "naira banknotes nigeria",
+   "door": "pixabay",
+   "lane": ""
+  },
+  "pixabay:201013": {
+   "n": 14,
+   "last": "2027-01-01",
+   "query": "naira banknotes nigeria",
+   "door": "pixabay",
+   "lane": ""
+  },
+  "pixabay:133699": {
+   "n": 1,
+   "last": "2027-01-01",
+   "query": "smartphone hand message nigeria",
+   "door": "pixabay",
+   "lane": ""
+  },
+  "pixabay:12778": {
+   "n": 3,
+   "last": "2027-01-01",
+   "query": "envelope letter paper nigeria",
+   "door": "pixabay",
+   "lane": ""
+  },
+  "pixabay:201009": {
+   "n": 13,
+   "last": "2027-01-01",
+   "query": "naira banknotes nigeria",
+   "door": "pixabay",
+   "lane": ""
+  },
+  "pixabay:199127": {
+   "n": 2,
+   "last": "2027-01-01",
+   "query": "wall calendar nigeria",
+   "door": "pixabay",
+   "lane": ""
+  },
+  "pixabay:9082": {
+   "n": 4,
+   "last": "2027-01-01",
+   "query": "envelope letter paper nigeria",
+   "door": "pixabay",
+   "lane": ""
+  },
   "pixabay:7196320": {
    "n": 1,
    "last": "2026-12-31",
@@ -98,13 +147,6 @@
    "door": "pixabay",
    "lane": ""
   },
-  "pixabay:313345": {
-   "n": 15,
-   "last": "2026-12-31",
-   "query": "naira banknotes nigeria",
-   "door": "pixabay",
-   "lane": ""
-  },
   "pixabay:126924": {
    "n": 1,
    "last": "2026-12-31",
@@ -158,20 +200,6 @@
    "n": 1,
    "last": "2026-12-30",
    "query": "contract signature pen nigeria",
-   "door": "pixabay",
-   "lane": ""
-  },
-  "pixabay:201009": {
-   "n": 12,
-   "last": "2026-12-30",
-   "query": "naira banknotes nigeria",
-   "door": "pixabay",
-   "lane": ""
-  },
-  "pixabay:201013": {
-   "n": 13,
-   "last": "2026-12-30",
-   "query": "lagos street nigeria",
    "door": "pixabay",
    "lane": ""
   },
@@ -1519,13 +1547,6 @@
    "door": "pixabay",
    "lane": ""
   },
-  "pixabay:199127": {
-   "n": 1,
-   "last": "2026-12-11",
-   "query": "wall calendar nigeria",
-   "door": "pixabay",
-   "lane": ""
-  },
   "pixabay:209424": {
    "n": 1,
    "last": "2026-12-11",
@@ -1554,13 +1575,6 @@
    "door": "pixabay",
    "lane": ""
   },
-  "pixabay:9082": {
-   "n": 3,
-   "last": "2026-12-11",
-   "query": "paper receipt nigeria",
-   "door": "pixabay",
-   "lane": ""
-  },
   "pixabay:10022697": {
    "n": 1,
    "last": "2026-12-11",
@@ -1579,13 +1593,6 @@
    "n": 1,
    "last": "2026-12-10",
    "query": "atm card bank nigeria",
-   "door": "pixabay",
-   "lane": ""
-  },
-  "pixabay:12778": {
-   "n": 2,
-   "last": "2026-12-10",
-   "query": "paper receipt nigeria",
    "door": "pixabay",
    "lane": ""
   },
