@@ -1,5 +1,15 @@
 [
  {
+  "date": "2027-01-04",
+  "at": "2027-01-02T01:34:50+01:00",
+  "short_day": true,
+  "state": "anambra",
+  "problems": [
+   "the disclaimer is added by the renderer — remove it from the copy",
+   "a cited post names the section number (e.g. s.5) in its copy"
+  ]
+ },
+ {
   "date": "2027-01-02",
   "at": "2026-12-31T01:34:48+01:00",
   "short_day": false,
@@ -370,16 +380,6 @@
   "state": "lagos",
   "problems": [
    "a cited post names the section number (e.g. s.5) in its copy"
-  ]
- },
- {
-  "date": "2026-12-08",
-  "at": "2026-12-06T01:31:50+01:00",
-  "short_day": true,
-  "state": "anambra",
-  "problems": [
-   "a cited post names the section number (e.g. s.5) in its copy",
-   "short.tips[4].text: 1-5 words, <= 30 characters"
   ]
  }
 ]
