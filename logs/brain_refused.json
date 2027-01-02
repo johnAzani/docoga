@@ -1,6 +1,15 @@
 [
  {
   "date": "2027-01-04",
+  "at": "2027-01-02T07:56:50+01:00",
+  "short_day": true,
+  "state": "anambra",
+  "problems": [
+   "a cited post names the section number (e.g. s.5) in its copy"
+  ]
+ },
+ {
+  "date": "2027-01-04",
   "at": "2027-01-02T01:34:50+01:00",
   "short_day": true,
   "state": "anambra",
@@ -370,15 +379,6 @@
   "state": "anambra",
   "problems": [
    "quiz.explanation must carry the section of its fact (not verified)",
-   "a cited post names the section number (e.g. s.5) in its copy"
-  ]
- },
- {
-  "date": "2026-12-07",
-  "at": "2026-12-06T09:00:19+01:00",
-  "short_day": true,
-  "state": "lagos",
-  "problems": [
    "a cited post names the section number (e.g. s.5) in its copy"
   ]
  }
